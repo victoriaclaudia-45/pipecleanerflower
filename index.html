@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PipeCleanerFlower Studio | Buket Bunga Kawat Bulu Estetik & Awet Selamanya</title>
+    <meta name="description" content="Toko online buket bunga kawat bulu (pipe cleaner flower) handmade premium. Cocok untuk hadiah wisuda, ulang tahun, anniversary, dan momen spesial.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Playfair Display & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#d9777f',
+                            hover: '#c4636b',
+                            light: '#fdf2f4',
+                            dark: '#a84c54'
+                        },
+                        secondary: '#e8a598',
+                        accent: '#f59e0b',
+                        surface: '#faf7f5'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Poppins"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #faf7f5;
+        }
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1ede9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d9777f;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased selection:bg-primary/20 selection:text-primary-dark">
+
+    <!-- TOP ANNOUNCEMENT BAR -->
+    <div class="bg-primary text-white text-xs md:text-sm py-2 px-4 text-center font-medium tracking-wide">
+        ✨ Promo Spesial Bulan Ini: <span class="font-bold underline">Gratis Kartu Ucapan & Pita Satin</span> untuk setiap pemesanan buket!
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="bg-white/95 backdrop-blur-md sticky top-0 z-40 border-b border-rose-100/70 transition-all duration-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="#beranda" class="group flex items-center space-x-2">
+                    <div class="w-10 h-10 rounded-full bg-primary-light flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+                        <i data-lucide="flower-2" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <span class="text-2xl font-serif font-bold text-gray-900 tracking-tight block leading-none">
+                            PipeCleanerFlower
+                        </span>
+                        <span class="text-xs font-medium text-primary tracking-[0.25em] uppercase block mt-1">
+                            Studio Craft
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Menu -->
+                <nav class="hidden md:flex items-center space-x-7 text-sm font-medium text-gray-600">
+                    <a href="index.html" class="text-primary font-semibold transition-colors">Beranda</a>
+                    <a href="katalog.html" class="hover:text-primary transition-colors">Katalog Buket</a>
+                    <a href="tentang-kami.html" class="hover:text-primary transition-colors">Tentang Kami</a>
+                    <a href="artikel.html" class="hover:text-primary transition-colors">Artikel & Tips</a>
+                    <a href="kritik-saran.html" class="hover:text-primary transition-colors">Kritik & Saran</a>
+                    <a href="#faq" class="hover:text-primary transition-colors">FAQ</a>
+                </nav>
+
+                <!-- Desktop CTA, Cart & Contact -->
+                <div class="hidden md:flex items-center space-x-3">
+                    <!-- Cart Button -->
+                    <a href="cart.html" class="relative p-2.5 rounded-full text-gray-700 hover:text-primary hover:bg-rose-50 transition" title="Keranjang Belanja">
+                        <i data-lucide="shopping-cart" class="w-5 h-5"></i>
+                        <span class="cart-badge hidden absolute -top-1 -right-1 bg-primary text-white text-[10px] font-bold rounded-full h-5 w-5 flex items-center justify-center">0</span>
+                    </a>
+                    
+                    <button onclick="openCustomOrderModal()" class="inline-flex items-center space-x-2 bg-primary hover:bg-primary-hover text-white px-5 py-2.5 rounded-full text-sm font-medium transition-all shadow-sm shadow-primary/30 hover:shadow-md hover:shadow-primary/40 hover:-translate-y-0.5">
+                        <i data-lucide="sparkles" class="w-4 h-4"></i>
+                        <span>Custom Buket</span>
+                    </button>
+                    <a href="https://wa.me/6283821738777?text=Halo%20PipeCleanerFlower%20Studio,%20saya%20ingin%20tanya-tanya%20seputar%20buket%20kawat%20bulu" target="_blank" class="p-2.5 rounded-full text-gray-600 hover:text-green-600 hover:bg-green-50 transition" title="Hubungi WhatsApp">
+                        <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu & Cart Button -->
+                <div class="flex items-center space-x-2 md:hidden">
+                    <a href="cart.html" class="relative p-2 rounded-lg text-gray-700 hover:text-primary" title="Keranjang Belanja">
+                        <i data-lucide="shopping-cart" class="w-6 h-6"></i>
+                        <span class="cart-badge hidden absolute -top-1 -right-1 bg-primary text-white text-[10px] font-bold rounded-full h-4 w-4 flex items-center justify-center">0</span>
+                    </a>
+                    <button onclick="openCustomOrderModal()" class="bg-primary text-white p-2 rounded-full text-xs shadow-sm" title="Custom Buket">
+                        <i data-lucide="sparkles" class="w-4 h-4"></i>
+                    </button>
+                    <button id="mobile-menu-button" class="p-2 rounded-lg text-gray-600 hover:text-primary hover:bg-rose-50 focus:outline-none" aria-label="Toggle Menu">
+                        <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-rose-100 px-4 pt-3 pb-6 space-y-3">
+            <a href="index.html" onclick="toggleMobileMenu()" class="block py-2 text-base font-semibold text-primary">Beranda</a>
+            <a href="katalog.html" onclick="toggleMobileMenu()" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Katalog Buket</a>
+            <a href="tentang-kami.html" onclick="toggleMobileMenu()" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Tentang Kami</a>
+            <a href="artikel.html" onclick="toggleMobileMenu()" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Artikel & Tips</a>
+            <a href="kritik-saran.html" onclick="toggleMobileMenu()" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Kritik & Saran</a>
+            <a href="cart.html" onclick="toggleMobileMenu()" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Keranjang Belanja</a>
+            <a href="#faq" onclick="toggleMobileMenu()" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">FAQ</a>
+            <div class="pt-4 border-t border-gray-100 flex flex-col space-y-2">
+                <button onclick="openCustomOrderModal(); toggleMobileMenu();" class="w-full flex items-center justify-center space-x-2 bg-primary text-white py-3 rounded-xl font-medium">
+                    <i data-lucide="sparkles" class="w-4 h-4"></i>
+                    <span>Pesan Custom Buket</span>
+                </button>
+                <a href="https://wa.me/6283821738777?text=Halo%20PipeCleanerFlower%20Studio" target="_blank" class="w-full flex items-center justify-center space-x-2 bg-green-500 hover:bg-green-600 text-white py-3 rounded-xl font-medium">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    <span>Chat WhatsApp Admin</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION WITH FULL VIDEO BACKGROUND -->
+        <section id="beranda" class="relative overflow-hidden py-20 lg:py-32 bg-stone-950 text-white min-h-[640px] lg:min-h-[720px] flex items-center">
+            
+            <!-- FULLSCREEN BACKGROUND VIDEO (AUTOPLAY, MUTED, LOOP, PLAYS DIRECTLY IN LOCAL FILE BROWSER) -->
+            <div class="absolute inset-0 overflow-hidden pointer-events-none z-0">
+                <!-- Soft Gradient Overlays for Readability without blocking the video -->
+                <div class="absolute inset-0 bg-stone-950/40 z-10"></div>
+                <div class="absolute inset-0 bg-gradient-to-r from-stone-950/80 via-stone-950/30 to-transparent z-10"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-transparent to-stone-950/40 z-10"></div>
+
+                <!-- Native HTML5 Video Element (100% Reliable Autoplay on Local file://) -->
+                <video autoplay loop muted playsinline class="absolute top-1/2 left-1/2 min-w-full min-h-full w-auto h-auto -translate-x-1/2 -translate-y-1/2 object-cover filter brightness-[0.9] contrast-[1.05]">
+                    <source src="assets/videos/flower-bloom.webm" type="video/webm">
+                </video>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20 w-full">
+                <!-- Copywriting Float Above Video -->
+                <div class="max-w-3xl space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-md border border-white/20 px-4 py-1.5 rounded-full shadow-sm">
+                        <span class="flex h-2 w-2 rounded-full bg-rose-400 animate-pulse"></span>
+                        <span class="text-xs font-semibold text-rose-200 uppercase tracking-wider">100% Handmade with Love</span>
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold text-white leading-[1.15] drop-shadow-lg">
+                        Bunga Abadi yang <span class="italic text-rose-300 underline decoration-primary/40 underline-offset-8">Tak Pernah Layu</span> untuk Momen Berhargamu.
+                    </h1>
+                    
+                    <p class="text-base sm:text-lg text-gray-200 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-light drop-shadow-sm">
+                        Hadiahkan keindahan buket bunga kawat bulu estetik berkualitas premium. Awet disimpan selamanya sebagai kenangan manis wisuda, ulang tahun, dan hari kasih sayang.
+                    </p>
+
+                    <!-- Highlights Quick Badges -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2 text-xs sm:text-sm text-gray-200 font-medium">
+                        <div class="flex items-center space-x-1.5 bg-white/10 backdrop-blur-md px-3.5 py-2 rounded-xl border border-white/15 shadow-sm">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+                            <span>Bisa Request Warna</span>
+                        </div>
+                        <div class="flex items-center space-x-1.5 bg-white/10 backdrop-blur-md px-3.5 py-2 rounded-xl border border-white/15 shadow-sm">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+                            <span>Free Greeting Card</span>
+                        </div>
+                        <div class="flex items-center space-x-1.5 bg-white/10 backdrop-blur-md px-3.5 py-2 rounded-xl border border-white/15 shadow-sm">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+                            <span>Kirim Seluruh Indonesia</span>
+                        </div>
+                    </div>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="#katalog" class="w-full sm:w-auto inline-flex items-center justify-center space-x-2 bg-primary hover:bg-primary-hover text-white px-8 py-4 rounded-full text-base font-medium transition shadow-lg shadow-primary/30 hover:shadow-xl hover:shadow-primary/40 hover:-translate-y-0.5">
+                            <span>Lihat Katalog Buket</span>
+                            <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                        </a>
+                        <button onclick="openCustomOrderModal()" class="w-full sm:w-auto inline-flex items-center justify-center space-x-2 bg-white/10 hover:bg-white/20 backdrop-blur-md text-white border border-white/25 px-7 py-4 rounded-full text-base font-medium transition shadow-sm hover:border-white/40">
+                            <i data-lucide="sparkles" class="w-5 h-5 text-rose-300"></i>
+                            <span>Pesan Custom Buket</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VALUE PROPOSITION / KEUNGGULAN -->
+        <section id="keunggulan" class="py-20 bg-white border-y border-rose-100/60">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-xs font-bold tracking-widest uppercase text-primary">Kenapa Memilih Kami?</span>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold text-gray-900 mt-2">
+                        Bukan Sekadar Bunga Biasa
+                    </h2>
+                    <p class="text-gray-500 text-sm sm:text-base mt-3">
+                        Setiap tangkai bunga dibuat dengan ketelitian tangan tinggi, menghadirkan estetika tahan lama tanpa perlu disiram.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Keunggulan 1 -->
+                    <div class="bg-surface rounded-2xl p-6 border border-rose-100/70 hover:shadow-md transition-shadow group">
+                        <div class="w-12 h-12 rounded-xl bg-primary-light text-primary flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                            <i data-lucide="infinity" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">Abadi & Tanpa Layu</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Bunga kawat bulu awet bertahun-tahun. Tidak perlu air, tidak rontok, dan selalu tampak mekar sempurna.
+                        </p>
+                    </div>
+
+                    <!-- Keunggulan 2 -->
+                    <div class="bg-surface rounded-2xl p-6 border border-rose-100/70 hover:shadow-md transition-shadow group">
+                        <div class="w-12 h-12 rounded-xl bg-primary-light text-primary flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                            <i data-lucide="palette" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">Bebas Custom Warna</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Bisa request kombinasi warna kesukaan penerima, tema wisuda kampus, atau warna favorit pasanganmu.
+                        </p>
+                    </div>
+
+                    <!-- Keunggulan 3 -->
+                    <div class="bg-surface rounded-2xl p-6 border border-rose-100/70 hover:shadow-md transition-shadow group">
+                        <div class="w-12 h-12 rounded-xl bg-primary-light text-primary flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                            <i data-lucide="gift" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">Wrapping & Pita Cantik</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Dibungkus rapi dengan kertas buket Korean style anti-lecek, pita satin premium, dan kartu ucapan cetak gratis.
+                        </p>
+                    </div>
+
+                    <!-- Keunggulan 4 -->
+                    <div class="bg-surface rounded-2xl p-6 border border-rose-100/70 hover:shadow-md transition-shadow group">
+                        <div class="w-12 h-12 rounded-xl bg-primary-light text-primary flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                            <i data-lucide="shield-check" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">Packing Kardus Aman</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Setiap buket dipacking menggunakan box kardus tebal dan pelindung sehingga tidak penyok saat pengiriman luar kota.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- KATALOG PRODUK -->
+        <section id="katalog" class="py-20 bg-surface">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                    <div>
+                        <span class="text-xs font-bold tracking-widest uppercase text-primary">Koleksi Pilihan</span>
+                        <h2 class="text-3xl sm:text-4xl font-serif font-bold text-gray-900 mt-2">
+                            Pilihan Buket Favorit
+                        </h2>
+                        <p class="text-gray-500 text-sm mt-2">
+                            Pilihan terbaik dan paling banyak disukai. Klik foto bunga untuk melihat detail lengkap di katalog.
+                        </p>
+                    </div>
+
+                    <!-- Link ke Katalog Lengkap -->
+                    <div class="mt-6 md:mt-0">
+                        <a href="katalog.html" class="inline-flex items-center space-x-1.5 text-primary hover:text-primary-hover text-sm font-semibold transition group">
+                            <span>Buka Katalog Lengkap</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Products Grid (Top 3 Unggulan) -->
+                <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Produk 1: Bloom Box Special -->
+                    <div class="product-card bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col" data-category="box">
+                        <a href="katalog.html" class="relative overflow-hidden aspect-square bg-rose-50 block group cursor-pointer" title="Klik untuk lihat di Katalog">
+                            <img src="assets/54db0609-73a5-4c90-92e4-4183f2d37323.jpg" 
+                                 alt="Bloom Box Special" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-4 left-4 bg-primary text-white text-[11px] font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow">
+                                Terlaris
+                            </span>
+                        </a>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <a href="katalog.html" class="hover:text-primary transition-colors block">
+                                    <h3 class="text-xl font-serif font-bold text-gray-900">Bloom Box Special</h3>
+                                </a>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">
+                                    Rangkaian buket kawat bulu di dalam box bundar premium dengan pita satin eksklusif & kartu ucapan.
+                                </p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between">
+                                <div>
+                                    <span class="text-xs text-gray-400 block">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 75.000</span>
+                                </div>
+                                <a href="katalog.html" class="inline-flex items-center space-x-1.5 bg-rose-50 hover:bg-primary text-primary hover:text-white px-4 py-2.5 rounded-full text-xs font-semibold transition">
+                                    <span>Lihat di Katalog</span>
+                                    <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 2: Buket Mawar Pink -->
+                    <div class="product-card bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col" data-category="bouquet">
+                        <a href="katalog.html" class="relative overflow-hidden aspect-square bg-rose-50 block group cursor-pointer" title="Klik untuk lihat di Katalog">
+                            <img src="assets/637a1dbb-1f89-4529-a6a8-b2e76c0d143b.jpg" 
+                                 alt="Buket Mawar Pink" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-4 left-4 bg-emerald-600 text-white text-[11px] font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow">
+                                Favorit
+                            </span>
+                        </a>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <a href="katalog.html" class="hover:text-primary transition-colors block">
+                                    <h3 class="text-xl font-serif font-bold text-gray-900">Buket Mawar Pink</h3>
+                                </a>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">
+                                    Kombinasi mawar kawat bulu warna dusty rose & soft pink dengan wrapping ala Korean paper tebal.
+                                </p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between">
+                                <div>
+                                    <span class="text-xs text-gray-400 block">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 60.000</span>
+                                </div>
+                                <a href="katalog.html" class="inline-flex items-center space-x-1.5 bg-rose-50 hover:bg-primary text-primary hover:text-white px-4 py-2.5 rounded-full text-xs font-semibold transition">
+                                    <span>Lihat di Katalog</span>
+                                    <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 3: Buket Mawar Mini -->
+                    <div class="product-card bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col" data-category="bouquet">
+                        <a href="katalog.html" class="relative overflow-hidden aspect-square bg-rose-50 block group cursor-pointer" title="Klik untuk lihat di Katalog">
+                            <img src="assets/c4b9fddb-f9aa-4f32-a356-861a17d31be4.jpg" 
+                                 alt="Buket Mawar Mini" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        </a>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <a href="katalog.html" class="hover:text-primary transition-colors block">
+                                    <h3 class="text-xl font-serif font-bold text-gray-900">Buket Mawar Mini</h3>
+                                </a>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">
+                                    Buket mungil manis yang pas untuk kado sidang, kelulusan, seminar, atau souvenir manis sahabat.
+                                </p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between">
+                                <div>
+                                    <span class="text-xs text-gray-400 block">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 40.000</span>
+                                </div>
+                                <a href="katalog.html" class="inline-flex items-center space-x-1.5 bg-rose-50 hover:bg-primary text-primary hover:text-white px-4 py-2.5 rounded-full text-xs font-semibold transition">
+                                    <span>Lihat di Katalog</span>
+                                    <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Bottom Action to Catalog -->
+                <div class="mt-14 text-center">
+                    <a href="katalog.html" class="inline-flex items-center space-x-2 bg-primary hover:bg-primary-hover text-white px-8 py-4 rounded-full text-sm font-semibold transition shadow-md shadow-primary/20 hover:shadow-xl hover:-translate-y-0.5">
+                        <span>Lihat Semua Koleksi di Katalog</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CARA PEMESANAN / ORDER STEPS -->
+        <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-xl mx-auto mb-16">
+                    <span class="text-xs font-bold tracking-widest uppercase text-primary">Alur Mudah</span>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold text-gray-900 mt-2">
+                        Cara Mudah Pesan Buket
+                    </h2>
+                    <p class="text-gray-500 text-sm mt-2">Pesan buket impianmu dalam 3 langkah ringkas.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+                    <!-- Step 1 -->
+                    <div class="text-center p-6 rounded-2xl bg-surface relative">
+                        <div class="w-14 h-14 rounded-2xl bg-primary text-white font-serif font-bold text-xl flex items-center justify-center mx-auto mb-5 shadow-md shadow-primary/30">
+                            1
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">Pilih Model Buket</h3>
+                        <p class="text-sm text-gray-600">
+                            Pilih model dari katalog kami atau siapkan foto referensi custom bunga yang kamu sukai.
+                        </p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="text-center p-6 rounded-2xl bg-surface relative">
+                        <div class="w-14 h-14 rounded-2xl bg-primary text-white font-serif font-bold text-xl flex items-center justify-center mx-auto mb-5 shadow-md shadow-primary/30">
+                            2
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">Konsultasi via WhatsApp</h3>
+                        <p class="text-sm text-gray-600">
+                            Pilih buket favoritmu di katalog, tentukan warna wrapping, dan konfirmasi langsung ke WhatsApp admin kami.
+                        </p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="text-center p-6 rounded-2xl bg-surface relative">
+                        <div class="w-14 h-14 rounded-2xl bg-primary text-white font-serif font-bold text-xl flex items-center justify-center mx-auto mb-5 shadow-md shadow-primary/30">
+                            3
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">Buket Dirangkai & Dikirim</h3>
+                        <p class="text-sm text-gray-600">
+                            Buket dibuat dengan penuh cinta, difoto sebelum dikirim, dan dipacking aman sampai alamatmu.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section id="faq" class="py-20 bg-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <span class="text-xs font-bold tracking-widest uppercase text-primary">Tanya Jawab</span>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold text-gray-900 mt-2">
+                        Pertanyaan Sering Diajukan
+                    </h2>
+                </div>
+
+                <div class="space-y-4">
+                    <!-- FAQ Item 1 -->
+                    <div class="border border-rose-100 rounded-2xl overflow-hidden">
+                        <button onclick="toggleFaq(1)" class="w-full flex justify-between items-center p-5 text-left bg-surface hover:bg-rose-50/50 transition">
+                            <span class="font-bold text-gray-900 text-sm sm:text-base">Apakah bunga kawat bulu bisa awet selamanya?</span>
+                            <i data-lucide="chevron-down" id="faq-icon-1" class="w-5 h-5 text-gray-500 transition-transform"></i>
+                        </button>
+                        <div id="faq-content-1" class="hidden p-5 text-sm text-gray-600 bg-white border-t border-rose-100 leading-relaxed">
+                            Ya, betul sekali! Bunga kawat bulu (pipe cleaner) terbuat dari kawat fleksibel berbalut serat chenille halus sehingga tidak akan pernah layu atau membusuk. Cukup jauhkan dari air dan bersihkan debu halus sesekali dengan kuas kecil.
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 2 -->
+                    <div class="border border-rose-100 rounded-2xl overflow-hidden">
+                        <button onclick="toggleFaq(2)" class="w-full flex justify-between items-center p-5 text-left bg-surface hover:bg-rose-50/50 transition">
+                            <span class="font-bold text-gray-900 text-sm sm:text-base">Berapa lama proses pengerjaannya?</span>
+                            <i data-lucide="chevron-down" id="faq-icon-2" class="w-5 h-5 text-gray-500 transition-transform"></i>
+                        </button>
+                        <div id="faq-content-2" class="hidden p-5 text-sm text-gray-600 bg-white border-t border-rose-100 leading-relaxed">
+                            Untuk buket ready-stock dapat dikirim di hari yang sama atau H+1. Untuk pesanan custom khusus membutuhkan waktu sekitar 1–3 hari kerja tergantung jumlah tangkai dan antrean pesanan.
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 3 -->
+                    <div class="border border-rose-100 rounded-2xl overflow-hidden">
+                        <button onclick="toggleFaq(3)" class="w-full flex justify-between items-center p-5 text-left bg-surface hover:bg-rose-50/50 transition">
+                            <span class="font-bold text-gray-900 text-sm sm:text-base">Apakah aman dikirim ke luar kota?</span>
+                            <i data-lucide="chevron-down" id="faq-icon-3" class="w-5 h-5 text-gray-500 transition-transform"></i>
+                        </button>
+                        <div id="faq-content-3" class="hidden p-5 text-sm text-gray-600 bg-white border-t border-rose-100 leading-relaxed">
+                            Sangat aman! Setiap buket dipacking menggunakan kardus tebal khusus dan diikat agar tidak bergeser saat di perjalanan ekspedisi (J&T, SiCepat, JNE, dll).
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 4 -->
+                    <div class="border border-rose-100 rounded-2xl overflow-hidden">
+                        <button onclick="toggleFaq(4)" class="w-full flex justify-between items-center p-5 text-left bg-surface hover:bg-rose-50/50 transition">
+                            <span class="font-bold text-gray-900 text-sm sm:text-base">Bagaimana cara pesan dan pembayarannya?</span>
+                            <i data-lucide="chevron-down" id="faq-icon-4" class="w-5 h-5 text-gray-500 transition-transform"></i>
+                        </button>
+                        <div id="faq-content-4" class="hidden p-5 text-sm text-gray-600 bg-white border-t border-rose-100 leading-relaxed">
+                            Anda cukup memilih produk di website ini lalu klik tombol "Pesan via WA". Admin kami akan mengonfirmasi detail pesanan dan Anda dapat membayar melalui transfer Bank (BCA, Mandiri, BRI) atau E-Wallet (GoPay, OVO, ShopeePay, DANA, QRIS).
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FOOTER CTA BANNER -->
+        <section class="py-16 bg-gradient-to-r from-primary via-primary to-secondary text-white relative overflow-hidden">
+            <div class="max-w-5xl mx-auto px-4 text-center relative z-10 space-y-6">
+                <h2 class="text-3xl sm:text-4xl font-serif font-bold">Siap Memberi Kejutan Manis Hari Ini?</h2>
+                <p class="text-rose-100 max-w-xl mx-auto text-sm sm:text-base">
+                    Konsultasikan buket bunga impianmu bersama tim kami. Dapatkan penawaran terbaik dan gratis kartu ucapan spesial!
+                </p>
+                <div class="pt-2">
+                    <a href="https://wa.me/6283821738777?text=Halo%20PipeCleanerFlower%20Studio,%20saya%20mau%20konsultasi%20pesan%20buket" target="_blank" class="inline-flex items-center space-x-2 bg-white text-gray-900 hover:bg-rose-50 px-8 py-4 rounded-full font-bold shadow-lg hover:shadow-xl transition-all hover:scale-105">
+                        <i data-lucide="message-circle" class="w-5 h-5 text-green-600"></i>
+                        <span>Chat WhatsApp Sekarang</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-950 text-gray-400 py-16 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+                
+                <!-- Col 1: Brand -->
+                <div class="space-y-4 md:col-span-1">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                            <i data-lucide="flower-2" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xl font-serif font-bold text-white">PipeCleanerFlower</span>
+                    </div>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        Studio kreasi buket bunga kawat bulu premium yang awet selamanya. Menyempurnakan setiap kenangan manis wisuda dan hari spesialmu.
+                    </p>
+                    <div class="flex space-x-3 text-gray-400">
+                        <a href="#" class="p-2 bg-gray-900 rounded-full hover:text-primary transition" aria-label="Instagram">
+                            <i data-lucide="instagram" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#" class="p-2 bg-gray-900 rounded-full hover:text-primary transition" aria-label="TikTok">
+                            <i data-lucide="music" class="w-4 h-4"></i>
+                        </a>
+                        <a href="https://wa.me/6283821738777" target="_blank" class="p-2 bg-gray-900 rounded-full hover:text-primary transition" aria-label="WhatsApp">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Navigasi -->
+                <div>
+                    <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Navigasi</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="index.html" class="hover:text-primary transition">Beranda</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Katalog Buket</a></li>
+                        <li><a href="tentang-kami.html" class="hover:text-primary transition">Tentang Kami</a></li>
+                        <li><a href="artikel.html" class="hover:text-primary transition">Artikel & Tips</a></li>
+                        <li><a href="kritik-saran.html" class="hover:text-primary transition">Kritik & Saran</a></li>
+                        <li><a href="index.html#faq" class="hover:text-primary transition">FAQ & Bantuan</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Produk Populer -->
+                <div>
+                    <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Koleksi Terpopuler</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="katalog.html" class="hover:text-primary transition">Bloom Box Special</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Buket Mawar Pink</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Buket Mawar Mini</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Buket Bunga Matahari</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Custom Buket Wisuda</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Jam Operasional & Pengiriman -->
+                <div>
+                    <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Informasi Operasional</h4>
+                    <p class="text-xs text-gray-400 mb-2">
+                        <strong class="text-white">Senin - Sabtu:</strong> 08.00 - 20.00 WIB
+                    </p>
+                    <p class="text-xs text-gray-400 mb-4">
+                        <strong class="text-white">Minggu / Tanggal Merah:</strong> Tetap menerima pesanan
+                    </p>
+                    <span class="inline-flex items-center space-x-1.5 text-emerald-400 text-xs bg-emerald-950/40 border border-emerald-800/40 px-3 py-1.5 rounded-lg">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                        <span>Menerima pesanan seluruh Indonesia</span>
+                    </span>
+                </div>
+
+            </div>
+
+            <!-- Bottom Copyright -->
+            <div class="pt-8 border-t border-gray-800 text-center text-xs text-gray-500 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p>© 2026 PipeCleanerFlower Studio. All Rights Reserved.</p>
+                <p class="text-gray-400">Dibuat dengan ❤️ untuk momen spesialmu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/6283821738777?text=Halo%20PipeCleanerFlower%20Studio,%20saya%20tertarik%20dengan%20buket%20bunga%20kawat%20bulu" 
+       target="_blank" 
+       class="fixed bottom-6 right-6 z-50 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-2xl flex items-center justify-center transition-all duration-300 hover:scale-110 group" 
+       title="Chat via WhatsApp">
+        <i data-lucide="message-circle" class="w-7 h-7 fill-white/10"></i>
+        <span class="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs transition-all duration-500 ease-in-out font-medium text-sm pl-0 group-hover:pl-2">
+            Tanya Admin
+        </span>
+    </a>
+
+    <!-- MODAL CUSTOM ORDER / KONSULTASI -->
+    <div id="customOrderModal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 relative shadow-2xl animate-in fade-in zoom-in duration-200">
+            <!-- Close Button -->
+            <button onclick="closeCustomOrderModal()" class="absolute top-5 right-5 text-gray-400 hover:text-gray-700 p-1 rounded-full hover:bg-gray-100 transition">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div class="flex items-center space-x-3 mb-6">
+                <div class="w-10 h-10 rounded-full bg-primary-light text-primary flex items-center justify-center">
+                    <i data-lucide="sparkles" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <h3 class="text-xl font-serif font-bold text-gray-900">Form Pesanan Custom</h3>
+                    <p class="text-xs text-gray-500">Tulis keinginan buketmu, kami hubungkan langsung ke WhatsApp</p>
+                </div>
+            </div>
+
+            <form onsubmit="handleCustomSubmit(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold text-gray-700 uppercase mb-1">Nama Pemesan</label>
+                    <input type="text" id="custName" required placeholder="Contoh: Rina Anggraini" 
+                           class="w-full px-4 py-2.5 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-700 uppercase mb-1">Pilihan Produk / Bunga</label>
+                        <select id="custProduct" class="w-full px-3 py-2.5 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                            <option value="Bloom Box Special">Bloom Box Special (Rp75k)</option>
+                            <option value="Buket Mawar Pink">Buket Mawar Pink (Rp60k)</option>
+                            <option value="Buket Mawar Mini">Buket Mawar Mini (Rp40k)</option>
+                            <option value="Buket Tulip Pastel">Buket Tulip Pastel (Rp50k)</option>
+                            <option value="Buket Matahari">Buket Matahari (Rp65k)</option>
+                            <option value="Custom Desain Sendiri">Custom Desain Sendiri</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-700 uppercase mb-1">Request Warna Bunga</label>
+                        <input type="text" id="custColor" placeholder="Misal: Pink & Putih" 
+                               class="w-full px-4 py-2.5 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-gray-700 uppercase mb-1">Isi Pesan Kartu Ucapan (Gratis)</label>
+                    <textarea id="custMessage" rows="2" placeholder="Tuliskan ucapan untuk kartu ucapan (Opsional)..." 
+                              class="w-full px-4 py-2 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary"></textarea>
+                </div>
+
+                <div class="pt-2">
+                    <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-medium py-3.5 px-4 rounded-xl text-sm transition flex items-center justify-center space-x-2 shadow-md shadow-green-600/30">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        <span>Kirim Pesanan ke WhatsApp</span>
+                    </button>
+                    <p class="text-[11px] text-gray-400 text-center mt-2">
+                        Format pesan akan terisi otomatis di chat WhatsApp admin kami.
+                    </p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL VIDEO PLAYER FULL HD -->
+    <div id="videoModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="bg-gray-950 rounded-3xl max-w-3xl w-full p-4 sm:p-6 relative shadow-2xl border border-rose-900/40 animate-in fade-in zoom-in duration-200">
+            <!-- Close Button -->
+            <button onclick="closeVideoModal()" class="absolute -top-3 -right-3 sm:top-4 sm:right-4 bg-white/20 hover:bg-white/40 text-white p-2 rounded-full backdrop-blur-md transition z-10">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div class="mb-3 flex items-center justify-between text-white pr-8">
+                <div>
+                    <span class="text-xs font-semibold text-primary uppercase tracking-wider block">Video Kreasi Bunga Kawat Bulu</span>
+                    <h3 class="text-lg sm:text-xl font-serif font-bold mt-0.5">Proses Pembuatan Buket Handmade Estetik</h3>
+                </div>
+            </div>
+
+            <!-- Video Frame (16:9 Aspect) -->
+            <div class="aspect-video w-full rounded-2xl overflow-hidden bg-black shadow-inner border border-white/10">
+                <iframe 
+                    id="modal-video-iframe"
+                    src="" 
+                    data-src="https://www.youtube-nocookie.com/embed/oSfVgn7oC_I?autoplay=1&mute=0&controls=1&rel=0&modestbranding=1" 
+                    title="Beautiful Flowers Relaxing Video" 
+                    class="w-full h-full" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div class="mt-4 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-400 gap-2">
+                <p>💡 Suka dengan model bunganya? Konsultasikan request buket impianmu sekarang!</p>
+                <button onclick="closeVideoModal(); openCustomOrderModal();" class="text-primary font-bold hover:underline flex items-center space-x-1">
+                    <span>Pesan Model Serupa</span>
+                    <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // CONFIG: Masukkan nomor WhatsApp bisnis Anda di sini (Gunakan kode negara tanpa +, contoh: 6283821738777)
+        const WHATSAPP_PHONE = "6283821738777";
+
+        // Inisialisasi ikon Lucide
+        lucide.createIcons();
+
+        // Video Modal Handlers
+        const videoModal = document.getElementById('videoModal');
+        const modalIframe = document.getElementById('modal-video-iframe');
+
+        function openVideoModal() {
+            if (modalIframe && modalIframe.dataset.src) {
+                modalIframe.src = modalIframe.dataset.src;
+            }
+            videoModal.classList.remove('hidden');
+            lucide.createIcons();
+        }
+
+        function closeVideoModal() {
+            videoModal.classList.add('hidden');
+            if (modalIframe) {
+                modalIframe.src = ""; // Stop audio/video when modal is closed
+            }
+        }
+
+        // Toggle Mobile Menu
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        function toggleMobileMenu() {
+            mobileMenu.classList.toggle('hidden');
+        }
+        mobileMenuButton.addEventListener('click', toggleMobileMenu);
+
+        // Filter Produk
+        function filterProducts(category) {
+            const buttons = document.querySelectorAll('.category-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-primary', 'text-white');
+                btn.classList.add('bg-white', 'text-gray-600');
+            });
+            event.target.classList.add('bg-primary', 'text-white');
+            event.target.classList.remove('bg-white', 'text-gray-600');
+
+            const cards = document.querySelectorAll('.product-card');
+            cards.forEach(card => {
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // Direct Order via WhatsApp
+        function orderViaWhatsApp(productName, price) {
+            const text = `Halo PipeCleanerFlower Studio! 👋%0A%0ASaya ingin memesan buket bunga:%0A🌸 *Produk:* ${encodeURIComponent(productName)}%0A💰 *Harga:* ${encodeURIComponent(price)}%0A%0AApakah stok ini masih tersedia? Terima kasih!`;
+            const waUrl = `https://wa.me/${WHATSAPP_PHONE}?text=${text}`;
+            window.open(waUrl, '_blank');
+        }
+
+        // Modal Custom Order Handlers
+        const customModal = document.getElementById('customOrderModal');
+        function openCustomOrderModal() {
+            customModal.classList.remove('hidden');
+        }
+        function closeCustomOrderModal() {
+            customModal.classList.add('hidden');
+        }
+
+        function handleCustomSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('custName').value;
+            const product = document.getElementById('custProduct').value;
+            const color = document.getElementById('custColor').value || 'Sesuai Rekomendasi';
+            const message = document.getElementById('custMessage').value || '-';
+
+            const text = `Halo PipeCleanerFlower Studio! 👋%0A%0A*FORMULIR PESANAN BUKET:*%0A👤 *Nama Pemesan:* ${encodeURIComponent(name)}%0A🌸 *Pilihan Buket:* ${encodeURIComponent(product)}%0A🎨 *Request Warna:* ${encodeURIComponent(color)}%0A💌 *Kartu Ucapan:* ${encodeURIComponent(message)}%0A%0AMohon info ketersediaan dan total ongkir ya min. Terima kasih!`;
+            
+            const waUrl = `https://wa.me/${WHATSAPP_PHONE}?text=${text}`;
+            window.open(waUrl, '_blank');
+            closeCustomOrderModal();
+        }
+
+        // Toggle FAQ Accordion
+        function toggleFaq(index) {
+            const content = document.getElementById(`faq-content-${index}`);
+            const icon = document.getElementById(`faq-icon-${index}`);
+            
+            const isHidden = content.classList.contains('hidden');
+            
+            // Tutup semua FAQ lainnya
+            for(let i = 1; i <= 4; i++) {
+                document.getElementById(`faq-content-${i}`).classList.add('hidden');
+                document.getElementById(`faq-icon-${i}`).classList.remove('rotate-180');
+            }
+
+            if (isHidden) {
+                content.classList.remove('hidden');
+                icon.classList.add('rotate-180');
+            }
+        }
+    </script>
+    <!-- Shared Shopping Cart Script -->
+    <script src="assets/js/cart.js"></script>
+</body>
+</html>

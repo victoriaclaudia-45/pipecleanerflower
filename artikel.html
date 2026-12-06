@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artikel & Inspirasi Buket | PipeCleanerFlower Studio</title>
+    <meta name="description" content="Kumpulan tips merawat buket kawat bulu, ide hadiah wisuda, tren warna buket estetik, dan panduan memilih kado berkesan.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Playfair Display & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#d9777f',
+                            hover: '#c4636b',
+                            light: '#fdf2f4',
+                            dark: '#a84c54'
+                        },
+                        secondary: '#e8a598',
+                        accent: '#f59e0b',
+                        surface: '#faf7f5'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Poppins"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #faf7f5;
+        }
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased selection:bg-primary/20 selection:text-primary-dark min-h-screen flex flex-col justify-between">
+
+    <!-- NAVBAR -->
+    <header class="bg-white/95 backdrop-blur-md sticky top-0 z-40 border-b border-rose-100/70 transition-all duration-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="index.html" class="group flex items-center space-x-2">
+                    <div class="w-10 h-10 rounded-full bg-primary-light flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+                        <i data-lucide="flower-2" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <span class="text-2xl font-serif font-bold text-gray-900 tracking-tight block leading-none">
+                            PipeCleanerFlower
+                        </span>
+                        <span class="text-xs font-medium text-primary tracking-[0.25em] uppercase block mt-1">
+                            Studio Craft
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Menu -->
+                <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-600">
+                    <a href="index.html" class="hover:text-primary transition-colors">Beranda</a>
+                    <a href="katalog.html" class="hover:text-primary transition-colors">Katalog Buket</a>
+                    <a href="tentang-kami.html" class="hover:text-primary transition-colors">Tentang Kami</a>
+                    <a href="artikel.html" class="text-primary font-semibold border-b-2 border-primary pb-1">Artikel & Tips</a>
+                    <a href="kritik-saran.html" class="hover:text-primary transition-colors">Kritik & Saran</a>
+                    <a href="index.html#faq" class="hover:text-primary transition-colors">FAQ</a>
+                </nav>
+
+                <!-- Desktop CTA & Cart -->
+                <div class="hidden md:flex items-center space-x-3">
+                    <a href="cart.html" class="relative p-2.5 rounded-full text-gray-700 hover:text-primary hover:bg-rose-50 transition" title="Keranjang Belanja">
+                        <i data-lucide="shopping-cart" class="w-5 h-5"></i>
+                        <span class="cart-badge hidden absolute -top-1 -right-1 bg-primary text-white text-[10px] font-bold rounded-full h-5 w-5 flex items-center justify-center">0</span>
+                    </a>
+                    <a href="katalog.html" class="inline-flex items-center space-x-2 bg-primary hover:bg-primary-hover text-white px-5 py-2.5 rounded-full text-sm font-medium transition shadow-sm">
+                        <i data-lucide="sparkles" class="w-4 h-4"></i>
+                        <span>Lihat Buket</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center space-x-2 md:hidden">
+                    <a href="cart.html" class="relative p-2 rounded-lg text-gray-700 hover:text-primary" title="Keranjang Belanja">
+                        <i data-lucide="shopping-cart" class="w-6 h-6"></i>
+                        <span class="cart-badge hidden absolute -top-1 -right-1 bg-primary text-white text-[10px] font-bold rounded-full h-4 w-4 flex items-center justify-center">0</span>
+                    </a>
+                    <button id="mobile-menu-button" class="p-2 rounded-lg text-gray-600 hover:text-primary hover:bg-rose-50 focus:outline-none" aria-label="Toggle Menu">
+                        <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-rose-100 px-4 pt-3 pb-6 space-y-3">
+            <a href="index.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Beranda</a>
+            <a href="katalog.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Katalog Buket</a>
+            <a href="tentang-kami.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Tentang Kami</a>
+            <a href="artikel.html" class="block py-2 text-base font-semibold text-primary">Artikel & Tips</a>
+            <a href="kritik-saran.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Kritik & Saran</a>
+            <a href="cart.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Keranjang Belanja</a>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- HEADER ARTIKEL -->
+        <section class="py-16 bg-gradient-to-b from-rose-50/70 to-surface border-b border-rose-100/60">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-3">
+                <span class="text-xs font-bold tracking-widest uppercase text-primary">Inspirasi & Edukasi</span>
+                <h1 class="text-3xl sm:text-5xl font-serif font-bold text-gray-900">
+                    Artikel & Panduan Buket Kawat Bulu
+                </h1>
+                <p class="text-gray-500 text-sm sm:text-base max-w-xl mx-auto">
+                    Kumpulan tips merawat buket, rekomendasi hadiah wisuda, dan inspirasi kreasi bunga handmade.
+                </p>
+            </div>
+        </section>
+
+        <!-- LIST ARTIKEL -->
+        <section class="py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Artikel 1 -->
+                    <article class="bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
+                        <div>
+                            <div class="aspect-[16/10] overflow-hidden bg-rose-50">
+                                <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=600&q=80" 
+                                     alt="Cara Merawat Bunga Kawat Bulu" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-6">
+                                <span class="text-xs font-bold text-primary uppercase tracking-wider">Tips Perawatan</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-xl mt-2 leading-snug">
+                                    Cara Merawat Bunga Kawat Bulu agar Awet dan Bebas Debu
+                                </h3>
+                                <p class="text-xs text-gray-500 mt-3 leading-relaxed">
+                                    Bunga kawat bulu memang tidak layu, tetapi debu ruangan bisa menempel seiring berjalannya waktu. Simak langkah mudah membersihkannya dengan kuas lembut...
+                                </p>
+                            </div>
+                        </div>
+                        <div class="px-6 pb-6 pt-2 border-t border-gray-50 flex items-center justify-between text-xs text-gray-400">
+                            <span>Baca 3 Menit</span>
+                            <span class="text-primary font-semibold hover:underline">Baca Selengkapnya &rarr;</span>
+                        </div>
+                    </article>
+
+                    <!-- Artikel 2 -->
+                    <article class="bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
+                        <div>
+                            <div class="aspect-[16/10] overflow-hidden bg-rose-50">
+                                <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=600&q=80" 
+                                     alt="Ide Hadiah Wisuda Bunga Kawat Bulu" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-6">
+                                <span class="text-xs font-bold text-amber-600 uppercase tracking-wider">Momen Wisuda</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-xl mt-2 leading-snug">
+                                    5 Alasan Buket Kawat Bulu Jadi Hadiah Wisuda Paling Berkesan
+                                </h3>
+                                <p class="text-xs text-gray-500 mt-3 leading-relaxed">
+                                    Mulai dari bebas serbuk sari alergi, bisa disimpan sebagai pajangan meja belajar, hingga warna yang bisa disesuaikan dengan almamater kampus...
+                                </p>
+                            </div>
+                        </div>
+                        <div class="px-6 pb-6 pt-2 border-t border-gray-50 flex items-center justify-between text-xs text-gray-400">
+                            <span>Baca 4 Menit</span>
+                            <span class="text-primary font-semibold hover:underline">Baca Selengkapnya &rarr;</span>
+                        </div>
+                    </article>
+
+                    <!-- Artikel 3 -->
+                    <article class="bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
+                        <div>
+                            <div class="aspect-[16/10] overflow-hidden bg-rose-50">
+                                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=80" 
+                                     alt="Inspirasi Warna Buket Pastel" class="w-full h-full object-cover">
+                            </div>
+                            <div class="p-6">
+                                <span class="text-xs font-bold text-emerald-600 uppercase tracking-wider">Tren Desain</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-xl mt-2 leading-snug">
+                                    Inspirasi Paduan Warna Buket Estetik ala Korean Florist
+                                </h3>
+                                <p class="text-xs text-gray-500 mt-3 leading-relaxed">
+                                    Kenapa kombinasi dusty rose, cream, dan sage green selalu terlihat menawan? Pelajari rahasia memilih palet buket kawat bulu yang selaras...
+                                </p>
+                            </div>
+                        </div>
+                        <div class="px-6 pb-6 pt-2 border-t border-gray-50 flex items-center justify-between text-xs text-gray-400">
+                            <span>Baca 3 Menit</span>
+                            <span class="text-primary font-semibold hover:underline">Baca Selengkapnya &rarr;</span>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-950 text-gray-400 py-16 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+                
+                <!-- Col 1: Brand -->
+                <div class="space-y-4 md:col-span-1">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                            <i data-lucide="flower-2" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xl font-serif font-bold text-white">PipeCleanerFlower</span>
+                    </div>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        Studio kreasi buket bunga kawat bulu premium yang awet selamanya. Menyempurnakan setiap kenangan manis wisuda dan hari spesialmu.
+                    </p>
+                    <div class="flex space-x-3 text-gray-400">
+                        <a href="#" class="p-2 bg-gray-900 rounded-full hover:text-primary transition" aria-label="Instagram">
+                            <i data-lucide="instagram" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#" class="p-2 bg-gray-900 rounded-full hover:text-primary transition" aria-label="TikTok">
+                            <i data-lucide="music" class="w-4 h-4"></i>
+                        </a>
+                        <a href="https://wa.me/6283821738777" target="_blank" class="p-2 bg-gray-900 rounded-full hover:text-primary transition" aria-label="WhatsApp">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Navigasi -->
+                <div>
+                    <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Navigasi</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="index.html" class="hover:text-primary transition">Beranda</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Katalog Buket</a></li>
+                        <li><a href="tentang-kami.html" class="hover:text-primary transition">Tentang Kami</a></li>
+                        <li><a href="artikel.html" class="hover:text-primary transition">Artikel & Tips</a></li>
+                        <li><a href="kritik-saran.html" class="hover:text-primary transition">Kritik & Saran</a></li>
+                        <li><a href="index.html#faq" class="hover:text-primary transition">FAQ & Bantuan</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Produk Populer -->
+                <div>
+                    <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Koleksi Terpopuler</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="katalog.html" class="hover:text-primary transition">Bloom Box Special</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Buket Mawar Pink</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Buket Mawar Mini</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Buket Bunga Matahari</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Custom Buket Wisuda</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Jam Operasional & Pengiriman -->
+                <div>
+                    <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Informasi Operasional</h4>
+                    <p class="text-xs text-gray-400 mb-2">
+                        <strong class="text-white">Senin - Sabtu:</strong> 08.00 - 20.00 WIB
+                    </p>
+                    <p class="text-xs text-gray-400 mb-4">
+                        <strong class="text-white">Minggu / Tanggal Merah:</strong> Tetap menerima pesanan
+                    </p>
+                    <span class="inline-flex items-center space-x-1.5 text-emerald-400 text-xs bg-emerald-950/40 border border-emerald-800/40 px-3 py-1.5 rounded-lg">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                        <span>Menerima pesanan seluruh Indonesia</span>
+                    </span>
+                </div>
+
+            </div>
+
+            <!-- Bottom Copyright -->
+            <div class="pt-8 border-t border-gray-800 text-center text-xs text-gray-500 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p>© 2026 PipeCleanerFlower Studio. All Rights Reserved.</p>
+                <p class="text-gray-400">Dibuat dengan ❤️ untuk momen spesialmu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/cart.js"></script>
+    <script>
+        lucide.createIcons();
+        const mobileBtn = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

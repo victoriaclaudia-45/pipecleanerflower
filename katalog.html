@@ -1,0 +1,1615 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Buket Lengkap | PipeCleanerFlower Studio</title>
+    <meta name="description" content="Katalog lengkap buket bunga kawat bulu (pipe cleaner) handmade. Pilihan Bloom Box, Buket Mawar, Tulip, Bunga Matahari, dan Custom Buket Wisuda.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Playfair Display & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#d9777f',
+                            hover: '#c4636b',
+                            light: '#fdf2f4',
+                            dark: '#a84c54'
+                        },
+                        secondary: '#e8a598',
+                        accent: '#f59e0b',
+                        surface: '#faf7f5'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Poppins"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #faf7f5;
+        }
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased selection:bg-primary/20 selection:text-primary-dark min-h-screen flex flex-col justify-between">
+
+    <!-- TOP ANNOUNCEMENT BAR -->
+    <div class="bg-primary text-white text-xs md:text-sm py-2 px-4 text-center font-medium tracking-wide">
+        ✨ Promo Spesial: <span class="font-bold underline">Gratis Kartu Ucapan & Pita Satin</span> untuk setiap pemesanan buket!
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="bg-white/95 backdrop-blur-md sticky top-0 z-40 border-b border-rose-100/70 transition-all duration-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="index.html" class="group flex items-center space-x-2">
+                    <div class="w-10 h-10 rounded-full bg-primary-light flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+                        <i data-lucide="flower-2" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <span class="text-2xl font-serif font-bold text-gray-900 tracking-tight block leading-none">
+                            PipeCleanerFlower
+                        </span>
+                        <span class="text-xs font-medium text-primary tracking-[0.25em] uppercase block mt-1">
+                            Studio Craft
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Menu -->
+                <nav class="hidden md:flex items-center space-x-7 text-sm font-medium text-gray-600">
+                    <a href="index.html" class="hover:text-primary transition-colors">Beranda</a>
+                    <a href="katalog.html" class="text-primary font-semibold border-b-2 border-primary pb-1">Katalog Buket</a>
+                    <a href="tentang-kami.html" class="hover:text-primary transition-colors">Tentang Kami</a>
+                    <a href="artikel.html" class="hover:text-primary transition-colors">Artikel & Tips</a>
+                    <a href="kritik-saran.html" class="hover:text-primary transition-colors">Kritik & Saran</a>
+                    <a href="index.html#faq" class="hover:text-primary transition-colors">FAQ</a>
+                </nav>
+
+                <!-- Desktop CTA & Cart -->
+                <div class="hidden md:flex items-center space-x-3">
+                    <a href="cart.html" class="relative p-2.5 rounded-full text-gray-700 hover:text-primary hover:bg-rose-50 transition" title="Keranjang Belanja">
+                        <i data-lucide="shopping-cart" class="w-5 h-5"></i>
+                        <span class="cart-badge hidden absolute -top-1 -right-1 bg-primary text-white text-[10px] font-bold rounded-full h-5 w-5 flex items-center justify-center">0</span>
+                    </a>
+                    <a href="index.html#beranda" class="inline-flex items-center space-x-2 bg-primary hover:bg-primary-hover text-white px-5 py-2.5 rounded-full text-sm font-medium transition shadow-sm">
+                        <i data-lucide="sparkles" class="w-4 h-4"></i>
+                        <span>Custom Buket</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu & Cart Button -->
+                <div class="flex items-center space-x-2 md:hidden">
+                    <a href="cart.html" class="relative p-2 rounded-lg text-gray-700 hover:text-primary" title="Keranjang Belanja">
+                        <i data-lucide="shopping-cart" class="w-6 h-6"></i>
+                        <span class="cart-badge hidden absolute -top-1 -right-1 bg-primary text-white text-[10px] font-bold rounded-full h-4 w-4 flex items-center justify-center">0</span>
+                    </a>
+                    <button id="mobile-menu-button" class="p-2 rounded-lg text-gray-600 hover:text-primary hover:bg-rose-50 focus:outline-none" aria-label="Toggle Menu">
+                        <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-rose-100 px-4 pt-3 pb-6 space-y-3">
+            <a href="index.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Beranda</a>
+            <a href="katalog.html" class="block py-2 text-base font-semibold text-primary">Katalog Buket</a>
+            <a href="tentang-kami.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Tentang Kami</a>
+            <a href="artikel.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Artikel & Tips</a>
+            <a href="kritik-saran.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Kritik & Saran</a>
+            <a href="cart.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Keranjang Belanja</a>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- HEADER KATALOG -->
+        <section class="py-12 bg-gradient-to-b from-rose-50/70 to-surface border-b border-rose-100/60">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <span class="text-xs font-bold tracking-widest uppercase text-primary">Pilihan Koleksi Lengkap</span>
+                <h1 class="text-3xl sm:text-5xl font-serif font-bold text-gray-900 mt-2">
+                    Katalog Buket Bunga Kawat Bulu
+                </h1>
+                <p class="text-gray-500 text-sm sm:text-base mt-3 max-w-2xl mx-auto">
+                    Temukan berbagai bentuk rangkaian &amp; kategori momen spesial. Bunga kawat bulu handmade yang awet selamanya untuk setiap perayaanmu.
+                </p>
+                
+                <!-- Search & Filters Container -->
+                <div class="mt-8 max-w-2xl mx-auto flex items-center bg-white rounded-full p-2 border border-rose-200/80 shadow-sm focus-within:border-primary focus-within:ring-2 focus-within:ring-primary/20 transition">
+                    <i data-lucide="search" class="w-5 h-5 text-gray-400 ml-3"></i>
+                    <input type="text" id="search-input" onkeyup="filterCatalog()" placeholder="Cari hand bouquet, bloom box, standing flower, bunga papan, wisuda..." 
+                           class="w-full px-3 py-2 text-sm bg-transparent outline-none text-gray-700 placeholder-gray-400">
+                    <button onclick="clearSearch()" class="text-gray-400 hover:text-gray-600 px-2 text-xs" title="Reset cari">
+                        <i data-lucide="x" class="w-4 h-4"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- EKSPLORASI KATEGORI ALA DELOVERY: BENTUK RANGKAIAN & OCCASION -->
+        <section class="py-10 bg-white border-b border-rose-100/70">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+
+                <!-- Bagian 1: Pilih Kategori Bentuk Rangkaian (10 Bentuk) -->
+                <div>
+                    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-5">
+                        <div>
+                            <span class="text-[11px] font-bold tracking-widest uppercase text-primary">Pilih Kategori</span>
+                            <h2 class="text-xl sm:text-2xl font-serif font-bold text-gray-900 mt-0.5">
+                                Bentuk &amp; Jenis Rangkaian Bunga
+                            </h2>
+                        </div>
+                        <button onclick="setBentuk('all', true)" class="text-xs font-semibold text-primary hover:text-primary-hover inline-flex items-center space-x-1 self-start sm:self-auto">
+                            <span>Tampilkan Semua Bentuk</span>
+                            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                        </button>
+                    </div>
+                    <div id="shape-cards-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
+                        <!-- Rendered dynamically from SHAPES config -->
+                    </div>
+                </div>
+
+                <!-- Bagian 2: Explore by Occasion (23 Momen Spesial) -->
+                <div class="pt-8 border-t border-rose-100/80">
+                    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-5">
+                        <div>
+                            <span class="text-[11px] font-bold tracking-widest uppercase text-primary">Explore Our Occasions</span>
+                            <h2 class="text-xl sm:text-2xl font-serif font-bold text-gray-900 mt-0.5">
+                                Jenis Acara &amp; Momen Spesial
+                            </h2>
+                        </div>
+                        <div class="flex items-center space-x-3 self-start sm:self-auto">
+                            <button id="toggle-occasions-btn" onclick="toggleAllOccasions()" class="text-xs font-medium text-gray-600 hover:text-primary bg-rose-50/70 hover:bg-rose-100/70 px-3 py-1.5 rounded-full transition">
+                                Ringkas Tampilan
+                            </button>
+                            <button onclick="setMomen('all', true)" class="text-xs font-semibold text-primary hover:text-primary-hover inline-flex items-center space-x-1">
+                                <span>Semua Momen</span>
+                                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div id="occasion-cards-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2.5 sm:gap-3">
+                        <!-- Rendered dynamically from OCCASIONS config -->
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- KATALOG GRID & ACTIVE FILTER BAR -->
+        <section id="katalog-produk" class="py-12 scroll-mt-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Active Filter Controls & Dropdowns -->
+                <div class="mb-10 bg-white p-4 sm:p-5 rounded-2xl border border-rose-100 shadow-sm space-y-4">
+                    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                        <!-- Status & Quick Dropdowns -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 flex-1">
+                            <div class="flex items-center space-x-2">
+                                <label for="bentuk-select" class="text-xs font-bold uppercase tracking-wider text-gray-500 whitespace-nowrap flex items-center">
+                                    <i data-lucide="flower" class="w-3.5 h-3.5 mr-1.5 text-primary"></i> Bentuk:
+                                </label>
+                                <select id="bentuk-select" onchange="setBentuk(this.value, false)" class="w-full bg-surface border border-rose-200/80 rounded-xl px-3 py-2 text-xs font-medium text-gray-700 outline-none focus:border-primary">
+                                    <option value="all">Semua Bentuk Rangkaian</option>
+                                </select>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <label for="momen-select" class="text-xs font-bold uppercase tracking-wider text-gray-500 whitespace-nowrap flex items-center">
+                                    <i data-lucide="sparkles" class="w-3.5 h-3.5 mr-1.5 text-primary"></i> Occasion:
+                                </label>
+                                <select id="momen-select" onchange="setMomen(this.value, false)" class="w-full bg-surface border border-rose-200/80 rounded-xl px-3 py-2 text-xs font-medium text-gray-700 outline-none focus:border-primary">
+                                    <option value="all">Semua Jenis Acara / Occasion</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Sort Dropdown & Reset -->
+                        <div class="flex items-center justify-between lg:justify-end space-x-3 text-xs text-gray-500">
+                            <div class="flex items-center space-x-2">
+                                <span class="whitespace-nowrap">Urutkan:</span>
+                                <select id="sort-select" onchange="sortCatalog()" class="bg-surface border border-rose-200/80 rounded-xl px-3 py-2 text-xs font-medium text-gray-700 outline-none focus:border-primary">
+                                    <option value="featured">Paling Populer</option>
+                                    <option value="price-low">Harga: Rendah ke Tinggi</option>
+                                    <option value="price-high">Harga: Tinggi ke Rendah</option>
+                                </select>
+                            </div>
+                            <button id="reset-filter-btn" onclick="resetAllFilters()" class="hidden px-3 py-2 rounded-xl bg-rose-50 text-primary hover:bg-primary hover:text-white font-semibold transition whitespace-nowrap">
+                                Reset Filter
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Quick Popular Filter Pills -->
+                    <div class="flex flex-wrap items-center gap-2 pt-3 border-t border-rose-50">
+                        <span class="text-[11px] font-semibold text-gray-400 uppercase tracking-wider mr-1">Filter Cepat:</span>
+                        <button onclick="setBentuk('all', false)" data-filter-bentuk="all" class="bentuk-pill active px-3 py-1 rounded-full text-xs font-medium bg-primary text-white shadow-sm transition">
+                            Semua Bentuk
+                        </button>
+                        <button onclick="setBentuk('buket', false)" data-filter-bentuk="buket" class="bentuk-pill px-3 py-1 rounded-full text-xs font-medium bg-surface text-gray-600 hover:bg-rose-50 border border-gray-200 transition">
+                            Hand Bouquet
+                        </button>
+                        <button onclick="setBentuk('box', false)" data-filter-bentuk="box" class="bentuk-pill px-3 py-1 rounded-full text-xs font-medium bg-surface text-gray-600 hover:bg-rose-50 border border-gray-200 transition">
+                            Flower Box
+                        </button>
+                        <button onclick="setBentuk('pot', false)" data-filter-bentuk="pot" class="bentuk-pill px-3 py-1 rounded-full text-xs font-medium bg-surface text-gray-600 hover:bg-rose-50 border border-gray-200 transition">
+                            Table Bouquet
+                        </button>
+                        <button onclick="setBentuk('standing', false)" data-filter-bentuk="standing" class="bentuk-pill px-3 py-1 rounded-full text-xs font-medium bg-surface text-gray-600 hover:bg-rose-50 border border-gray-200 transition">
+                            Standing Flower
+                        </button>
+                        <button onclick="setBentuk('papan', false)" data-filter-bentuk="papan" class="bentuk-pill px-3 py-1 rounded-full text-xs font-medium bg-surface text-gray-600 hover:bg-rose-50 border border-gray-200 transition">
+                            Bunga Papan
+                        </button>
+                        <button onclick="setBentuk('paper-flower', false)" data-filter-bentuk="paper-flower" class="bentuk-pill px-3 py-1 rounded-full text-xs font-medium bg-surface text-gray-600 hover:bg-rose-50 border border-gray-200 transition">
+                            Paper Flower
+                        </button>
+                        <button onclick="setBentuk('money', false)" data-filter-bentuk="money" class="bentuk-pill px-3 py-1 rounded-full text-xs font-medium bg-surface text-gray-600 hover:bg-rose-50 border border-gray-200 transition">
+                            Buket Uang
+                        </button>
+                        <button onclick="setBentuk('balon', false)" data-filter-bentuk="balon" class="bentuk-pill px-3 py-1 rounded-full text-xs font-medium bg-surface text-gray-600 hover:bg-rose-50 border border-gray-200 transition">
+                            Buket Balon
+                        </button>
+                        <button onclick="setBentuk('hampers', false)" data-filter-bentuk="hampers" class="bentuk-pill px-3 py-1 rounded-full text-xs font-medium bg-surface text-gray-600 hover:bg-rose-50 border border-gray-200 transition">
+                            Parcel &amp; Hampers
+                        </button>
+                        <button onclick="setBentuk('pertangkai', false)" data-filter-bentuk="pertangkai" class="bentuk-pill px-3 py-1 rounded-full text-xs font-medium bg-surface text-gray-600 hover:bg-rose-50 border border-gray-200 transition">
+                            Pertangkai
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Products Grid (1 Baris 3 Produk pada Layar Desktop) -->
+                <div id="catalog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Produk 1: Bloom Box Special Romance -->
+                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                         data-bentuk="box" data-momen="anniversary" data-name="bloom box special romance" data-price="75000">
+                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                            <img src="assets/1a752ef5-a8cb-4b9f-aeed-f94067ab9743.jpg" 
+                                 alt="Bloom Box Special" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-primary text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Bloom Box</span>
+                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Anniversary</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Box Series • Romantis</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Bloom Box Special Romance</h3>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Rangkaian bunga kawat bulu di box bundar premium dengan pita satin & free greeting card.</p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100">
+                                <div class="flex items-baseline justify-between mb-3">
+                                    <span class="text-xs text-gray-400">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 75.000</span>
+                                </div>
+                                <button onclick="addToCart({ id: 'p1', name: 'Bloom Box Special Romance', price: 'Rp 75.000', priceNum: 75000, image: 'assets/1a752ef5-a8cb-4b9f-aeed-f94067ab9743.jpg' })" 
+                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                                    <span>Tambah ke Keranjang</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 2: Buket Mawar Pink Korean Style -->
+                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                         data-bentuk="buket" data-momen="ultah" data-name="buket mawar pink korean style" data-price="60000">
+                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                            <img src="assets/637a1dbb-1f89-4529-a6a8-b2e76c0d143b.jpg" 
+                                 alt="Buket Mawar Pink" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-rose-500 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Buket</span>
+                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Ulang Tahun</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Rose Series • Pastel</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Buket Mawar Pink Korean</h3>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Perpaduan mawar dusty pink & rose lembut dengan wrapping Korean style berlapis.</p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100">
+                                <div class="flex items-baseline justify-between mb-3">
+                                    <span class="text-xs text-gray-400">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 60.000</span>
+                                </div>
+                                <button onclick="addToCart({ id: 'p2', name: 'Buket Mawar Pink Korean', price: 'Rp 60.000', priceNum: 60000, image: 'assets/637a1dbb-1f89-4529-a6a8-b2e76c0d143b.jpg' })" 
+                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                                    <span>Tambah ke Keranjang</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 3: Mawar Merah Velvet Pertangkai -->
+                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                         data-bentuk="pertangkai" data-momen="anniversary" data-name="mawar merah velvet pertangkai" data-price="25000">
+                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                            <img src="assets/p3-mawar-merah-pertangkai.jpg" 
+                                 alt="Mawar Merah Pertangkai" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Pertangkai</span>
+                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Anniversary</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Single Stem • Velvet</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Mawar Merah Velvet</h3>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Satu tangkai mawar merah klasik bludru kawat bulu dengan pita satin mewah.</p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100">
+                                <div class="flex items-baseline justify-between mb-3">
+                                    <span class="text-xs text-gray-400">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 25.000</span>
+                                </div>
+                                <button onclick="addToCart({ id: 'p3', name: 'Mawar Merah Velvet', price: 'Rp 25.000', priceNum: 25000, image: 'assets/p3-mawar-merah-pertangkai.jpg' })" 
+                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                                    <span>Tambah ke Keranjang</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 4: Buket Wisuda Teddy & Rose -->
+                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                         data-bentuk="buket" data-momen="wisuda" data-name="buket wisuda teddy rose kelulusan" data-price="85000">
+                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                            <img src="assets/p4-buket-wisuda-teddy.jpg" 
+                                 alt="Buket Wisuda Teddy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-amber-500 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Buket</span>
+                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Wisuda</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Graduation Edition</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Buket Wisuda Teddy & Rose</h3>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Kombinasi boneka wisuda bertoga dan rangkaian bunga kawat bulu warna kampus.</p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100">
+                                <div class="flex items-baseline justify-between mb-3">
+                                    <span class="text-xs text-gray-400">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 85.000</span>
+                                </div>
+                                <button onclick="addToCart({ id: 'p4', name: 'Buket Wisuda Teddy & Rose', price: 'Rp 85.000', priceNum: 85000, image: 'assets/p4-buket-wisuda-teddy.jpg' })" 
+                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                                    <span>Tambah ke Keranjang</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 5: Buket Tulip Pastel Delight -->
+                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                         data-bentuk="buket" data-momen="ultah" data-name="buket tulip pastel delight" data-price="50000">
+                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                            <img src="assets/22de7c94-b9e1-497b-8402-ff4abdeacca3.jpg" 
+                                 alt="Buket Tulip Pastel" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-rose-500 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Buket</span>
+                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Ulang Tahun</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Tulip Series • Pastel</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Buket Tulip Pastel Delight</h3>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Bunga tulip kawat bulu warna pastel estetik dengan nuansa ceria dan menenangkan.</p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100">
+                                <div class="flex items-baseline justify-between mb-3">
+                                    <span class="text-xs text-gray-400">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 50.000</span>
+                                </div>
+                                <button onclick="addToCart({ id: 'p5', name: 'Buket Tulip Pastel Delight', price: 'Rp 50.000', priceNum: 50000, image: 'assets/22de7c94-b9e1-497b-8402-ff4abdeacca3.jpg' })" 
+                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                                    <span>Tambah ke Keranjang</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 6: Bloom Box Pure White Wedding -->
+                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                         data-bentuk="box" data-momen="pernikahan" data-name="bloom box pure white wedding" data-price="95000">
+                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                            <img src="assets/p6-bloom-box-white.jpg" 
+                                 alt="Bloom Box Wedding" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-primary text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Bloom Box</span>
+                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Pernikahan</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Wedding Edition • Luxury</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Bloom Box Pure White</h3>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Rangkaian mawar putih elegan bertabur mutiara halus untuk hantaran dan seserahan.</p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100">
+                                <div class="flex items-baseline justify-between mb-3">
+                                    <span class="text-xs text-gray-400">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 95.000</span>
+                                </div>
+                                <button onclick="addToCart({ id: 'p6', name: 'Bloom Box Pure White', price: 'Rp 95.000', priceNum: 95000, image: 'assets/p6-bloom-box-white.jpg' })" 
+                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                                    <span>Tambah ke Keranjang</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 7: Bunga Matahari Cerah Pertangkai -->
+                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                         data-bentuk="pertangkai" data-momen="wisuda" data-name="bunga matahari cerah pertangkai wisuda" data-price="28000">
+                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                            <img src="assets/p7-matahari-pertangkai.jpg" 
+                                 alt="Bunga Matahari Pertangkai" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Pertangkai</span>
+                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Wisuda</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Sunflower Series</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Matahari Cerah Pertangkai</h3>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Satu tangkai bunga matahari besar kawat bulu cerah pembawa aura semangat kelulusan.</p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100">
+                                <div class="flex items-baseline justify-between mb-3">
+                                    <span class="text-xs text-gray-400">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 28.000</span>
+                                </div>
+                                <button onclick="addToCart({ id: 'p7', name: 'Matahari Cerah Pertangkai', price: 'Rp 28.000', priceNum: 28000, image: 'assets/p7-matahari-pertangkai.jpg' })" 
+                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                                    <span>Tambah ke Keranjang</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 8: Buket Mawar Mini Sidang -->
+                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                         data-bentuk="buket" data-momen="wisuda" data-name="buket mawar mini sidang wisuda" data-price="40000">
+                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                            <img src="assets/c4b9fddb-f9aa-4f32-a356-861a17d31be4.jpg" 
+                                 alt="Buket Mawar Mini" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-rose-500 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Buket</span>
+                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Wisuda</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Mini Bouquet</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Buket Mawar Mini Sidang</h3>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Buket mungil manis yang cocok untuk kado sidang komprehensif atau bingkisan teman.</p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100">
+                                <div class="flex items-baseline justify-between mb-3">
+                                    <span class="text-xs text-gray-400">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 40.000</span>
+                                </div>
+                                <button onclick="addToCart({ id: 'p8', name: 'Buket Mawar Mini Sidang', price: 'Rp 40.000', priceNum: 40000, image: 'assets/c4b9fddb-f9aa-4f32-a356-861a17d31be4.jpg' })" 
+                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                                    <span>Tambah ke Keranjang</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 9: Pot Keramik Bunga Daisy Mini -->
+                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                         data-bentuk="pot" data-momen="ultah" data-name="pot keramik bunga daisy mini meja" data-price="45000">
+                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                            <img src="assets/f7b4e055-3e2a-45f3-8299-c46a3c05bed1.jpg" 
+                                 alt="Pot Daisy Mini" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-indigo-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Pot & Vas</span>
+                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Ulang Tahun</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Home Decor Series</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Pot Keramik Daisy Mini</h3>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Rangkaian bunga daisy kawat bulu di pot mungil estetik, cocok untuk hiasan meja belajar/kerja.</p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100">
+                                <div class="flex items-baseline justify-between mb-3">
+                                    <span class="text-xs text-gray-400">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 45.000</span>
+                                </div>
+                                <button onclick="addToCart({ id: 'p9', name: 'Pot Keramik Daisy Mini', price: 'Rp 45.000', priceNum: 45000, image: 'assets/f7b4e055-3e2a-45f3-8299-c46a3c05bed1.jpg' })" 
+                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                                    <span>Tambah ke Keranjang</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 10: Buket Pengantin Bridal Callalily & Rose -->
+                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                         data-bentuk="buket" data-momen="pernikahan" data-name="buket pengantin bridal callalily rose wedding" data-price="120000">
+                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                            <img src="assets/p10-buket-pengantin-callalily.jpg" 
+                                 alt="Buket Pengantin Bridal" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-rose-500 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Buket</span>
+                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Pernikahan</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Bridal Series • Luxury</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Buket Pengantin Callalily</h3>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Hand bouquet pengantin mewah paduan callalily putih & mawar champagne abadi tanpa layu.</p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100">
+                                <div class="flex items-baseline justify-between mb-3">
+                                    <span class="text-xs text-gray-400">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 120.000</span>
+                                </div>
+                                <button onclick="addToCart({ id: 'p10', name: 'Buket Pengantin Callalily', price: 'Rp 120.000', priceNum: 120000, image: 'assets/p10-buket-pengantin-callalily.jpg' })" 
+                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                                    <span>Tambah ke Keranjang</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 11: Tulip Belanda Pastel Pertangkai -->
+                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                         data-bentuk="pertangkai" data-momen="anniversary" data-name="tulip belanda pastel pertangkai" data-price="22000">
+                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                            <img src="assets/p11-tulip-pertangkai.jpg" 
+                                 alt="Tulip Pertangkai" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Pertangkai</span>
+                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Anniversary</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Single Stem • Sweet</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Tulip Pastel Pertangkai</h3>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Tangkai tulip anggun berbalut mika transparan & pita satin, simpel nan manis.</p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100">
+                                <div class="flex items-baseline justify-between mb-3">
+                                    <span class="text-xs text-gray-400">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 22.000</span>
+                                </div>
+                                <button onclick="addToCart({ id: 'p11', name: 'Tulip Pastel Pertangkai', price: 'Rp 22.000', priceNum: 22000, image: 'assets/p11-tulip-pertangkai.jpg' })" 
+                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                                    <span>Tambah ke Keranjang</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 12: Bloom Box Matahari & Bunga Liar -->
+                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                         data-bentuk="box" data-momen="wisuda" data-name="bloom box matahari bunga liar wisuda" data-price="80000">
+                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                            <img src="assets/p12-bloom-box-sunshine.jpg" 
+                                 alt="Bloom Box Matahari" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-primary text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Bloom Box</span>
+                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Wisuda</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Box Series • Cheer</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Bloom Box Sunshine</h3>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Box kayu estetik berisi kombinasi bunga matahari cerah, daisy, mawar &amp; daun eucalyptus kawat bulu.</p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100">
+                                <div class="flex items-baseline justify-between mb-3">
+                                    <span class="text-xs text-gray-400">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 80.000</span>
+                                </div>
+                                <button onclick="addToCart({ id: 'p12', name: 'Bloom Box Sunshine', price: 'Rp 80.000', priceNum: 80000, image: 'assets/p12-bloom-box-sunshine.jpg' })" 
+                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                                    <span>Tambah ke Keranjang</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 13: Buket Lilac Lavender Dream -->
+                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                         data-bentuk="buket" data-momen="ultah" data-name="buket lilac lavender dream ultah" data-price="65000">
+                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                            <img src="assets/0c80fb53-e257-446a-9cec-9f1c34338ea6.jpg" 
+                                 alt="Buket Lilac Lavender" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-rose-500 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Buket</span>
+                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Ulang Tahun</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Lavender Series</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Buket Lilac Lavender</h3>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Nuansa ungu pastel estetik yang menyejukkan hati, kado ulang tahun paling favorit.</p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100">
+                                <div class="flex items-baseline justify-between mb-3">
+                                    <span class="text-xs text-gray-400">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 65.000</span>
+                                </div>
+                                <button onclick="addToCart({ id: 'p13', name: 'Buket Lilac Lavender', price: 'Rp 65.000', priceNum: 65000, image: 'assets/0c80fb53-e257-446a-9cec-9f1c34338ea6.jpg' })" 
+                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                                    <span>Tambah ke Keranjang</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 14: Vas Meja Bunga Hydrangea Pastel -->
+                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                         data-bentuk="pot" data-momen="anniversary" data-name="vas meja bunga hydrangea pastel anniversary" data-price="58000">
+                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                            <img src="assets/87dcc204-ac18-40ce-989f-c80d196a181b.jpg" 
+                                 alt="Vas Bunga Hydrangea" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-indigo-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Pot & Vas</span>
+                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Anniversary</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Vase Series • Rustic</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Vas Bunga Hydrangea</h3>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Kelopak hydrangea lebat dalam vas kaca mini dengan aksen tali rami estetik rustic.</p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100">
+                                <div class="flex items-baseline justify-between mb-3">
+                                    <span class="text-xs text-gray-400">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 58.000</span>
+                                </div>
+                                <button onclick="addToCart({ id: 'p14', name: 'Vas Bunga Hydrangea', price: 'Rp 58.000', priceNum: 58000, image: 'assets/87dcc204-ac18-40ce-989f-c80d196a181b.jpg' })" 
+                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                                    <span>Tambah ke Keranjang</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 15: Bunga Peony Cantik Pertangkai -->
+                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                         data-bentuk="pertangkai" data-momen="pernikahan" data-name="bunga peony cantik pertangkai pernikahan" data-price="30000">
+                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                            <img src="assets/6ac276f8-166c-45e2-a668-df5de2d09943.jpg" 
+                                 alt="Bunga Peony Pertangkai" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Pertangkai</span>
+                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Pernikahan</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Peony Series • Bloom</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Peony Mekar Pertangkai</h3>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Kuntum peony mekar mewah bertingkat banyak helai, simbol kemakmuran dan cinta abadi.</p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100">
+                                <div class="flex items-baseline justify-between mb-3">
+                                    <span class="text-xs text-gray-400">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 30.000</span>
+                                </div>
+                                <button onclick="addToCart({ id: 'p15', name: 'Peony Mekar Pertangkai', price: 'Rp 30.000', priceNum: 30000, image: 'assets/6ac276f8-166c-45e2-a668-df5de2d09943.jpg' })" 
+                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                                    <span>Tambah ke Keranjang</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 16: Bloom Box Exclusive Anniversary Heart -->
+                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                         data-bentuk="box" data-momen="anniversary" data-name="bloom box exclusive anniversary heart love" data-price="110000">
+                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                            <img src="assets/1a752ef5-a8cb-4b9f-aeed-f94067ab9743.jpg" 
+                                 alt="Bloom Box Heart" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-primary text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Bloom Box</span>
+                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Anniversary</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Heart Series • Premium</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Bloom Box Heart Deluxe</h3>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Box bentuk hati berisi gradasi mawar merah maroon & blush pink dengan lampu peri (fairy lights).</p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100">
+                                <div class="flex items-baseline justify-between mb-3">
+                                    <span class="text-xs text-gray-400">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 110.000</span>
+                                </div>
+                                <button onclick="addToCart({ id: 'p16', name: 'Bloom Box Heart Deluxe', price: 'Rp 110.000', priceNum: 110000, image: 'assets/1a752ef5-a8cb-4b9f-aeed-f94067ab9743.jpg' })" 
+                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                                    <span>Tambah ke Keranjang</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 17: Buket Rustic Sunflower & Cotton -->
+                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                         data-bentuk="buket" data-momen="wisuda" data-name="buket rustic sunflower cotton wisuda" data-price="70000">
+                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                            <img src="assets/23657557-ff49-40fa-ab63-7d1ec7692c01.jpg" 
+                                 alt="Buket Rustic Sunflower" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-rose-500 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Buket</span>
+                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Wisuda</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Rustic Series</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Buket Rustic Sunflower</h3>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Perpaduan bunga matahari cerah & kapas putih kawat bulu bertema vintage aesthetic.</p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100">
+                                <div class="flex items-baseline justify-between mb-3">
+                                    <span class="text-xs text-gray-400">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 70.000</span>
+                                </div>
+                                <button onclick="addToCart({ id: 'p17', name: 'Buket Rustic Sunflower', price: 'Rp 70.000', priceNum: 70000, image: 'assets/23657557-ff49-40fa-ab63-7d1ec7692c01.jpg' })" 
+                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                                    <span>Tambah ke Keranjang</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 18: Boutonniere Jas Pengantin Pria -->
+                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                         data-bentuk="pertangkai" data-momen="pernikahan" data-name="boutonniere corsage jas pengantin pria pernikahan" data-price="35000">
+                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                            <img src="assets/p18-boutonniere-jas.jpg" 
+                                 alt="Boutonniere Pengantin" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Pertangkai</span>
+                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Pernikahan</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Groom Edition</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Boutonniere Jas Pengantin</h3>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Korsase saku jas pengantin pria berbahan kawat bulu premium dengan peniti kuat.</p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100">
+                                <div class="flex items-baseline justify-between mb-3">
+                                    <span class="text-xs text-gray-400">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 35.000</span>
+                                </div>
+                                <button onclick="addToCart({ id: 'p18', name: 'Boutonniere Jas Pengantin', price: 'Rp 35.000', priceNum: 35000, image: 'assets/p18-boutonniere-jas.jpg' })" 
+                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                                    <span>Tambah ke Keranjang</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 19: Pot Meja Kaktus & Succulent Chenille -->
+                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                         data-bentuk="pot" data-momen="ultah" data-name="pot meja kaktus succulent chenille ultah" data-price="42000">
+                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                            <img src="assets/p19-pot-kaktus.jpg" 
+                                 alt="Pot Kaktus Chenille" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-indigo-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Pot & Vas</span>
+                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Ulang Tahun</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Succulent Series</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Pot Kaktus Chenille</h3>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Kaktus kawat bulu mini yang menggemaskan dengan bunga merah kecil, tanpa perlu disiram.</p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100">
+                                <div class="flex items-baseline justify-between mb-3">
+                                    <span class="text-xs text-gray-400">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 42.000</span>
+                                </div>
+                                <button onclick="addToCart({ id: 'p19', name: 'Pot Kaktus Chenille', price: 'Rp 42.000', priceNum: 42000, image: 'assets/p19-pot-kaktus.jpg' })" 
+                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                                    <span>Tambah ke Keranjang</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 20: Grand Royale Celebration Bloom Box -->
+                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                         data-bentuk="box" data-momen="anniversary" data-name="grand royale celebration bloom box anniversary" data-price="150000">
+                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                            <img src="assets/54db0609-73a5-4c90-92e4-4183f2d37323.jpg" 
+                                 alt="Grand Royale Bloom Box" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 left-3 bg-primary text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Bloom Box</span>
+                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Anniversary</span>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col justify-between">
+                            <div>
+                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Deluxe Royale Series</span>
+                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Grand Royale Bloom Box</h3>
+                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Box akrilik transparan jumbo berisi 25+ tangkai aneka bunga kawat bulu mewah & pita emas.</p>
+                            </div>
+                            <div class="mt-6 pt-4 border-t border-gray-100">
+                                <div class="flex items-baseline justify-between mb-3">
+                                    <span class="text-xs text-gray-400">Harga</span>
+                                    <span class="text-xl font-bold text-primary">Rp 150.000</span>
+                                </div>
+                                <button onclick="addToCart({ id: 'p20', name: 'Grand Royale Bloom Box', price: 'Rp 150.000', priceNum: 150000, image: 'assets/54db0609-73a5-4c90-92e4-4183f2d37323.jpg' })" 
+                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                                    <span>Tambah ke Keranjang</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Empty State jika pencarian tidak ditemukan -->
+                <div id="empty-state" class="hidden text-center py-16">
+                    <div class="w-16 h-16 rounded-full bg-rose-50 text-primary flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="search-x" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-serif font-bold text-gray-900 text-xl">Buket Tidak Ditemukan</h3>
+                    <p class="text-gray-500 text-xs sm:text-sm mt-1">Coba gunakan kata kunci lain atau ubah pilihan kategori di atas.</p>
+                    <button onclick="resetAllFilters()" class="mt-4 px-5 py-2.5 bg-primary text-white rounded-full text-xs font-semibold hover:bg-primary-hover transition">
+                        Reset Semua Filter
+                    </button>
+                </div>
+
+                <!-- See More Button Container -->
+                <div id="see-more-container" class="mt-14 text-center">
+                    <button id="see-more-btn" onclick="showMoreProducts()" 
+                            class="inline-flex items-center space-x-2 bg-primary hover:bg-primary-hover text-white px-9 py-3.5 rounded-full font-semibold text-sm transition shadow-md shadow-primary/25 hover:shadow-lg hover:-translate-y-0.5">
+                        <span>See More</span>
+                        <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                    </button>
+                    <p id="showing-text" class="text-xs text-gray-400 mt-3">Menampilkan <span id="current-shown-count" class="font-semibold text-gray-600">6</span> dari <span id="total-matching-count" class="font-semibold text-gray-600">35</span> produk</p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-950 text-gray-400 py-16 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+                
+                <!-- Col 1: Brand -->
+                <div class="space-y-4 md:col-span-1">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                            <i data-lucide="flower-2" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xl font-serif font-bold text-white">PipeCleanerFlower</span>
+                    </div>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        Studio kreasi buket bunga kawat bulu premium yang awet selamanya. Menyempurnakan setiap kenangan manis wisuda dan hari spesialmu.
+                    </p>
+                    <div class="flex space-x-3 text-gray-400">
+                        <a href="#" class="p-2 bg-gray-900 rounded-full hover:text-primary transition" aria-label="Instagram">
+                            <i data-lucide="instagram" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#" class="p-2 bg-gray-900 rounded-full hover:text-primary transition" aria-label="TikTok">
+                            <i data-lucide="music" class="w-4 h-4"></i>
+                        </a>
+                        <a href="https://wa.me/6283821738777" target="_blank" class="p-2 bg-gray-900 rounded-full hover:text-primary transition" aria-label="WhatsApp">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Navigasi -->
+                <div>
+                    <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Navigasi</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="index.html" class="hover:text-primary transition">Beranda</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Katalog Buket</a></li>
+                        <li><a href="tentang-kami.html" class="hover:text-primary transition">Tentang Kami</a></li>
+                        <li><a href="artikel.html" class="hover:text-primary transition">Artikel & Tips</a></li>
+                        <li><a href="kritik-saran.html" class="hover:text-primary transition">Kritik & Saran</a></li>
+                        <li><a href="index.html#faq" class="hover:text-primary transition">FAQ & Bantuan</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Produk Populer -->
+                <div>
+                    <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Koleksi Terpopuler</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="katalog.html" class="hover:text-primary transition">Bloom Box Special</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Buket Mawar Pink</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Buket Mawar Mini</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Buket Bunga Matahari</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Custom Buket Wisuda</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Jam Operasional & Pengiriman -->
+                <div>
+                    <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Informasi Operasional</h4>
+                    <p class="text-xs text-gray-400 mb-2">
+                        <strong class="text-white">Senin - Sabtu:</strong> 08.00 - 20.00 WIB
+                    </p>
+                    <p class="text-xs text-gray-400 mb-4">
+                        <strong class="text-white">Minggu / Tanggal Merah:</strong> Tetap menerima pesanan
+                    </p>
+                    <span class="inline-flex items-center space-x-1.5 text-emerald-400 text-xs bg-emerald-950/40 border border-emerald-800/40 px-3 py-1.5 rounded-lg">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                        <span>Menerima pesanan seluruh Indonesia</span>
+                    </span>
+                </div>
+
+            </div>
+
+            <!-- Bottom Copyright -->
+            <div class="pt-8 border-t border-gray-800 text-center text-xs text-gray-500 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p>© 2026 PipeCleanerFlower Studio. All Rights Reserved.</p>
+                <p class="text-gray-400">Dibuat dengan ❤️ untuk momen spesialmu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/cart.js"></script>
+    <script>
+        // Mobile drawer toggle
+        const mobileBtn = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Konfigurasi Bentuk Rangkaian (Terinspirasi Delovery /occasion & /bunga)
+        const SHAPES = [
+            { id: 'buket', label: 'Hand Bouquet', desc: 'Buket tangan Korean style & bridal', icon: 'flower-2', badgeClass: 'bg-rose-500' },
+            { id: 'box', label: 'Flower Box', desc: 'Bloom box eksklusif bundar & akrilik', icon: 'gift', badgeClass: 'bg-primary' },
+            { id: 'pot', label: 'Table Bouquet', desc: 'Rangkaian bunga meja, pot & vas', icon: 'sprout', badgeClass: 'bg-indigo-600' },
+            { id: 'standing', label: 'Standing Flower', desc: 'Rangkaian berdiri dengan penyangga', icon: 'award', badgeClass: 'bg-amber-600' },
+            { id: 'papan', label: 'Bunga Papan', desc: 'Papan ucapan wedding, opening & duka', icon: 'layout-template', badgeClass: 'bg-teal-600' },
+            { id: 'paper-flower', label: 'Paper Flower', desc: 'Papan & frame bunga kertas kawat bulu', icon: 'layers', badgeClass: 'bg-fuchsia-600' },
+            { id: 'money', label: 'Buket Uang', desc: 'Money bouquet & bunga kawat bulu', icon: 'banknote', badgeClass: 'bg-emerald-600' },
+            { id: 'balon', label: 'Buket Balon', desc: 'Bunga kawat bulu di dalam balon PVC', icon: 'sparkles', badgeClass: 'bg-sky-600' },
+            { id: 'hampers', label: 'Parcel & Hampers', desc: 'Keranjang bunga & bingkisan kado', icon: 'shopping-bag', badgeClass: 'bg-orange-600' },
+            { id: 'pertangkai', label: 'Pertangkai', desc: 'Single stem elegan & korsase jas', icon: 'flower', badgeClass: 'bg-emerald-700' }
+        ];
+
+        // Konfigurasi 23 Kategori Occasion / Momen (Sesuai Delovery /occasion)
+        const OCCASIONS = [
+            { id: 'wisuda', label: 'Wisuda', emoji: '🎓', featured: true },
+            { id: 'ultah', label: 'Ulang Tahun', emoji: '🎂', featured: true },
+            { id: 'pernikahan', label: 'Pernikahan', emoji: '💍', featured: true },
+            { id: 'anniversary', label: 'Anniversary', emoji: '❤️', featured: true },
+            { id: 'romantis', label: 'Romantis', emoji: '💕', featured: true },
+            { id: 'valentine', label: 'Valentine', emoji: '💘', featured: true },
+            { id: 'lamaran', label: 'Lamaran / Tunangan', emoji: '💎', featured: true },
+            { id: 'ucapan-selamat', label: 'Ucapan Selamat', emoji: '🎉', featured: true },
+            { id: 'pembukaan-toko', label: 'Pembukaan Toko', emoji: '🏪', featured: true },
+            { id: 'terima-kasih', label: 'Terima Kasih', emoji: '🙏', featured: true },
+            { id: 'cepat-sembuh', label: 'Cepat Sembuh', emoji: '💐', featured: true },
+            { id: 'permintaan-maaf', label: 'Permintaan Maaf', emoji: '🕊️', featured: false },
+            { id: 'kelahiran', label: 'Kelahiran', emoji: '👶', featured: true },
+            { id: 'duka-cita', label: 'Duka Cita', emoji: '🤍', featured: false },
+            { id: 'hari-ibu', label: 'Hari Ibu', emoji: '👩', featured: false },
+            { id: 'hari-ayah', label: 'Hari Ayah', emoji: '👨', featured: false },
+            { id: 'natal', label: 'Natal', emoji: '🎄', featured: false },
+            { id: 'lebaran', label: 'Lebaran', emoji: '🌙', featured: false },
+            { id: 'imlek', label: 'Imlek', emoji: '🏮', featured: false },
+            { id: 'paskah', label: 'Paskah', emoji: '🐣', featured: false },
+            { id: 'galungan', label: 'Galungan', emoji: '🪔', featured: false },
+            { id: 'diwali', label: 'Diwali', emoji: '✨', featured: false },
+            { id: 'mid-autumn', label: 'Mid-Autumn Festival', emoji: '🌕', featured: false }
+        ];
+
+        // Perkaya tag momen pada 20 produk awal agar sinkron dengan seluruh kategori occasion
+        const EXISTING_MOMENT_TAGS = {
+            p1: 'anniversary romantis valentine',
+            p2: 'ultah romantis hari-ibu valentine',
+            p3: 'anniversary romantis valentine permintaan-maaf',
+            p4: 'wisuda ucapan-selamat',
+            p5: 'ultah hari-ibu terima-kasih paskah',
+            p6: 'pernikahan lamaran duka-cita',
+            p7: 'wisuda cepat-sembuh ucapan-selamat hari-ayah',
+            p8: 'wisuda terima-kasih ucapan-selamat',
+            p9: 'ultah cepat-sembuh hari-ibu terima-kasih',
+            p10: 'pernikahan lamaran',
+            p11: 'anniversary permintaan-maaf terima-kasih paskah',
+            p12: 'wisuda pembukaan-toko ucapan-selamat cepat-sembuh',
+            p13: 'ultah hari-ibu permintaan-maaf',
+            p14: 'anniversary pembukaan-toko hari-ibu kelahiran',
+            p15: 'pernikahan lamaran hari-ibu romantis',
+            p16: 'anniversary romantis valentine lamaran',
+            p17: 'wisuda hari-ayah cepat-sembuh ucapan-selamat',
+            p18: 'pernikahan lamaran hari-ayah',
+            p19: 'ultah hari-ayah pembukaan-toko terima-kasih',
+            p20: 'anniversary pernikahan natal imlek lebaran'
+        };
+
+        // Produk tambahan untuk bentuk rangkaian baru dari Delovery
+        const NEW_PRODUCTS = [
+            {
+                id: 'p21',
+                bentuk: 'standing',
+                bentukLabel: 'Standing Flower',
+                badgeClass: 'bg-amber-600',
+                momen: 'pembukaan-toko ucapan-selamat pernikahan',
+                momenLabel: 'Pembukaan Toko',
+                series: 'Grand Standing Series',
+                name: 'Standing Flower Grand Opening',
+                desc: 'Rangkaian standing flower kawat bulu setinggi 120cm dengan tripod elegan & pita ucapan.',
+                price: 'Rp 250.000',
+                priceNum: 250000,
+                image: 'assets/standing-flower-opening.jpg'
+            },
+            {
+                id: 'p22',
+                bentuk: 'standing',
+                bentukLabel: 'Standing Flower',
+                badgeClass: 'bg-amber-600',
+                momen: 'duka-cita cepat-sembuh',
+                momenLabel: 'Duka Cita',
+                series: 'Sympathy Standing Series',
+                name: 'Standing Flower Simpati White',
+                desc: 'Rangkaian lily & mawar putih kawat bulu bernuansa tenang dan khidmat dengan tripod kayu.',
+                price: 'Rp 235.000',
+                priceNum: 235000,
+                image: 'assets/standing-flower-simpati.jpg'
+            },
+            {
+                id: 'p23',
+                bentuk: 'papan',
+                bentukLabel: 'Bunga Papan',
+                badgeClass: 'bg-teal-600',
+                momen: 'pernikahan ucapan-selamat lamaran',
+                momenLabel: 'Pernikahan',
+                series: 'Flower Board • Wedding',
+                name: 'Bunga Papan Mini Happy Wedding',
+                desc: 'Karangan bunga papan meja/easel berhiaskan mawar pastel kawat bulu dengan ucapan custom.',
+                price: 'Rp 185.000',
+                priceNum: 185000,
+                image: 'assets/bunga-papan-wedding.jpg'
+            },
+            {
+                id: 'p24',
+                bentuk: 'papan',
+                bentukLabel: 'Bunga Papan',
+                badgeClass: 'bg-teal-600',
+                momen: 'pembukaan-toko ucapan-selamat wisuda',
+                momenLabel: 'Ucapan Selamat',
+                series: 'Flower Board • Congrats',
+                name: 'Bunga Papan Mini Grand Opening',
+                desc: 'Papan ucapan selamat pembukaan usaha & kelulusan dengan ornamen bunga matahari ceria.',
+                price: 'Rp 175.000',
+                priceNum: 175000,
+                image: 'assets/bunga-papan-opening.jpg'
+            },
+            {
+                id: 'p25',
+                bentuk: 'papan',
+                bentukLabel: 'Bunga Papan',
+                badgeClass: 'bg-teal-600',
+                momen: 'duka-cita',
+                momenLabel: 'Duka Cita',
+                series: 'Flower Board • Condolence',
+                name: 'Bunga Papan Mini Berduka Cita',
+                desc: 'Papan bunga belasungkawa bernuansa putih & biru lembut yang rapi, awet, dan penuh hormat.',
+                price: 'Rp 175.000',
+                priceNum: 175000,
+                image: 'assets/bunga-papan-duka.jpg'
+            },
+            {
+                id: 'p26',
+                bentuk: 'paper-flower',
+                bentukLabel: 'Paper Flower',
+                badgeClass: 'bg-fuchsia-600',
+                momen: 'wisuda ucapan-selamat ultah terima-kasih',
+                momenLabel: 'Wisuda',
+                series: 'Paper Craft Board',
+                name: 'Paper Flower Board Graduation',
+                desc: 'Perpaduan bunga kertas art-paper berlapis & kawat bulu dalam frame pajangan estetik.',
+                price: 'Rp 145.000',
+                priceNum: 145000,
+                image: 'assets/paper-flower-grad.jpg'
+            },
+            {
+                id: 'p27',
+                bentuk: 'paper-flower',
+                bentukLabel: 'Paper Flower',
+                badgeClass: 'bg-fuchsia-600',
+                momen: 'lamaran pernikahan hari-ibu',
+                momenLabel: 'Lamaran',
+                series: 'Paper Craft Frame',
+                name: 'Paper Flower Frame Engagement',
+                desc: 'Dekorasi papan bunga kertas pastel & mawar chenille untuk momen lamaran maupun Hari Ibu.',
+                price: 'Rp 165.000',
+                priceNum: 165000,
+                image: 'assets/paper-flower-engage.jpg'
+            },
+            {
+                id: 'p28',
+                bentuk: 'money',
+                bentukLabel: 'Buket Uang',
+                badgeClass: 'bg-emerald-600',
+                momen: 'wisuda ultah anniversary lebaran imlek',
+                momenLabel: 'Ulang Tahun',
+                series: 'Money Gift Series',
+                name: 'Buket Uang & Mawar Kawat Bulu',
+                desc: 'Jasa rangkai money bouquet 10-20 lembar berpadu mawar kawat bulu (nominal request via WA).',
+                price: 'Rp 135.000',
+                priceNum: 135000,
+                image: 'assets/buket-uang-mawar.jpg'
+            },
+            {
+                id: 'p29',
+                bentuk: 'money',
+                bentukLabel: 'Buket Uang',
+                badgeClass: 'bg-emerald-600',
+                momen: 'imlek lebaran ultah ucapan-selamat',
+                momenLabel: 'Imlek & Lebaran',
+                series: 'Money Box • Festive',
+                name: 'Money Bloom Box Angpao & THR',
+                desc: 'Kotak bunga kawat bulu mewah dengan slot lipatan uang kejutan untuk THR, Imlek & ulang tahun.',
+                price: 'Rp 155.000',
+                priceNum: 155000,
+                image: 'assets/money-bloom-box.jpg'
+            },
+            {
+                id: 'p30',
+                bentuk: 'balon',
+                bentukLabel: 'Buket Balon',
+                badgeClass: 'bg-sky-600',
+                momen: 'ultah romantis valentine kelahiran',
+                momenLabel: 'Valentine',
+                series: 'PVC Balloon Bouquet',
+                name: 'Bloom Balon PVC Tulip & Rose',
+                desc: 'Buket tulip kawat bulu di dalam balon bening bertuliskan ucapan custom & pita satin.',
+                price: 'Rp 125.000',
+                priceNum: 125000,
+                image: 'assets/buket-balon-tulip.jpg'
+            },
+            {
+                id: 'p31',
+                bentuk: 'balon',
+                bentukLabel: 'Buket Balon',
+                badgeClass: 'bg-sky-600',
+                momen: 'cepat-sembuh permintaan-maaf hari-ayah',
+                momenLabel: 'Cepat Sembuh',
+                series: 'Cheer Balloon Series',
+                name: 'Balloon Bouquet Get Well Soon',
+                desc: 'Rangkaian daisy ceria dalam balon PVC transparan untuk menyemangati orang tersayang.',
+                price: 'Rp 115.000',
+                priceNum: 115000,
+                image: 'assets/buket-balon-daisy.jpg'
+            },
+            {
+                id: 'p32',
+                bentuk: 'hampers',
+                bentukLabel: 'Parcel & Hampers',
+                badgeClass: 'bg-orange-600',
+                momen: 'lebaran natal paskah hari-ibu terima-kasih',
+                momenLabel: 'Lebaran & Natal',
+                series: 'Festive Basket Hampers',
+                name: 'Hampers Keranjang Tulip Pastel',
+                desc: 'Keranjang anyam putih berisi rangkaian tulip kawat bulu, kartu ucapan & cookies premium.',
+                price: 'Rp 160.000',
+                priceNum: 160000,
+                image: 'assets/a8042b38-5fc9-4d40-b652-a74b251d29d1.jpg'
+            },
+            {
+                id: 'p33',
+                bentuk: 'hampers',
+                bentukLabel: 'Parcel & Hampers',
+                badgeClass: 'bg-orange-600',
+                momen: 'kelahiran ucapan-selamat',
+                momenLabel: 'Kelahiran',
+                series: 'Baby Born Hampers',
+                name: 'Hampers Baby Born Basket',
+                desc: 'Kado kelahiran bayi berisi bunga tulip lembut kawat bulu, boneka mini & kartu doa.',
+                price: 'Rp 140.000',
+                priceNum: 140000,
+                image: 'assets/a811b188-997a-4b97-be69-4741a4b2fca7.jpg'
+            },
+            {
+                id: 'p34',
+                bentuk: 'hampers',
+                bentukLabel: 'Parcel & Hampers',
+                badgeClass: 'bg-orange-600',
+                momen: 'hari-ibu hari-ayah cepat-sembuh galungan diwali mid-autumn',
+                momenLabel: 'Hari Ibu & Ayah',
+                series: 'Wellness Parcel Series',
+                name: 'Parcel Matahari & Festive Tea',
+                desc: 'Parcel kado sehat berisi buket matahari cerah, teh herbal artisan & madu murni.',
+                price: 'Rp 150.000',
+                priceNum: 150000,
+                image: 'assets/9ad71e21-5037-4f4d-9af8-3684b3034ceb.jpg'
+            },
+            {
+                id: 'p35',
+                bentuk: 'hampers',
+                bentukLabel: 'Parcel & Hampers',
+                badgeClass: 'bg-orange-600',
+                momen: 'imlek natal paskah galungan diwali mid-autumn',
+                momenLabel: 'Hari Raya',
+                series: 'Seasonal Festive Box',
+                name: 'Hampers Lentera & Bloom Festive',
+                desc: 'Paket hampers perayaan Imlek, Natal, Galungan, Diwali & Mid-Autumn dengan bunga abadi.',
+                price: 'Rp 165.000',
+                priceNum: 165000,
+                image: 'assets/dca58df6-525b-43e9-9654-c97e18455937.jpg'
+            }
+        ];
+
+        // Filter state
+        let currentBentuk = 'all';
+        let currentMomen = 'all';
+        let showAllOccasions = true;
+        let visibleLimit = 6;
+        const BATCH_SIZE = 6;
+
+        function createProductCard(p) {
+            const card = document.createElement('div');
+            card.className = 'product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col';
+            card.setAttribute('data-bentuk', p.bentuk);
+            card.setAttribute('data-momen', p.momen);
+            card.setAttribute('data-name', `${p.name} ${p.bentukLabel} ${p.series} ${p.momen}`.toLowerCase());
+            card.setAttribute('data-price', String(p.priceNum));
+            card.innerHTML = `
+                <div class="relative aspect-square overflow-hidden bg-rose-50 group">
+                    <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <span class="absolute top-3 left-3 ${p.badgeClass} text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">${p.bentukLabel}</span>
+                    <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">${p.momenLabel}</span>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <span class="text-[11px] text-gray-400 uppercase tracking-wider block">${p.series}</span>
+                        <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">${p.name}</h3>
+                        <p class="text-xs text-gray-500 mt-2 line-clamp-2">${p.desc}</p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-gray-100">
+                        <div class="flex items-baseline justify-between mb-3">
+                            <span class="text-xs text-gray-400">Harga</span>
+                            <span class="text-xl font-bold text-primary">${p.price}</span>
+                        </div>
+                        <button class="add-new-cart-btn w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
+                            <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                            <span>Tambah ke Keranjang</span>
+                        </button>
+                    </div>
+                </div>
+            `;
+            card.querySelector('.add-new-cart-btn').addEventListener('click', () => {
+                addToCart({ id: p.id, name: p.name, price: p.price, priceNum: p.priceNum, image: p.image });
+            });
+            return card;
+        }
+
+        function hydrateProducts() {
+            const grid = document.getElementById('catalog-grid');
+            // Enrich existing p1-p20 items with multi-occasion tags
+            grid.querySelectorAll('.product-item').forEach((item, idx) => {
+                const key = 'p' + (idx + 1);
+                if (EXISTING_MOMENT_TAGS[key]) {
+                    item.setAttribute('data-momen', EXISTING_MOMENT_TAGS[key]);
+                }
+            });
+            // Append p21-p35 items
+            NEW_PRODUCTS.forEach(p => {
+                grid.appendChild(createProductCard(p));
+            });
+        }
+
+        function getAllProductItems() {
+            return Array.from(document.querySelectorAll('#catalog-grid .product-item'));
+        }
+
+        function countMatchingBy(attr, value) {
+            const items = getAllProductItems();
+            if (value === 'all') return items.length;
+            return items.filter(item => {
+                const tokens = (item.getAttribute(attr) || '').split(/\s+/);
+                return tokens.includes(value);
+            }).length;
+        }
+
+        function populateFilterDropdowns() {
+            const bentukSelect = document.getElementById('bentuk-select');
+            const momenSelect = document.getElementById('momen-select');
+
+            SHAPES.forEach(s => {
+                const opt = document.createElement('option');
+                opt.value = s.id;
+                opt.textContent = `${s.label} (${countMatchingBy('data-bentuk', s.id)})`;
+                bentukSelect.appendChild(opt);
+            });
+
+            OCCASIONS.forEach(o => {
+                const opt = document.createElement('option');
+                opt.value = o.id;
+                opt.textContent = `${o.emoji} ${o.label} (${countMatchingBy('data-momen', o.id)})`;
+                momenSelect.appendChild(opt);
+            });
+        }
+
+        function renderShapeCards() {
+            const container = document.getElementById('shape-cards-grid');
+            container.innerHTML = '';
+
+            SHAPES.forEach(shape => {
+                const count = countMatchingBy('data-bentuk', shape.id);
+                const isActive = currentBentuk === shape.id;
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.onclick = () => setBentuk(shape.id, true);
+                btn.className = `text-left p-3.5 rounded-2xl border transition-all duration-200 flex flex-col justify-between group ${
+                    isActive
+                        ? 'border-primary bg-rose-50/80 ring-2 ring-primary/20 shadow-sm'
+                        : 'border-rose-100 bg-surface/60 hover:bg-white hover:border-primary/40 hover:shadow-md'
+                }`;
+                btn.innerHTML = `
+                    <div>
+                        <div class="flex items-center justify-between mb-2.5">
+                            <div class="w-9 h-9 rounded-full flex items-center justify-center transition ${
+                                isActive ? 'bg-primary text-white' : 'bg-rose-100/80 text-primary group-hover:bg-primary group-hover:text-white'
+                            }">
+                                <i data-lucide="${shape.icon}" class="w-4 h-4"></i>
+                            </div>
+                            <span class="text-[10px] font-semibold px-2 py-0.5 rounded-full ${
+                                isActive ? 'bg-primary text-white' : 'bg-white text-gray-500 border border-rose-100'
+                            }">${count} Pilihan</span>
+                        </div>
+                        <h3 class="font-serif font-bold text-gray-900 text-sm leading-snug">${shape.label}</h3>
+                        <p class="text-[11px] text-gray-500 mt-1 line-clamp-2">${shape.desc}</p>
+                    </div>
+                    <span class="mt-3 text-[11px] font-semibold text-primary inline-flex items-center space-x-1">
+                        <span>Lihat Katalog</span>
+                        <i data-lucide="arrow-right" class="w-3 h-3 group-hover:translate-x-0.5 transition-transform"></i>
+                    </span>
+                `;
+                container.appendChild(btn);
+            });
+        }
+
+        function renderOccasionCards() {
+            const container = document.getElementById('occasion-cards-grid');
+            container.innerHTML = '';
+
+            const list = showAllOccasions ? OCCASIONS : OCCASIONS.filter(o => o.featured);
+
+            // Card "Semua Momen"
+            const allCount = countMatchingBy('data-momen', 'all');
+            const allBtn = document.createElement('button');
+            allBtn.type = 'button';
+            allBtn.onclick = () => setMomen('all', true);
+            const allActive = currentMomen === 'all';
+            allBtn.className = `p-3 rounded-2xl border text-left transition-all flex items-center space-x-2.5 ${
+                allActive
+                    ? 'border-gray-900 bg-gray-900 text-white shadow-sm'
+                    : 'border-rose-100 bg-surface/60 hover:bg-white hover:border-primary/40 text-gray-800'
+            }`;
+            allBtn.innerHTML = `
+                <span class="w-9 h-9 rounded-full flex items-center justify-center text-base shrink-0 ${allActive ? 'bg-white/15' : 'bg-white border border-rose-100'}">🌸</span>
+                <div class="min-w-0">
+                    <div class="text-xs font-bold truncate">Semua Momen</div>
+                    <div class="text-[10px] ${allActive ? 'text-gray-300' : 'text-gray-400'}">(${allCount} Pilihan)</div>
+                </div>
+            `;
+            container.appendChild(allBtn);
+
+            list.forEach(occ => {
+                const count = countMatchingBy('data-momen', occ.id);
+                const isActive = currentMomen === occ.id;
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.onclick = () => setMomen(occ.id, true);
+                btn.className = `p-3 rounded-2xl border text-left transition-all flex items-center space-x-2.5 ${
+                    isActive
+                        ? 'border-primary bg-rose-50/90 ring-2 ring-primary/20 shadow-sm text-primary-dark'
+                        : 'border-rose-100 bg-surface/60 hover:bg-white hover:border-primary/40 text-gray-800'
+                }`;
+                btn.innerHTML = `
+                    <span class="w-9 h-9 rounded-full flex items-center justify-center text-base shrink-0 ${isActive ? 'bg-primary/15' : 'bg-white border border-rose-100'}">${occ.emoji}</span>
+                    <div class="min-w-0">
+                        <div class="text-xs font-bold truncate">${occ.label}</div>
+                        <div class="text-[10px] ${isActive ? 'text-primary font-medium' : 'text-gray-400'}">(${count} Pilihan)</div>
+                    </div>
+                `;
+                container.appendChild(btn);
+            });
+        }
+
+        function toggleAllOccasions() {
+            showAllOccasions = !showAllOccasions;
+            const btn = document.getElementById('toggle-occasions-btn');
+            btn.textContent = showAllOccasions ? 'Ringkas Tampilan' : `Lihat Semua (${OCCASIONS.length} Momen)`;
+            renderOccasionCards();
+        }
+
+        function syncFilterUI() {
+            // Sync pill buttons
+            document.querySelectorAll('.bentuk-pill').forEach(btn => {
+                const val = btn.getAttribute('data-filter-bentuk');
+                if (val === currentBentuk) {
+                    btn.classList.add('bg-primary', 'text-white', 'shadow-sm');
+                    btn.classList.remove('bg-surface', 'text-gray-600', 'border', 'border-gray-200');
+                } else {
+                    btn.classList.remove('bg-primary', 'text-white', 'shadow-sm');
+                    btn.classList.add('bg-surface', 'text-gray-600', 'border', 'border-gray-200');
+                }
+            });
+
+            // Sync dropdowns
+            document.getElementById('bentuk-select').value = currentBentuk;
+            document.getElementById('momen-select').value = currentMomen;
+
+            // Show/hide reset button
+            const resetBtn = document.getElementById('reset-filter-btn');
+            const query = document.getElementById('search-input').value.trim();
+            if (currentBentuk !== 'all' || currentMomen !== 'all' || query !== '') {
+                resetBtn.classList.remove('hidden');
+            } else {
+                resetBtn.classList.add('hidden');
+            }
+
+            renderShapeCards();
+            renderOccasionCards();
+        }
+
+        function scrollToProducts() {
+            const target = document.getElementById('katalog-produk');
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        function setBentuk(bentuk, shouldScroll = false) {
+            currentBentuk = bentuk || 'all';
+            visibleLimit = BATCH_SIZE;
+            syncFilterUI();
+            renderCatalog();
+            if (shouldScroll) scrollToProducts();
+        }
+
+        function setMomen(momen, shouldScroll = false) {
+            currentMomen = momen || 'all';
+            visibleLimit = BATCH_SIZE;
+            syncFilterUI();
+            renderCatalog();
+            if (shouldScroll) scrollToProducts();
+        }
+
+        function renderCatalog() {
+            const query = document.getElementById('search-input').value.toLowerCase().trim();
+            const items = getAllProductItems();
+            const matchingItems = [];
+
+            items.forEach(item => {
+                const itemBentuk = item.getAttribute('data-bentuk') || '';
+                const itemMomenTokens = (item.getAttribute('data-momen') || '').split(/\s+/);
+                const searchableText = `${item.getAttribute('data-name') || ''} ${item.textContent || ''}`.toLowerCase();
+
+                const matchesBentuk = (currentBentuk === 'all' || itemBentuk === currentBentuk);
+                const matchesMomen = (currentMomen === 'all' || itemMomenTokens.includes(currentMomen));
+                const matchesSearch = (query === '' || searchableText.includes(query));
+
+                if (matchesBentuk && matchesMomen && matchesSearch) {
+                    matchingItems.push(item);
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+
+            const totalMatches = matchingItems.length;
+
+            // Show matching items up to visibleLimit
+            matchingItems.forEach((item, index) => {
+                item.style.display = index < visibleLimit ? 'flex' : 'none';
+            });
+
+            const emptyState = document.getElementById('empty-state');
+            const seeMoreContainer = document.getElementById('see-more-container');
+            const seeMoreBtn = document.getElementById('see-more-btn');
+            const shownCountEl = document.getElementById('current-shown-count');
+            const totalCountEl = document.getElementById('total-matching-count');
+
+            if (totalMatches === 0) {
+                emptyState.classList.remove('hidden');
+                seeMoreContainer.classList.add('hidden');
+            } else {
+                emptyState.classList.add('hidden');
+                seeMoreContainer.classList.remove('hidden');
+
+                const currentlyShown = Math.min(visibleLimit, totalMatches);
+                if (shownCountEl) shownCountEl.textContent = currentlyShown;
+                if (totalCountEl) totalCountEl.textContent = totalMatches;
+
+                if (currentlyShown >= totalMatches) {
+                    seeMoreBtn.classList.add('hidden');
+                } else {
+                    seeMoreBtn.classList.remove('hidden');
+                }
+            }
+
+            lucide.createIcons();
+        }
+
+        function showMoreProducts() {
+            visibleLimit += BATCH_SIZE;
+            renderCatalog();
+        }
+
+        function filterCatalog() {
+            visibleLimit = BATCH_SIZE;
+            syncFilterUI();
+            renderCatalog();
+        }
+
+        function clearSearch() {
+            document.getElementById('search-input').value = '';
+            visibleLimit = BATCH_SIZE;
+            syncFilterUI();
+            renderCatalog();
+        }
+
+        function resetAllFilters() {
+            currentBentuk = 'all';
+            currentMomen = 'all';
+            document.getElementById('search-input').value = '';
+            document.getElementById('sort-select').value = 'featured';
+            visibleLimit = BATCH_SIZE;
+            syncFilterUI();
+            renderCatalog();
+        }
+
+        function sortCatalog() {
+            const grid = document.getElementById('catalog-grid');
+            const items = getAllProductItems();
+            const sortVal = document.getElementById('sort-select').value;
+
+            if (sortVal === 'price-low') {
+                items.sort((a, b) => parseInt(a.getAttribute('data-price')) - parseInt(b.getAttribute('data-price')));
+            } else if (sortVal === 'price-high') {
+                items.sort((a, b) => parseInt(b.getAttribute('data-price')) - parseInt(a.getAttribute('data-price')));
+            }
+
+            items.forEach(item => grid.appendChild(item));
+            renderCatalog();
+        }
+
+        function initCatalogPage() {
+            hydrateProducts();
+            populateFilterDropdowns();
+
+            // Support query params (?bentuk=...&momen=...)
+            const params = new URLSearchParams(window.location.search);
+            const qBentuk = params.get('bentuk');
+            const qMomen = params.get('momen');
+            if (qBentuk && SHAPES.some(s => s.id === qBentuk)) currentBentuk = qBentuk;
+            if (qMomen && OCCASIONS.some(o => o.id === qMomen)) currentMomen = qMomen;
+
+            syncFilterUI();
+            renderCatalog();
+        }
+
+        initCatalogPage();
+    </script>
+</body>
+</html>

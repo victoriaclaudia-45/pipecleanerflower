@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keranjang Belanja | PipeCleanerFlower Studio</title>
+    <meta name="description" content="Keranjang belanja pesanan buket bunga kawat bulu. Cek item pilihanmu dan selesaikan pesanan dengan mudah via WhatsApp.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Playfair Display & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#d9777f',
+                            hover: '#c4636b',
+                            light: '#fdf2f4',
+                            dark: '#a84c54'
+                        },
+                        secondary: '#e8a598',
+                        accent: '#f59e0b',
+                        surface: '#faf7f5'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Poppins"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #faf7f5;
+        }
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased selection:bg-primary/20 selection:text-primary-dark min-h-screen flex flex-col justify-between">
+
+    <!-- NAVBAR -->
+    <header class="bg-white/95 backdrop-blur-md sticky top-0 z-40 border-b border-rose-100/70 transition-all duration-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="index.html" class="group flex items-center space-x-2">
+                    <div class="w-10 h-10 rounded-full bg-primary-light flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+                        <i data-lucide="flower-2" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <span class="text-2xl font-serif font-bold text-gray-900 tracking-tight block leading-none">
+                            PipeCleanerFlower
+                        </span>
+                        <span class="text-xs font-medium text-primary tracking-[0.25em] uppercase block mt-1">
+                            Studio Craft
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Menu -->
+                <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-600">
+                    <a href="index.html" class="hover:text-primary transition-colors">Beranda</a>
+                    <a href="katalog.html" class="hover:text-primary transition-colors">Katalog Buket</a>
+                    <a href="tentang-kami.html" class="hover:text-primary transition-colors">Tentang Kami</a>
+                    <a href="artikel.html" class="hover:text-primary transition-colors">Artikel & Tips</a>
+                    <a href="kritik-saran.html" class="hover:text-primary transition-colors">Kritik & Saran</a>
+                </nav>
+
+                <!-- Desktop Cart Indicator -->
+                <div class="hidden md:flex items-center space-x-3">
+                    <a href="cart.html" class="flex items-center space-x-2 bg-rose-50 text-primary px-4 py-2 rounded-full text-xs font-bold border border-rose-200">
+                        <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                        <span>Keranjang (<span class="cart-badge">0</span>)</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center space-x-2 md:hidden">
+                    <button id="mobile-menu-button" class="p-2 rounded-lg text-gray-600 hover:text-primary hover:bg-rose-50 focus:outline-none" aria-label="Toggle Menu">
+                        <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-rose-100 px-4 pt-3 pb-6 space-y-3">
+            <a href="index.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Beranda</a>
+            <a href="katalog.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Katalog Buket</a>
+            <a href="tentang-kami.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Tentang Kami</a>
+            <a href="artikel.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Artikel & Tips</a>
+            <a href="kritik-saran.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Kritik & Saran</a>
+            <a href="cart.html" class="block py-2 text-base font-semibold text-primary">Keranjang Belanja (<span class="cart-badge">0</span>)</a>
+        </div>
+    </header>
+
+    <main class="flex-grow py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="flex items-center justify-between mb-8 pb-4 border-b border-rose-100">
+                <div>
+                    <span class="text-xs font-bold tracking-widest uppercase text-primary">Rincian Belanja</span>
+                    <h1 class="text-3xl font-serif font-bold text-gray-900 mt-1">Keranjang Belanja Kamu</h1>
+                </div>
+                <a href="katalog.html" class="text-xs sm:text-sm font-semibold text-primary hover:underline flex items-center space-x-1">
+                    <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                    <span>Tambah Buket Lain</span>
+                </a>
+            </div>
+
+            <!-- EMPTY CART STATE -->
+            <div id="empty-cart-view" class="hidden bg-white rounded-3xl p-12 text-center border border-rose-100 max-w-lg mx-auto shadow-sm my-12">
+                <div class="w-20 h-20 rounded-full bg-rose-50 text-primary flex items-center justify-center mx-auto mb-5">
+                    <i data-lucide="shopping-bag" class="w-10 h-10"></i>
+                </div>
+                <h3 class="font-serif font-bold text-gray-900 text-2xl">Keranjangmu Masih Kosong</h3>
+                <p class="text-gray-500 text-sm mt-2">Belum ada buket bunga kawat bulu yang kamu pilih. Yuk, cari buket impianmu sekarang!</p>
+                <a href="katalog.html" class="mt-6 inline-flex items-center space-x-2 bg-primary hover:bg-primary-hover text-white px-7 py-3 rounded-full text-sm font-medium transition shadow-md">
+                    <i data-lucide="flower" class="w-4 h-4"></i>
+                    <span>Jelajahi Katalog Buket</span>
+                </a>
+            </div>
+
+            <!-- FILLED CART VIEW (TABLE + CHECKOUT SUMMARY) -->
+            <div id="filled-cart-view" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Left: List of Cart Items (8 cols) -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-rose-100 shadow-sm space-y-4">
+                    <div class="flex items-center justify-between pb-4 border-b border-gray-100 text-xs font-semibold text-gray-400 uppercase tracking-wider">
+                        <span>Daftar Buket</span>
+                        <button onclick="clearEntireCart()" class="text-red-500 hover:underline capitalize text-xs">Kosongkan Keranjang</button>
+                    </div>
+
+                    <!-- Items Container -->
+                    <div id="cart-items-container" class="space-y-4 divide-y divide-gray-100">
+                        <!-- Di-generate via JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Right: Form Pemesan & WhatsApp Checkout (5 cols) -->
+                <div class="lg:col-span-5 bg-white rounded-3xl p-6 sm:p-8 border border-rose-100 shadow-sm space-y-6 sticky top-28">
+                    <h3 class="text-xl font-serif font-bold text-gray-900 border-b border-gray-100 pb-3">
+                        Ringkasan Pesanan
+                    </h3>
+
+                    <div class="space-y-2.5 text-sm text-gray-600">
+                        <div class="flex justify-between">
+                            <span>Subtotal Belanja</span>
+                            <span id="summary-subtotal" class="font-bold text-gray-900">Rp 0</span>
+                        </div>
+                        <div class="flex justify-between text-xs text-emerald-600">
+                            <span>Bonus Kartu Ucapan & Pita</span>
+                            <span class="font-bold">GRATIS</span>
+                        </div>
+                        <div class="flex justify-between text-xs text-gray-500">
+                            <span>Estimasi Ongkir</span>
+                            <span>Dihitung admin via WhatsApp</span>
+                        </div>
+                        <div class="pt-3 border-t border-gray-100 flex justify-between items-center">
+                            <span class="font-bold text-gray-900">Total Pembayaran</span>
+                            <span id="summary-total" class="text-2xl font-bold text-primary">Rp 0</span>
+                        </div>
+                    </div>
+
+                    <!-- Customer Form -->
+                    <form onsubmit="handleCartWhatsAppCheckout(event)" class="space-y-3 pt-2">
+                        <span class="text-xs font-bold uppercase tracking-wider text-gray-500 block">Data Pengiriman:</span>
+                        
+                        <div>
+                            <input type="text" id="cartCustName" required placeholder="Nama Lengkap Pemesan *" 
+                                   class="w-full px-4 py-2.5 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-primary">
+                        </div>
+
+                        <div>
+                            <input type="text" id="cartCustCity" required placeholder="Kota / Kecamatan Pengiriman *" 
+                                   class="w-full px-4 py-2.5 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-primary">
+                        </div>
+
+                        <div>
+                            <textarea id="cartCustGreeting" rows="2" placeholder="Isi pesan pada Kartu Ucapan (Gratis)..." 
+                                      class="w-full px-4 py-2 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-primary"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-medium py-3.5 px-4 rounded-xl text-sm transition flex items-center justify-center space-x-2 shadow-lg shadow-green-600/25 hover:shadow-green-600/35">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                            <span>Checkout & Kirim ke WhatsApp</span>
+                        </button>
+                        <p class="text-[11px] text-gray-400 text-center">
+                            Admin kami akan langsung membalas total tagihan beserta foto buket sebelum dikirim.
+                        </p>
+                    </form>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-950 text-gray-400 py-16 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+                
+                <!-- Col 1: Brand -->
+                <div class="space-y-4 md:col-span-1">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                            <i data-lucide="flower-2" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xl font-serif font-bold text-white">PipeCleanerFlower</span>
+                    </div>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        Studio kreasi buket bunga kawat bulu premium yang awet selamanya. Menyempurnakan setiap kenangan manis wisuda dan hari spesialmu.
+                    </p>
+                    <div class="flex space-x-3 text-gray-400">
+                        <a href="#" class="p-2 bg-gray-900 rounded-full hover:text-primary transition" aria-label="Instagram">
+                            <i data-lucide="instagram" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#" class="p-2 bg-gray-900 rounded-full hover:text-primary transition" aria-label="TikTok">
+                            <i data-lucide="music" class="w-4 h-4"></i>
+                        </a>
+                        <a href="https://wa.me/6283821738777" target="_blank" class="p-2 bg-gray-900 rounded-full hover:text-primary transition" aria-label="WhatsApp">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Navigasi -->
+                <div>
+                    <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Navigasi</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="index.html" class="hover:text-primary transition">Beranda</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Katalog Buket</a></li>
+                        <li><a href="tentang-kami.html" class="hover:text-primary transition">Tentang Kami</a></li>
+                        <li><a href="artikel.html" class="hover:text-primary transition">Artikel & Tips</a></li>
+                        <li><a href="kritik-saran.html" class="hover:text-primary transition">Kritik & Saran</a></li>
+                        <li><a href="index.html#faq" class="hover:text-primary transition">FAQ & Bantuan</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Produk Populer -->
+                <div>
+                    <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Koleksi Terpopuler</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="katalog.html" class="hover:text-primary transition">Bloom Box Special</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Buket Mawar Pink</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Buket Mawar Mini</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Buket Bunga Matahari</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Custom Buket Wisuda</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Jam Operasional & Pengiriman -->
+                <div>
+                    <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Informasi Operasional</h4>
+                    <p class="text-xs text-gray-400 mb-2">
+                        <strong class="text-white">Senin - Sabtu:</strong> 08.00 - 20.00 WIB
+                    </p>
+                    <p class="text-xs text-gray-400 mb-4">
+                        <strong class="text-white">Minggu / Tanggal Merah:</strong> Tetap menerima pesanan
+                    </p>
+                    <span class="inline-flex items-center space-x-1.5 text-emerald-400 text-xs bg-emerald-950/40 border border-emerald-800/40 px-3 py-1.5 rounded-lg">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                        <span>Menerima pesanan seluruh Indonesia</span>
+                    </span>
+                </div>
+
+            </div>
+
+            <!-- Bottom Copyright -->
+            <div class="pt-8 border-t border-gray-800 text-center text-xs text-gray-500 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p>© 2026 PipeCleanerFlower Studio. All Rights Reserved.</p>
+                <p class="text-gray-400">Dibuat dengan ❤️ untuk momen spesialmu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shared Cart Script -->
+    <script src="assets/js/cart.js"></script>
+    <script>
+        lucide.createIcons();
+
+        const mobileBtn = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (mobileBtn) {
+            mobileBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        // Render tabel keranjang
+        function renderCartTable() {
+            const cart = getCart();
+            const emptyView = document.getElementById('empty-cart-view');
+            const filledView = document.getElementById('filled-cart-view');
+            const container = document.getElementById('cart-items-container');
+
+            if (!cart || cart.length === 0) {
+                emptyView.classList.remove('hidden');
+                filledView.classList.add('hidden');
+                return;
+            }
+
+            emptyView.classList.add('hidden');
+            filledView.classList.remove('hidden');
+            container.innerHTML = '';
+
+            let subtotal = 0;
+
+            cart.forEach(item => {
+                const itemTotal = item.priceNum * item.quantity;
+                subtotal += itemTotal;
+
+                const row = document.createElement('div');
+                row.className = 'pt-4 flex items-center justify-between gap-4';
+                row.innerHTML = `
+                    <div class="flex items-center space-x-4 flex-1">
+                        <img src="${item.image}" alt="${item.name}" class="w-16 h-16 rounded-xl object-cover bg-rose-50 border border-rose-100 flex-shrink-0">
+                        <div>
+                            <h4 class="font-bold text-gray-900 text-sm sm:text-base">${item.name}</h4>
+                            <span class="text-xs text-primary font-semibold">${item.price}</span>
+                        </div>
+                    </div>
+
+                    <!-- Quantity Controls -->
+                    <div class="flex items-center space-x-2 border border-gray-200 rounded-full px-2 py-1 bg-surface">
+                        <button onclick="updateCartQuantity('${item.id}', -1)" class="w-6 h-6 rounded-full flex items-center justify-center text-gray-500 hover:bg-gray-200 text-xs font-bold">-</button>
+                        <span class="text-xs font-bold px-2 text-gray-800">${item.quantity}</span>
+                        <button onclick="updateCartQuantity('${item.id}', 1)" class="w-6 h-6 rounded-full flex items-center justify-center text-gray-500 hover:bg-gray-200 text-xs font-bold">+</button>
+                    </div>
+
+                    <!-- Subtotal & Delete -->
+                    <div class="text-right flex items-center space-x-3">
+                        <span class="font-bold text-sm sm:text-base text-gray-900">${formatRupiah(itemTotal)}</span>
+                        <button onclick="removeCartItem('${item.id}')" class="text-gray-400 hover:text-red-500 p-1" title="Hapus">
+                            <i data-lucide="trash-2" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                `;
+                container.appendChild(row);
+            });
+
+            document.getElementById('summary-subtotal').textContent = formatRupiah(subtotal);
+            document.getElementById('summary-total').textContent = formatRupiah(subtotal);
+            lucide.createIcons();
+        }
+
+        function clearEntireCart() {
+            if (confirm("Yakin ingin mengosongkan semua buket dari keranjang?")) {
+                saveCart([]);
+                renderCartTable();
+            }
+        }
+
+        // WhatsApp Checkout Form
+        function handleCartWhatsAppCheckout(e) {
+            e.preventDefault();
+            const cart = getCart();
+            if (cart.length === 0) return;
+
+            const name = document.getElementById('cartCustName').value;
+            const city = document.getElementById('cartCustCity').value;
+            const greeting = document.getElementById('cartCustGreeting').value || '-';
+            const total = getCartTotal();
+
+            let itemListText = '';
+            cart.forEach((item, idx) => {
+                itemListText += `${idx + 1}. *${item.name}* (${item.quantity}x) - ${formatRupiah(item.priceNum * item.quantity)}%0A`;
+            });
+
+            const text = `Halo PipeCleanerFlower Studio! 👋%0A%0ASaya ingin memesan keranjang buket bunga berikut:%0A%0A📦 *DETAIL PESANAN:*%0A${itemListText}----------------------------------%0A💰 *Total Belanja:* *${formatRupiah(total)}*%0A%0A👤 *DATA PEMESAN:*%0A• Nama: ${encodeURIComponent(name)}%0A• Kota/Kecamatan: ${encodeURIComponent(city)}%0A• Kartu Ucapan: ${encodeURIComponent(greeting)}%0A%0AMohon konfirmasi ketersediaan dan info ongkir ya min. Terima kasih!`;
+
+            const waUrl = `https://wa.me/${WHATSAPP_PHONE}?text=${text}`;
+            window.open(waUrl, '_blank');
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            renderCartTable();
+        });
+    </script>
+</body>
+</html>

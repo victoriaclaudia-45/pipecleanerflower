@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami | PipeCleanerFlower Studio</title>
+    <meta name="description" content="Cerita di balik PipeCleanerFlower Studio. Kerajinan buket bunga kawat bulu handmade yang awet selamanya untuk menemani momen spesialmu.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Playfair Display & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#d9777f',
+                            hover: '#c4636b',
+                            light: '#fdf2f4',
+                            dark: '#a84c54'
+                        },
+                        secondary: '#e8a598',
+                        accent: '#f59e0b',
+                        surface: '#faf7f5'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Poppins"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #faf7f5;
+        }
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased selection:bg-primary/20 selection:text-primary-dark min-h-screen flex flex-col justify-between">
+
+    <!-- TOP ANNOUNCEMENT BAR -->
+    <div class="bg-primary text-white text-xs md:text-sm py-2 px-4 text-center font-medium tracking-wide">
+        ✨ Kenali kami lebih dekat: Dibuat dengan 100% cinta dan keterampilan tangan untuk kenangan abadimu.
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="bg-white/95 backdrop-blur-md sticky top-0 z-40 border-b border-rose-100/70 transition-all duration-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="index.html" class="group flex items-center space-x-2">
+                    <div class="w-10 h-10 rounded-full bg-primary-light flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+                        <i data-lucide="flower-2" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <span class="text-2xl font-serif font-bold text-gray-900 tracking-tight block leading-none">
+                            PipeCleanerFlower
+                        </span>
+                        <span class="text-xs font-medium text-primary tracking-[0.25em] uppercase block mt-1">
+                            Studio Craft
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Menu -->
+                <nav class="hidden md:flex items-center space-x-7 text-sm font-medium text-gray-600">
+                    <a href="index.html" class="hover:text-primary transition-colors">Beranda</a>
+                    <a href="katalog.html" class="hover:text-primary transition-colors">Katalog Buket</a>
+                    <a href="tentang-kami.html" class="text-primary font-semibold border-b-2 border-primary pb-1">Tentang Kami</a>
+                    <a href="artikel.html" class="hover:text-primary transition-colors">Artikel & Tips</a>
+                    <a href="kritik-saran.html" class="hover:text-primary transition-colors">Kritik & Saran</a>
+                    <a href="index.html#faq" class="hover:text-primary transition-colors">FAQ</a>
+                </nav>
+
+                <!-- Desktop CTA & Cart -->
+                <div class="hidden md:flex items-center space-x-3">
+                    <a href="cart.html" class="relative p-2.5 rounded-full text-gray-700 hover:text-primary hover:bg-rose-50 transition" title="Keranjang Belanja">
+                        <i data-lucide="shopping-cart" class="w-5 h-5"></i>
+                        <span class="cart-badge hidden absolute -top-1 -right-1 bg-primary text-white text-[10px] font-bold rounded-full h-5 w-5 flex items-center justify-center">0</span>
+                    </a>
+                    <a href="index.html#katalog" class="inline-flex items-center space-x-2 bg-primary hover:bg-primary-hover text-white px-5 py-2.5 rounded-full text-sm font-medium transition shadow-sm">
+                        <i data-lucide="sparkles" class="w-4 h-4"></i>
+                        <span>Lihat Buket</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center space-x-2 md:hidden">
+                    <a href="cart.html" class="relative p-2 rounded-lg text-gray-700 hover:text-primary" title="Keranjang Belanja">
+                        <i data-lucide="shopping-cart" class="w-6 h-6"></i>
+                        <span class="cart-badge hidden absolute -top-1 -right-1 bg-primary text-white text-[10px] font-bold rounded-full h-4 w-4 flex items-center justify-center">0</span>
+                    </a>
+                    <button id="mobile-menu-button" class="p-2 rounded-lg text-gray-600 hover:text-primary hover:bg-rose-50 focus:outline-none" aria-label="Toggle Menu">
+                        <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-rose-100 px-4 pt-3 pb-6 space-y-3">
+            <a href="index.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Beranda</a>
+            <a href="katalog.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Katalog Buket</a>
+            <a href="tentang-kami.html" class="block py-2 text-base font-semibold text-primary">Tentang Kami</a>
+            <a href="artikel.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Artikel & Tips</a>
+            <a href="kritik-saran.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Kritik & Saran</a>
+            <a href="cart.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Keranjang Belanja</a>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- HERO TENTANG KAMI -->
+        <section class="py-16 lg:py-24 bg-gradient-to-b from-rose-50/80 via-surface to-white border-b border-rose-100/60 relative overflow-hidden">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 relative z-10">
+                <div class="inline-flex items-center space-x-2 bg-white px-4 py-1.5 rounded-full border border-rose-200/80 shadow-sm">
+                    <span class="w-2 h-2 rounded-full bg-primary animate-ping"></span>
+                    <span class="text-xs font-semibold text-primary uppercase tracking-wider">🌿 Kisah Kerajinan Tangan Kami</span>
+                </div>
+                
+                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-serif font-bold text-gray-900 leading-[1.2]">
+                    Merangkai Kasih dalam Setiap <br class="hidden sm:block">
+                    <span class="text-primary italic underline decoration-primary/30 underline-offset-8">Helai Bunga Abadi</span>
+                </h1>
+                
+                <p class="text-gray-600 text-base sm:text-lg leading-relaxed font-light max-w-3xl mx-auto">
+                    Kami percaya kenangan terbaik layak diabadikan dengan keindahan yang tak pernah layu. Melalui keahlian tangan dan serat kawat bulu lembut (*pipe cleaner*), kami mengubah kawat sederhana menjadi buket bunga bernilai seni tinggi.
+                </p>
+
+                <!-- STATS COUNTER STRIP -->
+                <div class="pt-8 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
+                    <div class="bg-white/90 backdrop-blur-sm p-5 rounded-2xl border border-rose-100 shadow-sm text-center">
+                        <span class="text-3xl lg:text-4xl font-serif font-bold text-primary block">5.000+</span>
+                        <span class="text-xs text-gray-500 font-medium mt-1 block">Tangkai Dirangkai</span>
+                    </div>
+                    <div class="bg-white/90 backdrop-blur-sm p-5 rounded-2xl border border-rose-100 shadow-sm text-center">
+                        <span class="text-3xl lg:text-4xl font-serif font-bold text-primary block">1.200+</span>
+                        <span class="text-xs text-gray-500 font-medium mt-1 block">Pelanggan Puas</span>
+                    </div>
+                    <div class="bg-white/90 backdrop-blur-sm p-5 rounded-2xl border border-rose-100 shadow-sm text-center">
+                        <span class="text-3xl lg:text-4xl font-serif font-bold text-primary block">34+</span>
+                        <span class="text-xs text-gray-500 font-medium mt-1 block">Provinsi Pengiriman</span>
+                    </div>
+                    <div class="bg-white/90 backdrop-blur-sm p-5 rounded-2xl border border-rose-100 shadow-sm text-center">
+                        <span class="text-3xl lg:text-4xl font-serif font-bold text-primary block">100%</span>
+                        <span class="text-xs text-gray-500 font-medium mt-1 block">Handmade Lokal</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KISAH KAMI & FILOSOFI STUDIO -->
+        <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Left: Dual Image Composition -->
+                    <div class="lg:col-span-6 relative">
+                        <div class="relative mx-auto max-w-md lg:max-w-none">
+                            <div class="aspect-[4/3] rounded-3xl overflow-hidden shadow-xl border border-rose-100 relative group">
+                                <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80" 
+                                     alt="Proses Pembuatan Buket Bunga Kawat Bulu" 
+                                     class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                            </div>
+                            <!-- Inset Smaller Photo -->
+                            <div class="absolute -bottom-8 -right-4 sm:-right-8 w-44 sm:w-56 aspect-square rounded-2xl overflow-hidden shadow-2xl border-4 border-white hidden sm:block">
+                                <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=600&q=80" 
+                                     alt="Detail Rangkaian Bunga Kawat Bulu" 
+                                     class="w-full h-full object-cover">
+                            </div>
+                            <!-- Floating Badge -->
+                            <div class="absolute -top-4 -left-4 bg-primary text-white py-2 px-4 rounded-xl shadow-lg flex items-center space-x-2 text-xs font-semibold">
+                                <i data-lucide="award" class="w-4 h-4"></i>
+                                <span>Sejak 2023 • Premium Craft</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Story Copywriting -->
+                    <div class="lg:col-span-6 space-y-6">
+                        <div class="inline-flex items-center space-x-2 text-primary font-bold text-xs uppercase tracking-widest">
+                            <i data-lucide="sparkles" class="w-4 h-4"></i>
+                            <span>Awal Mula Cerita Kami</span>
+                        </div>
+                        <h2 class="text-3xl sm:text-4xl font-serif font-bold text-gray-900 leading-tight">
+                            Dari Keresahan Bunga Layu Menjadi Karya Abadi
+                        </h2>
+                        <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                            Bermula dari momen wisuda rekan pendiri kami beberapa tahun lalu, kami sering melihat puluhan buket bunga segar yang begitu cantik berakhir layu dan terbuang di tempat sampah hanya dalam hitungan 2–3 hari. Sungguh disayangkan ketika momen sepenting itu hanya meninggalkan foto tanpa wujud fisik yang bisa dirawat.
+                        </p>
+                        <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                            Berangkat dari sanalah <strong>PipeCleanerFlower Studio</strong> lahir. Kami mengeksplorasi serat chenille (*pipe cleaner*) berkualitas tinggi untuk menciptakan bunga artifisial dengan tekstur beludru lembut yang memancarkan estetika pastel Korean style. Bunga ini tidak memerlukan air, bebas serbuk sari, dan dapat disimpan di kamar sebagai kenangan berharga selamanya.
+                        </p>
+                        
+                        <div class="grid grid-cols-2 gap-4 pt-2">
+                            <div class="p-4 bg-surface rounded-2xl border border-rose-100 flex items-start space-x-3">
+                                <div class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i data-lucide="shield-check" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-900 text-sm">Bebas Alergi</h4>
+                                    <p class="text-xs text-gray-500 mt-0.5">Aman untuk penderita asma dan sensitif serbuk sari.</p>
+                                </div>
+                            </div>
+                            <div class="p-4 bg-surface rounded-2xl border border-rose-100 flex items-start space-x-3">
+                                <div class="w-8 h-8 rounded-lg bg-rose-100 text-primary flex items-center justify-center shrink-0 mt-0.5">
+                                    <i data-lucide="heart" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-900 text-sm">Ramah Lingkungan</h4>
+                                    <p class="text-xs text-gray-500 mt-0.5">Bukan sampah organik sekali pakai, awet selamanya.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- VISI & MISI KAMI -->
+        <section class="py-16 bg-surface border-y border-rose-100/70">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-14">
+                    <span class="text-xs font-bold tracking-widest uppercase text-primary">Arah & Tujuan</span>
+                    <h2 class="text-3xl font-serif font-bold text-gray-900 mt-2">
+                        Visi & Misi Studio Kami
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Visi Card -->
+                    <div class="bg-white p-8 rounded-3xl border border-rose-100 shadow-sm relative overflow-hidden flex flex-col justify-between">
+                        <div class="space-y-4">
+                            <div class="w-12 h-12 rounded-2xl bg-primary-light text-primary flex items-center justify-center">
+                                <i data-lucide="compass" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-primary block">Visi Kami</span>
+                            <h3 class="text-2xl font-serif font-bold text-gray-900">
+                                Menjadi Pelopor Buket Kerajinan Bunga Kawat Bulu No. 1 di Indonesia
+                            </h3>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                Menghadirkan revolusi baru dalam cara orang memberi hadiah: lebih personal, sarat makna seni ketelitian tangan (*artisan craft*), dan menjadi simbol kasih sayang yang tak pernah pudar oleh waktu.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-gray-100 flex items-center space-x-2 text-xs text-primary font-semibold">
+                            <i data-lucide="check" class="w-4 h-4"></i>
+                            <span>Berkomitmen menjaga keaslian 100% buatan tangan</span>
+                        </div>
+                    </div>
+
+                    <!-- Misi Card -->
+                    <div class="bg-white p-8 rounded-3xl border border-rose-100 shadow-sm relative overflow-hidden flex flex-col justify-between">
+                        <div class="space-y-4">
+                            <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center">
+                                <i data-lucide="target" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 block">Misi Kami</span>
+                            <h3 class="text-2xl font-serif font-bold text-gray-900">
+                                Tiga Pilar Dedikasi Setiap Hari
+                            </h3>
+                            <ul class="space-y-3 text-sm text-gray-600">
+                                <li class="flex items-start space-x-3">
+                                    <span class="w-5 h-5 rounded-full bg-rose-100 text-primary flex items-center justify-center shrink-0 font-bold text-xs mt-0.5">1</span>
+                                    <span><strong>Standar Kualitas Tertinggi:</strong> Hanya menggunakan kawat bulu serat chenille padat impor yang tebal dan warna tidak pudar.</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <span class="w-5 h-5 rounded-full bg-rose-100 text-primary flex items-center justify-center shrink-0 font-bold text-xs mt-0.5">2</span>
+                                    <span><strong>Pemberdayaan Pengrajin Lokal:</strong> Melatih generasi muda dan ibu rumah tangga setempat untuk berkarya mandiri dalam seni kriya bunga.</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <span class="w-5 h-5 rounded-full bg-rose-100 text-primary flex items-center justify-center shrink-0 font-bold text-xs mt-0.5">3</span>
+                                    <span><strong>Layanan Ramah & Bergaransi:</strong> Menjamin pengiriman selamat sampai tujuan dengan perlindungan kardus kokoh anti-penyok.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROSES PEMBUATAN / BEHIND THE SCENES (4 LANGKAH) -->
+        <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-xs font-bold tracking-widest uppercase text-primary">Di Balik Layar Studio</span>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold text-gray-900 mt-2">
+                        Bagaimana Setiap Tangkai Dirangkai
+                    </h2>
+                    <p class="text-gray-500 text-sm mt-3">
+                        Setiap pesanan dibuat secara khusus (*made-to-order*) dengan 4 tahap pengerjaan teliti.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Step 1 -->
+                    <div class="bg-surface p-7 rounded-3xl border border-rose-100 hover:shadow-md transition text-center relative group">
+                        <div class="w-12 h-12 rounded-2xl bg-primary text-white font-bold text-lg flex items-center justify-center mx-auto mb-5 shadow-md shadow-primary/25 group-hover:scale-110 transition">
+                            1
+                        </div>
+                        <h3 class="font-bold text-gray-900 text-lg mb-2">Pilihan Kawat Grade A</h3>
+                        <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                            Penyortiran kawat bulu bertekstur beludru tebal, lembut, tidak berbau, dan memiliki kawat fleksibel antikarat.
+                        </p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="bg-surface p-7 rounded-3xl border border-rose-100 hover:shadow-md transition text-center relative group">
+                        <div class="w-12 h-12 rounded-2xl bg-primary text-white font-bold text-lg flex items-center justify-center mx-auto mb-5 shadow-md shadow-primary/25 group-hover:scale-110 transition">
+                            2
+                        </div>
+                        <h3 class="font-bold text-gray-900 text-lg mb-2">Bentuk Kelopak Manual</h3>
+                        <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                            Setiap helai kelopak mawar, tulip, dan daisy ditekuk satu per satu menggunakan kepekaan jari pengrajin handal.
+                        </p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="bg-surface p-7 rounded-3xl border border-rose-100 hover:shadow-md transition text-center relative group">
+                        <div class="w-12 h-12 rounded-2xl bg-primary text-white font-bold text-lg flex items-center justify-center mx-auto mb-5 shadow-md shadow-primary/25 group-hover:scale-110 transition">
+                            3
+                        </div>
+                        <h3 class="font-bold text-gray-900 text-lg mb-2">Harmonisasi Rangkaian</h3>
+                        <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                            Bunga disusun bersama dedaunan pelengkap (*filler*) dengan proporsi simetris agar tampak alami dan rimbun.
+                        </p>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="bg-surface p-7 rounded-3xl border border-rose-100 hover:shadow-md transition text-center relative group">
+                        <div class="w-12 h-12 rounded-2xl bg-primary text-white font-bold text-lg flex items-center justify-center mx-auto mb-5 shadow-md shadow-primary/25 group-hover:scale-110 transition">
+                            4
+                        </div>
+                        <h3 class="font-bold text-gray-900 text-lg mb-2">Wrapping & Quality Check</h3>
+                        <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                            Dibungkus rapi dengan kertas buket Korean style, pita satin premium, kartu ucapan gratis, dan dicek sebelum kirim.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TABEL PERBANDINGAN: BUNGA KAWAT BULU VS BUNGA ASLI VS BUNGA PLASTIK -->
+        <section class="py-20 bg-rose-50/50 border-y border-rose-100">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-14">
+                    <span class="text-xs font-bold tracking-widest uppercase text-primary">Kenapa Memilih Kami?</span>
+                    <h2 class="text-3xl font-serif font-bold text-gray-900 mt-2">
+                        Perbandingan dengan Bunga Lain
+                    </h2>
+                    <p class="text-gray-500 text-sm mt-2">Alasan mengapa ribuan pelanggan beralih ke bunga kawat bulu kami.</p>
+                </div>
+
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-rose-100">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left text-sm">
+                            <thead class="bg-surface text-xs uppercase font-bold text-gray-700 border-b border-rose-100">
+                                <tr>
+                                    <th class="py-4 px-6">Fitur & Manfaat</th>
+                                    <th class="py-4 px-6 text-primary bg-rose-50/80">🌸 Bunga Kawat Bulu Kami</th>
+                                    <th class="py-4 px-6 text-gray-500">🥀 Bunga Asli / Segar</th>
+                                    <th class="py-4 px-6 text-gray-500">🏭 Bunga Plastik Massal</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-100 text-gray-600">
+                                <tr>
+                                    <td class="py-4 px-6 font-semibold text-gray-800">Daya Tahan</td>
+                                    <td class="py-4 px-6 text-primary font-bold bg-rose-50/40">Awet Bertahun-tahun</td>
+                                    <td class="py-4 px-6 text-red-500">Layu dalam 2–4 hari</td>
+                                    <td class="py-4 px-6">Tahan lama namun pudar</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-4 px-6 font-semibold text-gray-800">Nilai Estetika</td>
+                                    <td class="py-4 px-6 text-primary font-bold bg-rose-50/40">Tekstur Bludru Lembut Handmade</td>
+                                    <td class="py-4 px-6">Alami namun rentan rontok</td>
+                                    <td class="py-4 px-6 text-gray-400">Tampak kaku & pabrikan</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-4 px-6 font-semibold text-gray-800">Perawatan</td>
+                                    <td class="py-4 px-6 text-primary font-bold bg-rose-50/40">Tanpa Perlu Air & Pupuk</td>
+                                    <td class="py-4 px-6">Harus diganti air setiap hari</td>
+                                    <td class="py-4 px-6">Mudah getas jika berdebu</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-4 px-6 font-semibold text-gray-800">Keamanan Alergi</td>
+                                    <td class="py-4 px-6 text-primary font-bold bg-rose-50/40">100% Bebas Serbuk Sari</td>
+                                    <td class="py-4 px-6 text-amber-600">Bisa memicu bersin/alergi</td>
+                                    <td class="py-4 px-6">Terkadang berbau zat kimia</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-4 px-6 font-semibold text-gray-800">Bebas Request Warna</td>
+                                    <td class="py-4 px-6 text-primary font-bold bg-rose-50/40">Custom 30+ Pilihan Warna</td>
+                                    <td class="py-4 px-6">Terbatas musim & stok petani</td>
+                                    <td class="py-4 px-6">Warna terbatas dari cetakan</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SUASANA WORKSHOP & DETAIL KERAJINAN (IMAGE SHOWCASE) -->
+        <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-14">
+                    <span class="text-xs font-bold tracking-widest uppercase text-primary">Ruang Kreativitas</span>
+                    <h2 class="text-3xl font-serif font-bold text-gray-900 mt-2">
+                        Potret Suasana Workshop Studio
+                    </h2>
+                    <p class="text-gray-500 text-sm mt-2">Sudut meja kerja tempat di mana ide dan cinta bertransformasi menjadi buket indah.</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="rounded-3xl overflow-hidden aspect-square border border-rose-100 shadow-sm group relative">
+                        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=80" 
+                             alt="Detail Rangkaian Mawar" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition p-6 flex items-end text-white text-xs font-medium">
+                            Ketelitian helai kelopak mawar pink
+                        </div>
+                    </div>
+                    <div class="rounded-3xl overflow-hidden aspect-square border border-rose-100 shadow-sm group relative">
+                        <img src="https://images.unsplash.com/photo-1597848212624-a19eb35e2651?auto=format&fit=crop&w=600&q=80" 
+                             alt="Bunga Matahari Kawat Bulu" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition p-6 flex items-end text-white text-xs font-medium">
+                            Kuntum bunga matahari cerah penuh energi
+                        </div>
+                    </div>
+                    <div class="rounded-3xl overflow-hidden aspect-square border border-rose-100 shadow-sm group relative">
+                        <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=600&q=80" 
+                             alt="Koleksi Tulip Pastel" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition p-6 flex items-end text-white text-xs font-medium">
+                            Nuansa warna pastel yang menyejukkan
+                        </div>
+                    </div>
+                    <div class="rounded-3xl overflow-hidden aspect-square border border-rose-100 shadow-sm group relative">
+                        <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=600&q=80" 
+                             alt="Koleksi Boneka Wisuda" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition p-6 flex items-end text-white text-xs font-medium">
+                            Kemasan rapi siap dikirim ke seluruh Indonesia
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PANDUAN PERAWATAN (CARE GUIDE) -->
+        <section class="py-16 bg-surface border-y border-rose-100">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-xl mx-auto mb-12">
+                    <span class="text-xs font-bold tracking-widest uppercase text-primary">Tips Perawatan</span>
+                    <h2 class="text-3xl font-serif font-bold text-gray-900 mt-2">
+                        Cara Merawat Bunga Abadi Anda
+                    </h2>
+                    <p class="text-gray-500 text-sm mt-2">Sangat mudah dan praktis tanpa memerlukan keahlian merawat tanaman.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-white p-6 rounded-2xl border border-rose-100 shadow-sm text-center space-y-3">
+                        <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-500 flex items-center justify-center mx-auto">
+                            <i data-lucide="droplet-off" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="font-bold text-gray-900 text-base">Jauhkan dari Air</h4>
+                        <p class="text-xs text-gray-500 leading-relaxed">
+                            Simpan di ruangan kering. Tidak perlu disiram air agar kawat inti dan serat beludrunya tetap kering dan awet.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl border border-rose-100 shadow-sm text-center space-y-3">
+                        <div class="w-12 h-12 rounded-xl bg-blue-50 text-blue-500 flex items-center justify-center mx-auto">
+                            <i data-lucide="wind" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="font-bold text-gray-900 text-base">Bersihkan dengan Kuas Halus</h4>
+                        <p class="text-xs text-gray-500 leading-relaxed">
+                            Jika berdebu setelah berbulan-bulan dipajang, cukup usap lembut dengan kuas bersih atau hembusan hair dryer sejuk.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl border border-rose-100 shadow-sm text-center space-y-3">
+                        <div class="w-12 h-12 rounded-xl bg-rose-50 text-primary flex items-center justify-center mx-auto">
+                            <i data-lucide="refresh-cw" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="font-bold text-gray-900 text-base">Bisa Dibentuk Kembali</h4>
+                        <p class="text-xs text-gray-500 leading-relaxed">
+                            Kawat fleksibel memungkinkan Anda merapikan bentuk kelopak dengan jari tangan jika sempat terhimpit benda lain.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TIM PENGRAJIN (MEET THE CRAFTERS) -->
+        <section class="py-20 bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-14">
+                    <span class="text-xs font-bold tracking-widest uppercase text-primary">Orang di Balik Karya</span>
+                    <h2 class="text-3xl font-serif font-bold text-gray-900 mt-2">
+                        Tim Pengrajin Penuh Dedikasi
+                    </h2>
+                    <p class="text-gray-500 text-sm mt-2">Setiap buket dirangkai dengan tangan terampil dan senyum bahagia.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Member 1 -->
+                    <div class="bg-surface rounded-3xl p-6 text-center border border-rose-100 hover:shadow-md transition">
+                        <div class="w-24 h-24 rounded-full bg-rose-100 mx-auto mb-4 overflow-hidden border-2 border-primary">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80" 
+                                 alt="Nabila Rahma" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="font-serif font-bold text-gray-900 text-lg">Nabila Rahma</h3>
+                        <span class="text-xs font-semibold text-primary block mt-0.5 uppercase tracking-wider">Founder & Lead Crafter</span>
+                        <p class="text-xs text-gray-500 mt-3 leading-relaxed">
+                            Lulusan desain yang mendedikasikan cintanya untuk seni kriya buket bunga kawat bulu sejak 2023.
+                        </p>
+                    </div>
+
+                    <!-- Member 2 -->
+                    <div class="bg-surface rounded-3xl p-6 text-center border border-rose-100 hover:shadow-md transition">
+                        <div class="w-24 h-24 rounded-full bg-rose-100 mx-auto mb-4 overflow-hidden border-2 border-primary">
+                            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=300&q=80" 
+                                 alt="Dinda Ayu" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="font-serif font-bold text-gray-900 text-lg">Dinda Ayu</h3>
+                        <span class="text-xs font-semibold text-primary block mt-0.5 uppercase tracking-wider">Creative Wrapping Artist</span>
+                        <p class="text-xs text-gray-500 mt-3 leading-relaxed">
+                            Spesialis wrapping kertas Korea dan styling pita satin yang memastikan buket tampil estetik & rapi.
+                        </p>
+                    </div>
+
+                    <!-- Member 3 -->
+                    <div class="bg-surface rounded-3xl p-6 text-center border border-rose-100 hover:shadow-md transition">
+                        <div class="w-24 h-24 rounded-full bg-rose-100 mx-auto mb-4 overflow-hidden border-2 border-primary">
+                            <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=300&q=80" 
+                                 alt="Rian Pratama" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="font-serif font-bold text-gray-900 text-lg">Rian Pratama</h3>
+                        <span class="text-xs font-semibold text-primary block mt-0.5 uppercase tracking-wider">Quality & Packaging Lead</span>
+                        <p class="text-xs text-gray-500 mt-3 leading-relaxed">
+                            Memastikan setiap pesanan dicek ketat dan dipacking dengan kardus tebal bergaransi anti-penyok.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA TO KATALOG & KONSULTASI -->
+        <section class="py-20 bg-gradient-to-r from-primary via-primary-hover to-secondary text-white text-center relative overflow-hidden">
+            <div class="max-w-4xl mx-auto px-4 relative z-10 space-y-6">
+                <span class="text-xs uppercase tracking-widest font-bold text-rose-200">Mulai Cerita Bahagiamu</span>
+                <h2 class="text-3xl sm:text-5xl font-serif font-bold leading-tight">
+                    Siap Menghadiahkan Bunga yang Tak Pernah Layu?
+                </h2>
+                <p class="text-rose-100 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
+                    Pilih buket favoritmu dari 20+ koleksi kami atau diskusikan kustomisasi warna khusus dengan admin kami secara gratis!
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4 pt-4">
+                    <a href="katalog.html" class="inline-flex items-center justify-center space-x-2 bg-white text-gray-900 hover:bg-rose-50 px-8 py-4 rounded-full font-bold shadow-lg hover:shadow-xl transition-all hover:scale-105">
+                        <i data-lucide="flower" class="w-4 h-4 text-primary"></i>
+                        <span>Jelajahi Katalog Lengkap</span>
+                    </a>
+                    <a href="https://wa.me/6283821738777?text=Halo%20PipeCleanerFlower%20Studio,%20saya%20ingin%20tanya%20seputar%20pesanan%20buket" target="_blank"
+                       class="inline-flex items-center justify-center space-x-2 bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-4 rounded-full font-bold shadow-lg hover:shadow-xl transition-all hover:scale-105">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        <span>Konsultasi via WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-950 text-gray-400 py-16 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+                
+                <!-- Col 1: Brand -->
+                <div class="space-y-4 md:col-span-1">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                            <i data-lucide="flower-2" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xl font-serif font-bold text-white">PipeCleanerFlower</span>
+                    </div>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        Studio kreasi buket bunga kawat bulu premium yang awet selamanya. Menyempurnakan setiap kenangan manis wisuda dan hari spesialmu.
+                    </p>
+                    <div class="flex space-x-3 text-gray-400">
+                        <a href="#" class="p-2 bg-gray-900 rounded-full hover:text-primary transition" aria-label="Instagram">
+                            <i data-lucide="instagram" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#" class="p-2 bg-gray-900 rounded-full hover:text-primary transition" aria-label="TikTok">
+                            <i data-lucide="music" class="w-4 h-4"></i>
+                        </a>
+                        <a href="https://wa.me/6283821738777" target="_blank" class="p-2 bg-gray-900 rounded-full hover:text-primary transition" aria-label="WhatsApp">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Navigasi -->
+                <div>
+                    <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Navigasi</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="index.html" class="hover:text-primary transition">Beranda</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Katalog Buket</a></li>
+                        <li><a href="tentang-kami.html" class="hover:text-primary transition">Tentang Kami</a></li>
+                        <li><a href="artikel.html" class="hover:text-primary transition">Artikel & Tips</a></li>
+                        <li><a href="kritik-saran.html" class="hover:text-primary transition">Kritik & Saran</a></li>
+                        <li><a href="index.html#faq" class="hover:text-primary transition">FAQ & Bantuan</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Produk Populer -->
+                <div>
+                    <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Koleksi Terpopuler</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="katalog.html" class="hover:text-primary transition">Bloom Box Special</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Buket Mawar Pink</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Buket Mawar Mini</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Buket Bunga Matahari</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Custom Buket Wisuda</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Jam Operasional & Pengiriman -->
+                <div>
+                    <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Informasi Operasional</h4>
+                    <p class="text-xs text-gray-400 mb-2">
+                        <strong class="text-white">Senin - Sabtu:</strong> 08.00 - 20.00 WIB
+                    </p>
+                    <p class="text-xs text-gray-400 mb-4">
+                        <strong class="text-white">Minggu / Tanggal Merah:</strong> Tetap menerima pesanan
+                    </p>
+                    <span class="inline-flex items-center space-x-1.5 text-emerald-400 text-xs bg-emerald-950/40 border border-emerald-800/40 px-3 py-1.5 rounded-lg">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                        <span>Menerima pesanan seluruh Indonesia</span>
+                    </span>
+                </div>
+
+            </div>
+
+            <!-- Bottom Copyright -->
+            <div class="pt-8 border-t border-gray-800 text-center text-xs text-gray-500 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p>© 2026 PipeCleanerFlower Studio. All Rights Reserved.</p>
+                <p class="text-gray-400">Dibuat dengan ❤️ untuk momen spesialmu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/cart.js"></script>
+    <script>
+        lucide.createIcons();
+        const mobileBtn = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

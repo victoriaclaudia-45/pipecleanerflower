@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kritik & Saran | PipeCleanerFlower Studio</title>
+    <meta name="description" content="Sampaikan kritik dan saran membangun untuk PipeCleanerFlower Studio langsung ke WhatsApp kami di 083821738777.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Playfair Display & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#d9777f',
+                            hover: '#c4636b',
+                            light: '#fdf2f4',
+                            dark: '#a84c54'
+                        },
+                        secondary: '#e8a598',
+                        accent: '#f59e0b',
+                        surface: '#faf7f5'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Poppins"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #faf7f5;
+        }
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased selection:bg-primary/20 selection:text-primary-dark min-h-screen flex flex-col justify-between">
+
+    <!-- TOP ANNOUNCEMENT BAR -->
+    <div class="bg-primary text-white text-xs md:text-sm py-2 px-4 text-center font-medium tracking-wide">
+        💬 Kami Senang Mendengar Suaramu: Masukanmu langsung kami baca untuk pelayanan yang lebih baik!
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="bg-white/95 backdrop-blur-md sticky top-0 z-40 border-b border-rose-100/70 transition-all duration-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="index.html" class="group flex items-center space-x-2">
+                    <div class="w-10 h-10 rounded-full bg-primary-light flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+                        <i data-lucide="flower-2" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <span class="text-2xl font-serif font-bold text-gray-900 tracking-tight block leading-none">
+                            PipeCleanerFlower
+                        </span>
+                        <span class="text-xs font-medium text-primary tracking-[0.25em] uppercase block mt-1">
+                            Studio Craft
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Menu -->
+                <nav class="hidden md:flex items-center space-x-7 text-sm font-medium text-gray-600">
+                    <a href="index.html" class="hover:text-primary transition-colors">Beranda</a>
+                    <a href="katalog.html" class="hover:text-primary transition-colors">Katalog Buket</a>
+                    <a href="tentang-kami.html" class="hover:text-primary transition-colors">Tentang Kami</a>
+                    <a href="artikel.html" class="hover:text-primary transition-colors">Artikel & Tips</a>
+                    <a href="kritik-saran.html" class="text-primary font-semibold border-b-2 border-primary pb-1">Kritik & Saran</a>
+                    <a href="index.html#faq" class="hover:text-primary transition-colors">FAQ</a>
+                </nav>
+
+                <!-- Desktop CTA, Cart & Direct WA -->
+                <div class="hidden md:flex items-center space-x-3">
+                    <a href="cart.html" class="relative p-2.5 rounded-full text-gray-700 hover:text-primary hover:bg-rose-50 transition" title="Keranjang Belanja">
+                        <i data-lucide="shopping-cart" class="w-5 h-5"></i>
+                        <span class="cart-badge hidden absolute -top-1 -right-1 bg-primary text-white text-[10px] font-bold rounded-full h-5 w-5 flex items-center justify-center">0</span>
+                    </a>
+                    
+                    <a href="https://wa.me/6283821738777?text=Halo%20Admin%20PipeCleanerFlower%20Studio,%20saya%20ingin%20memberikan%20kritik%20dan%20saran" 
+                       target="_blank"
+                       class="inline-flex items-center space-x-2 bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-2.5 rounded-full text-sm font-medium transition shadow-sm">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        <span>WhatsApp Kami</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu & Cart Button -->
+                <div class="flex items-center space-x-2 md:hidden">
+                    <a href="cart.html" class="relative p-2 rounded-lg text-gray-700 hover:text-primary" title="Keranjang Belanja">
+                        <i data-lucide="shopping-cart" class="w-6 h-6"></i>
+                        <span class="cart-badge hidden absolute -top-1 -right-1 bg-primary text-white text-[10px] font-bold rounded-full h-4 w-4 flex items-center justify-center">0</span>
+                    </a>
+                    <button id="mobile-menu-button" class="p-2 rounded-lg text-gray-600 hover:text-primary hover:bg-rose-50 focus:outline-none" aria-label="Toggle Menu">
+                        <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-rose-100 px-4 pt-3 pb-6 space-y-3">
+            <a href="index.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Beranda</a>
+            <a href="katalog.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Katalog Buket</a>
+            <a href="tentang-kami.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Tentang Kami</a>
+            <a href="artikel.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Artikel & Tips</a>
+            <a href="kritik-saran.html" class="block py-2 text-base font-semibold text-primary">Kritik & Saran</a>
+            <a href="cart.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Keranjang Belanja</a>
+            <a href="index.html#faq" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">FAQ</a>
+            <div class="pt-4 border-t border-gray-100">
+                <a href="https://wa.me/6283821738777?text=Halo%20PipeCleanerFlower%20Studio" target="_blank" class="w-full flex items-center justify-center space-x-2 bg-emerald-600 hover:bg-emerald-700 text-white py-3 rounded-xl font-medium">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    <span>Chat WhatsApp (083821738777)</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- HEADER KRITIK & SARAN -->
+        <section class="py-14 lg:py-20 bg-gradient-to-b from-rose-50/80 via-surface to-white border-b border-rose-100/60 relative overflow-hidden">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5 relative z-10">
+                <div class="inline-flex items-center space-x-2 bg-white px-4 py-1.5 rounded-full border border-rose-200/80 shadow-sm">
+                    <i data-lucide="heart-handshake" class="w-4 h-4 text-primary"></i>
+                    <span class="text-xs font-semibold text-primary uppercase tracking-wider">Suara Pelanggan • Terhubung Langsung</span>
+                </div>
+                
+                <h1 class="text-3xl sm:text-5xl font-serif font-bold text-gray-900 leading-tight">
+                    Kotak Kritik & Saran <br class="hidden sm:block">
+                    <span class="text-primary italic">PipeCleanerFlower Studio</span>
+                </h1>
+                
+                <p class="text-gray-600 text-sm sm:text-base leading-relaxed font-light max-w-2xl mx-auto">
+                    Punya ide buket baru? Ada hal yang perlu kami perbaiki dari pelayanan, website, atau kemasan? Sampaikan masukanmu melalui formulir di bawah ini.
+                </p>
+            </div>
+        </section>
+
+        <!-- FORM & CONTACT SECTION -->
+        <section class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                    
+                    <!-- Form Column (Left / Main) -->
+                    <div class="lg:col-span-7 bg-surface p-6 sm:p-10 rounded-3xl border border-rose-100 shadow-sm relative">
+                        <div class="flex items-center space-x-3 mb-6">
+                            <div class="w-12 h-12 rounded-2xl bg-primary text-white flex items-center justify-center shadow-md shadow-primary/20">
+                                <i data-lucide="edit-3" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h2 class="text-xl sm:text-2xl font-serif font-bold text-gray-900">Formulir Kritik & Saran</h2>
+                                <p class="text-xs text-gray-500">Isi data di bawah ini lalu klik tombol kirim.</p>
+                            </div>
+                        </div>
+
+                        <form id="feedbackForm" onsubmit="handleFeedbackSubmit(event)" class="space-y-5">
+                            
+                            <!-- Nama Pengirim -->
+                            <div>
+                                <label for="senderName" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
+                                    Nama Anda / Inisial <span class="text-primary">*</span>
+                                </label>
+                                <input type="text" id="senderName" required placeholder="Contoh: Rina / Anonim"
+                                       class="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm bg-white focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition">
+                            </div>
+
+                            <!-- Nomor Kontak / WhatsApp (Opsional) -->
+                            <div>
+                                <label for="senderContact" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
+                                    Nomor WhatsApp / Akun Instagram <span class="text-gray-400 font-normal lowercase">(opsional)</span>
+                                </label>
+                                <input type="text" id="senderContact" placeholder="Contoh: 08123456789 atau @username"
+                                       class="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm bg-white focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition">
+                            </div>
+
+                            <!-- Kategori Masukan -->
+                            <div>
+                                <label for="feedbackCategory" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
+                                    Kategori Masukan <span class="text-primary">*</span>
+                                </label>
+                                <select id="feedbackCategory" required
+                                        class="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm bg-white text-gray-700 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition">
+                                    <option value="Saran Model / Desain Bunga Baru">💡 Saran Model / Desain Bunga Baru</option>
+                                    <option value="Kualitas Produk & Kerapian Buket">🌸 Kualitas Produk & Kerapian Buket</option>
+                                    <option value="Kemasan / Packing & Keamanan Kirim">📦 Kemasan Packing & Keamanan Pengiriman</option>
+                                    <option value="Pengalaman Menggunakan Website">🌐 Pengalaman Berbelanja di Website</option>
+                                    <option value="Pelayanan & Respon Admin">💬 Pelayanan & Kecepatan Respon Admin</option>
+                                    <option value="Apresiasi & Ucapan Terima Kasih">❤️ Apresiasi / Ucapan Terima Kasih</option>
+                                    <option value="Kritik Lainnya">📝 Kritik & Saran Lainnya</option>
+                                </select>
+                            </div>
+
+                            <!-- Mood / Kepuasan -->
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-2">
+                                    Pengalaman / Kesan Anda
+                                </label>
+                                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                                    <label class="mood-pill cursor-pointer p-3 rounded-xl border border-gray-200 bg-white text-center hover:border-primary flex flex-col items-center space-y-1 transition text-xs font-medium text-gray-600 has-[:checked]:border-primary has-[:checked]:bg-primary-light has-[:checked]:text-primary">
+                                        <input type="radio" name="moodRating" value="😍 Sangat Puas" checked class="hidden">
+                                        <span class="text-xl">😍</span>
+                                        <span>Sangat Puas</span>
+                                    </label>
+                                    <label class="mood-pill cursor-pointer p-3 rounded-xl border border-gray-200 bg-white text-center hover:border-primary flex flex-col items-center space-y-1 transition text-xs font-medium text-gray-600 has-[:checked]:border-primary has-[:checked]:bg-primary-light has-[:checked]:text-primary">
+                                        <input type="radio" name="moodRating" value="😊 Puas" class="hidden">
+                                        <span class="text-xl">😊</span>
+                                        <span>Puas</span>
+                                    </label>
+                                    <label class="mood-pill cursor-pointer p-3 rounded-xl border border-gray-200 bg-white text-center hover:border-primary flex flex-col items-center space-y-1 transition text-xs font-medium text-gray-600 has-[:checked]:border-primary has-[:checked]:bg-primary-light has-[:checked]:text-primary">
+                                        <input type="radio" name="moodRating" value="😐 Perlu Peningkatan" class="hidden">
+                                        <span class="text-xl">😐</span>
+                                        <span>Perlu Peningkatan</span>
+                                    </label>
+                                    <label class="mood-pill cursor-pointer p-3 rounded-xl border border-gray-200 bg-white text-center hover:border-primary flex flex-col items-center space-y-1 transition text-xs font-medium text-gray-600 has-[:checked]:border-primary has-[:checked]:bg-primary-light has-[:checked]:text-primary">
+                                        <input type="radio" name="moodRating" value="💡 Punya Ide Unik" class="hidden">
+                                        <span class="text-xl">💡</span>
+                                        <span>Punya Ide</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Pesan Kritik & Saran -->
+                            <div>
+                                <label for="feedbackMessage" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
+                                    Tuliskan Kritik & Saran Anda <span class="text-primary">*</span>
+                                </label>
+                                <textarea id="feedbackMessage" required rows="5"
+                                          placeholder="Tuliskan dengan bebas apa yang ada di pikiran Anda, kritik membangun, atau harapan untuk buket kami ke depan..."
+                                          class="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm bg-white focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition leading-relaxed"></textarea>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <div class="pt-2">
+                                <button type="submit" 
+                                        class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-4 px-6 rounded-2xl text-sm transition flex items-center justify-center space-x-2 shadow-lg shadow-emerald-600/25 hover:shadow-xl hover:-translate-y-0.5">
+                                    <i data-lucide="send" class="w-5 h-5"></i>
+                                    <span>Send</span>
+                                </button>
+                                <p class="text-[11px] text-gray-400 text-center mt-2.5">
+                                    Format pesan akan tersusun otomatis dan langsung dialihkan ke chat WhatsApp admin studio.
+                                </p>
+                            </div>
+
+                        </form>
+                    </div>
+
+                    <!-- Right Column: Why Feedback Matters & Info -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <!-- 3 Alasan Masukanmu Sangat Berharga -->
+                        <div class="bg-surface p-7 rounded-3xl border border-rose-100 space-y-5">
+                            <h3 class="font-serif font-bold text-gray-900 text-lg">Mengapa Suaramu Berarti?</h3>
+                            
+                            <div class="space-y-4">
+                                <div class="flex items-start space-x-3">
+                                    <div class="w-8 h-8 rounded-xl bg-primary-light text-primary flex items-center justify-center shrink-0 mt-0.5">
+                                        <i data-lucide="sparkles" class="w-4 h-4"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-xs font-bold text-gray-900 uppercase tracking-wider">Penyempurnaan Karya</h4>
+                                        <p class="text-xs text-gray-500 mt-0.5 leading-relaxed">
+                                            Kritik Anda membantu pengrajin kami mengevaluasi kerapian kawat bulu, kombinasi warna, dan kertas buket.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start space-x-3">
+                                    <div class="w-8 h-8 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5">
+                                        <i data-lucide="shield-check" class="w-4 h-4"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-xs font-bold text-gray-900 uppercase tracking-wider">Privasi Terjaga 100%</h4>
+                                        <p class="text-xs text-gray-500 mt-0.5 leading-relaxed">
+                                            Semua pesan disampaikan langsung secara privat ke nomor pemilik studio tanpa dipublikasikan.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start space-x-3">
+                                    <div class="w-8 h-8 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center shrink-0 mt-0.5">
+                                        <i data-lucide="gift" class="w-4 h-4"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-xs font-bold text-gray-900 uppercase tracking-wider">Apresiasi Spesial</h4>
+                                        <p class="text-xs text-gray-500 mt-0.5 leading-relaxed">
+                                            Saran kreatif yang paling membangun berkesempatan mendapatkan voucher potongan harga buket berikutnya.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Info Operasional -->
+                        <div class="p-5 rounded-2xl bg-white border border-gray-100 text-xs text-gray-500 space-y-2">
+                            <div class="flex items-center space-x-2 text-gray-800 font-semibold">
+                                <i data-lucide="clock" class="w-4 h-4 text-primary"></i>
+                                <span>Jam Respon WhatsApp:</span>
+                            </div>
+                            <p class="pl-6">Setiap Hari: 08.00 - 21.00 WIB (Pesan di luar jam kerja akan dibalas pada pagi hari berikutnya).</p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ SINGKAT SEPUTAR FEEDBACK -->
+        <section class="py-16 bg-surface border-t border-rose-100">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <span class="text-xs font-bold tracking-widest uppercase text-primary">Tanya Jawab</span>
+                    <h2 class="text-2xl sm:text-3xl font-serif font-bold text-gray-900 mt-1">
+                        Seputar Kritik & Saran
+                    </h2>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="bg-white p-5 rounded-2xl border border-rose-100 shadow-sm">
+                        <h4 class="font-bold text-gray-900 text-sm mb-1.5 flex items-center">
+                            <i data-lucide="help-circle" class="w-4 h-4 mr-2 text-primary"></i>
+                            Apakah kritik saya akan langsung dibaca oleh pemilik studio?
+                        </h4>
+                        <p class="text-xs sm:text-sm text-gray-600 leading-relaxed pl-6">
+                            Ya, betul sekali. Pesan dari formulir ini terhubung langsung ke WhatsApp pribadi admin utama (083821738777) sehingga setiap masukan langsung kami tindak lanjuti bersama tim perajin.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-2xl border border-rose-100 shadow-sm">
+                        <h4 class="font-bold text-gray-900 text-sm mb-1.5 flex items-center">
+                            <i data-lucide="help-circle" class="w-4 h-4 mr-2 text-primary"></i>
+                            Bolehkah saya mengirimkan ide atau referensi buket dari Pinterest?
+                        </h4>
+                        <p class="text-xs sm:text-sm text-gray-600 leading-relaxed pl-6">
+                            Sangat boleh! Setelah terhubung ke WhatsApp, Anda dapat langsung melampirkan foto atau tautan referensi bunga kawat bulu yang ingin Anda rekomendasikan ke studio kami.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-2xl border border-rose-100 shadow-sm">
+                        <h4 class="font-bold text-gray-900 text-sm mb-1.5 flex items-center">
+                            <i data-lucide="help-circle" class="w-4 h-4 mr-2 text-primary"></i>
+                            Apakah identitas saya aman jika ingin menyampaikan komplain?
+                        </h4>
+                        <p class="text-xs sm:text-sm text-gray-600 leading-relaxed pl-6">
+                            Sangat aman. Kami menerima kritik dengan tangan terbuka dan menjadikannya bahan evaluasi internal. Anda juga diperbolehkan menuliskan inisial nama jika menginginkan privasi lebih.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-950 text-gray-400 py-16 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+                
+                <!-- Col 1: Brand -->
+                <div class="space-y-4 md:col-span-1">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                            <i data-lucide="flower-2" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xl font-serif font-bold text-white">PipeCleanerFlower</span>
+                    </div>
+                    <p class="text-xs text-gray-400 leading-relaxed">
+                        Studio kreasi buket bunga kawat bulu premium yang awet selamanya. Menyempurnakan setiap kenangan manis wisuda dan hari spesialmu.
+                    </p>
+                    <div class="flex space-x-3 text-gray-400">
+                        <a href="#" class="p-2 bg-gray-900 rounded-full hover:text-primary transition" aria-label="Instagram">
+                            <i data-lucide="instagram" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#" class="p-2 bg-gray-900 rounded-full hover:text-primary transition" aria-label="TikTok">
+                            <i data-lucide="music" class="w-4 h-4"></i>
+                        </a>
+                        <a href="https://wa.me/6283821738777" target="_blank" class="p-2 bg-gray-900 rounded-full hover:text-primary transition" aria-label="WhatsApp">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Navigasi -->
+                <div>
+                    <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Navigasi</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="index.html" class="hover:text-primary transition">Beranda</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Katalog Buket</a></li>
+                        <li><a href="tentang-kami.html" class="hover:text-primary transition">Tentang Kami</a></li>
+                        <li><a href="artikel.html" class="hover:text-primary transition">Artikel & Tips</a></li>
+                        <li><a href="kritik-saran.html" class="hover:text-primary transition">Kritik & Saran</a></li>
+                        <li><a href="index.html#faq" class="hover:text-primary transition">FAQ & Bantuan</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Produk Populer -->
+                <div>
+                    <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Koleksi Terpopuler</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="katalog.html" class="hover:text-primary transition">Bloom Box Special</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Buket Mawar Pink</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Buket Mawar Mini</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Buket Bunga Matahari</a></li>
+                        <li><a href="katalog.html" class="hover:text-primary transition">Custom Buket Wisuda</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Jam Operasional & Pengiriman -->
+                <div>
+                    <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Informasi Operasional</h4>
+                    <p class="text-xs text-gray-400 mb-2">
+                        <strong class="text-white">Senin - Sabtu:</strong> 08.00 - 20.00 WIB
+                    </p>
+                    <p class="text-xs text-gray-400 mb-4">
+                        <strong class="text-white">Minggu / Tanggal Merah:</strong> Tetap menerima pesanan
+                    </p>
+                    <span class="inline-flex items-center space-x-1.5 text-emerald-400 text-xs bg-emerald-950/40 border border-emerald-800/40 px-3 py-1.5 rounded-lg">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                        <span>Menerima pesanan seluruh Indonesia</span>
+                    </span>
+                </div>
+
+            </div>
+
+            <!-- Bottom Copyright -->
+            <div class="pt-8 border-t border-gray-800 text-center text-xs text-gray-500 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p>© 2026 PipeCleanerFlower Studio. All Rights Reserved.</p>
+                <p class="text-gray-400">Dibuat dengan ❤️ untuk momen spesialmu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shared Cart Script & Feedback Logic -->
+    <script src="assets/js/cart.js"></script>
+    <script>
+        lucide.createIcons();
+
+        // Mobile drawer toggle
+        const mobileBtn = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // WhatsApp Phone Target
+        const TARGET_WA_PHONE = "6283821738777";
+
+        // Feedback Form Submission Handler
+        function handleFeedbackSubmit(event) {
+            event.preventDefault();
+
+            const name = document.getElementById('senderName').value.trim();
+            const contact = document.getElementById('senderContact').value.trim() || '-';
+            const category = document.getElementById('feedbackCategory').value;
+            const message = document.getElementById('feedbackMessage').value.trim();
+            
+            // Get selected mood radio
+            const selectedMoodEl = document.querySelector('input[name="moodRating"]:checked');
+            const mood = selectedMoodEl ? selectedMoodEl.value : 'Biasa';
+
+            // Construct formatted WhatsApp message
+            const waMessage = 
+`Halo PipeCleanerFlower Studio! 👋
+
+Saya ingin menyampaikan *Kritik & Saran* untuk studio:
+━━━━━━━━━━━━━━━━━━━
+👤 *Nama:* ${name}
+📱 *Kontak:* ${contact}
+📋 *Kategori:* ${category}
+⭐ *Kesan/Mood:* ${mood}
+━━━━━━━━━━━━━━━━━━━
+💬 *Isi Masukan / Kritik & Saran:*
+"${message}"
+━━━━━━━━━━━━━━━━━━━
+Terima kasih banyak atas perhatiannya! Semoga studio semakin sukses dan berkembang. 🙏🌸`;
+
+            // WhatsApp Direct URL
+            const waUrl = `https://wa.me/${TARGET_WA_PHONE}?text=${encodeURIComponent(waMessage)}`;
+
+            // Open in new window/tab
+            window.open(waUrl, '_blank');
+        }
+    </script>
+</body>
+</html>
