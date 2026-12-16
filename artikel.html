@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="assets/logo/favicon.png">
     <title>Artikel & Inspirasi Buket | PipeCleanerFlower Studio</title>
     <meta name="description" content="Kumpulan tips merawat buket kawat bulu, ide hadiah wisuda, tren warna buket estetik, dan panduan memilih kado berkesan.">
     
@@ -59,9 +60,7 @@
             <div class="flex justify-between items-center h-20">
                 <!-- Brand Logo -->
                 <a href="index.html" class="group flex items-center space-x-2">
-                    <div class="w-10 h-10 rounded-full bg-primary-light flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
-                        <i data-lucide="flower-2" class="w-6 h-6"></i>
-                    </div>
+                    <img src="assets/logo/logo-emblem.png" alt="Logo PipeCleanerFlower Studio" class="w-11 h-11 object-contain group-hover:scale-105 transition-transform">
                     <div>
                         <span class="text-2xl font-serif font-bold text-gray-900 tracking-tight block leading-none">
                             PipeCleanerFlower
@@ -78,7 +77,7 @@
                     <a href="katalog.html" class="hover:text-primary transition-colors">Katalog Buket</a>
                     <a href="tentang-kami.html" class="hover:text-primary transition-colors">Tentang Kami</a>
                     <a href="artikel.html" class="text-primary font-semibold border-b-2 border-primary pb-1">Artikel & Tips</a>
-                    <a href="kritik-saran.html" class="hover:text-primary transition-colors">Kritik & Saran</a>
+                    <a href="contact.html" class="hover:text-primary transition-colors">Contact</a>
                     <a href="index.html#faq" class="hover:text-primary transition-colors">FAQ</a>
                 </nav>
 
@@ -113,14 +112,14 @@
             <a href="katalog.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Katalog Buket</a>
             <a href="tentang-kami.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Tentang Kami</a>
             <a href="artikel.html" class="block py-2 text-base font-semibold text-primary">Artikel & Tips</a>
-            <a href="kritik-saran.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Kritik & Saran</a>
+            <a href="contact.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Contact</a>
             <a href="cart.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Keranjang Belanja</a>
         </div>
     </header>
 
     <main class="flex-grow">
         <!-- HEADER ARTIKEL -->
-        <section class="py-16 bg-gradient-to-b from-rose-50/70 to-surface border-b border-rose-100/60">
+        <section id="articles-header" class="py-16 bg-gradient-to-b from-rose-50/70 to-surface border-b border-rose-100/60">
             <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-3">
                 <span class="text-xs font-bold tracking-widest uppercase text-primary">Inspirasi & Edukasi</span>
                 <h1 class="text-3xl sm:text-5xl font-serif font-bold text-gray-900">
@@ -133,7 +132,7 @@
         </section>
 
         <!-- LIST ARTIKEL -->
-        <section class="py-16">
+        <section id="articles-list-section" class="py-16">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -141,74 +140,130 @@
                     <!-- Artikel 1 -->
                     <article class="bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
                         <div>
-                            <div class="aspect-[16/10] overflow-hidden bg-rose-50">
-                                <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=600&q=80" 
-                                     alt="Cara Merawat Bunga Kawat Bulu" class="w-full h-full object-cover">
-                            </div>
+                            <button type="button" onclick="openArticle('perawatan')" class="block w-full aspect-[16/10] overflow-hidden bg-rose-50 text-left">
+                                <img src="assets/artikel/Cara Merawat Bunga Kawat Bulu agar Awet dan Bebas Debu.jpeg" 
+                                     alt="Cara Merawat Bunga Kawat Bulu" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                            </button>
                             <div class="p-6">
                                 <span class="text-xs font-bold text-primary uppercase tracking-wider">Tips Perawatan</span>
                                 <h3 class="font-serif font-bold text-gray-900 text-xl mt-2 leading-snug">
-                                    Cara Merawat Bunga Kawat Bulu agar Awet dan Bebas Debu
+                                    <button type="button" onclick="openArticle('perawatan')" class="text-left hover:text-primary transition-colors">
+                                        Cara Merawat Bunga Kawat Bulu agar Awet dan Bebas Debu
+                                    </button>
                                 </h3>
                                 <p class="text-xs text-gray-500 mt-3 leading-relaxed">
                                     Bunga kawat bulu memang tidak layu, tetapi debu ruangan bisa menempel seiring berjalannya waktu. Simak langkah mudah membersihkannya dengan kuas lembut...
                                 </p>
                             </div>
                         </div>
-                        <div class="px-6 pb-6 pt-2 border-t border-gray-50 flex items-center justify-between text-xs text-gray-400">
-                            <span>Baca 3 Menit</span>
-                            <span class="text-primary font-semibold hover:underline">Baca Selengkapnya &rarr;</span>
+                        <div class="px-6 pb-6 pt-3 border-t border-gray-50 flex items-center justify-end text-xs">
+                            <button type="button" onclick="openArticle('perawatan')" class="inline-flex items-center space-x-1 text-primary font-semibold hover:underline cursor-pointer">
+                                <span>Baca Selengkapnya</span>
+                                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </button>
                         </div>
                     </article>
 
                     <!-- Artikel 2 -->
                     <article class="bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
                         <div>
-                            <div class="aspect-[16/10] overflow-hidden bg-rose-50">
-                                <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=600&q=80" 
-                                     alt="Ide Hadiah Wisuda Bunga Kawat Bulu" class="w-full h-full object-cover">
-                            </div>
+                            <button type="button" onclick="openArticle('wisuda')" class="block w-full aspect-[16/10] overflow-hidden bg-rose-50 text-left">
+                                <img src="assets/artikel/5 Alasan Buket Kawat Bulu Jadi Hadiah Wisuda Paling Berkesan.jpeg" 
+                                     alt="Ide Hadiah Wisuda Bunga Kawat Bulu" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                            </button>
                             <div class="p-6">
                                 <span class="text-xs font-bold text-amber-600 uppercase tracking-wider">Momen Wisuda</span>
                                 <h3 class="font-serif font-bold text-gray-900 text-xl mt-2 leading-snug">
-                                    5 Alasan Buket Kawat Bulu Jadi Hadiah Wisuda Paling Berkesan
+                                    <button type="button" onclick="openArticle('wisuda')" class="text-left hover:text-primary transition-colors">
+                                        5 Alasan Buket Kawat Bulu Jadi Hadiah Wisuda Paling Berkesan
+                                    </button>
                                 </h3>
                                 <p class="text-xs text-gray-500 mt-3 leading-relaxed">
                                     Mulai dari bebas serbuk sari alergi, bisa disimpan sebagai pajangan meja belajar, hingga warna yang bisa disesuaikan dengan almamater kampus...
                                 </p>
                             </div>
                         </div>
-                        <div class="px-6 pb-6 pt-2 border-t border-gray-50 flex items-center justify-between text-xs text-gray-400">
-                            <span>Baca 4 Menit</span>
-                            <span class="text-primary font-semibold hover:underline">Baca Selengkapnya &rarr;</span>
+                        <div class="px-6 pb-6 pt-3 border-t border-gray-50 flex items-center justify-end text-xs">
+                            <button type="button" onclick="openArticle('wisuda')" class="inline-flex items-center space-x-1 text-primary font-semibold hover:underline cursor-pointer">
+                                <span>Baca Selengkapnya</span>
+                                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </button>
                         </div>
                     </article>
 
                     <!-- Artikel 3 -->
                     <article class="bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
                         <div>
-                            <div class="aspect-[16/10] overflow-hidden bg-rose-50">
-                                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=80" 
-                                     alt="Inspirasi Warna Buket Pastel" class="w-full h-full object-cover">
-                            </div>
+                            <button type="button" onclick="openArticle('warna')" class="block w-full aspect-[16/10] overflow-hidden bg-rose-50 text-left">
+                                <img src="assets/artikel/Inspirasi Paduan Warna Buket Estetik ala Korean Florist.jpeg" 
+                                     alt="Inspirasi Warna Buket Pastel" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                            </button>
                             <div class="p-6">
                                 <span class="text-xs font-bold text-emerald-600 uppercase tracking-wider">Tren Desain</span>
                                 <h3 class="font-serif font-bold text-gray-900 text-xl mt-2 leading-snug">
-                                    Inspirasi Paduan Warna Buket Estetik ala Korean Florist
+                                    <button type="button" onclick="openArticle('warna')" class="text-left hover:text-primary transition-colors">
+                                        Inspirasi Paduan Warna Buket Estetik ala Korean Florist
+                                    </button>
                                 </h3>
                                 <p class="text-xs text-gray-500 mt-3 leading-relaxed">
                                     Kenapa kombinasi dusty rose, cream, dan sage green selalu terlihat menawan? Pelajari rahasia memilih palet buket kawat bulu yang selaras...
                                 </p>
                             </div>
                         </div>
-                        <div class="px-6 pb-6 pt-2 border-t border-gray-50 flex items-center justify-between text-xs text-gray-400">
-                            <span>Baca 3 Menit</span>
-                            <span class="text-primary font-semibold hover:underline">Baca Selengkapnya &rarr;</span>
+                        <div class="px-6 pb-6 pt-3 border-t border-gray-50 flex items-center justify-end text-xs">
+                            <button type="button" onclick="openArticle('warna')" class="inline-flex items-center space-x-1 text-primary font-semibold hover:underline cursor-pointer">
+                                <span>Baca Selengkapnya</span>
+                                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                            </button>
                         </div>
                     </article>
 
                 </div>
 
+            </div>
+        </section>
+
+        <!-- TAMPILAN BACA ARTIKEL PENUH (TANPA FOTO DI DALAM ARTIKEL) -->
+        <section id="article-reader-section" class="hidden py-12 sm:py-16">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="mb-6">
+                    <button type="button" onclick="closeArticle()" class="inline-flex items-center space-x-2 text-xs sm:text-sm font-semibold text-gray-600 hover:text-primary transition-colors bg-white border border-rose-100 px-4 py-2 rounded-full shadow-sm">
+                        <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                        <span>Kembali ke Daftar Artikel</span>
+                    </button>
+                </div>
+
+                <article class="bg-white rounded-3xl border border-rose-100 shadow-sm p-6 sm:p-12">
+                    <div class="space-y-3 pb-6 border-b border-rose-100/80">
+                        <span id="reader-category" class="inline-block text-xs font-bold uppercase tracking-widest text-primary"></span>
+                        <h1 id="reader-title" class="font-serif font-bold text-gray-900 text-2xl sm:text-4xl leading-snug"></h1>
+                        <div class="flex flex-wrap items-center gap-3 text-xs text-gray-400 pt-1">
+                            <span>Oleh <strong class="text-gray-600 font-medium">Tim Editorial PipeCleanerFlower Studio</strong></span>
+                            <span>•</span>
+                            <span id="reader-topic">Panduan &amp; Inspirasi</span>
+                        </div>
+                    </div>
+
+                    <div id="reader-body" class="pt-7 space-y-5 text-sm sm:text-base text-gray-700 leading-relaxed">
+                    </div>
+
+                    <div class="mt-10 pt-6 border-t border-rose-100 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                        <button type="button" onclick="closeArticle()" class="inline-flex items-center space-x-1.5 text-xs font-semibold text-gray-600 hover:text-primary transition-colors">
+                            <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                            <span>Lihat Semua Artikel</span>
+                        </button>
+                        <a href="katalog.html" class="inline-flex items-center justify-center space-x-2 bg-primary hover:bg-primary-hover text-white px-5 py-2.5 rounded-full text-xs font-semibold transition shadow-sm shadow-primary/20">
+                            <span>Jelajahi Katalog Buket</span>
+                            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Artikel Terkait Lainnya -->
+                <div class="mt-10">
+                    <h2 class="font-serif font-bold text-gray-900 text-lg mb-4">Artikel Lainnya</h2>
+                    <div id="reader-related" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+                </div>
             </div>
         </section>
     </main>
@@ -220,11 +275,8 @@
                 
                 <!-- Col 1: Brand -->
                 <div class="space-y-4 md:col-span-1">
-                    <div class="flex items-center space-x-2">
-                        <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center text-primary">
-                            <i data-lucide="flower-2" class="w-5 h-5"></i>
-                        </div>
-                        <span class="text-xl font-serif font-bold text-white">PipeCleanerFlower</span>
+                    <div class="flex items-center space-x-3">
+                        <img src="assets/logo/logo-dark-lockup.png" alt="PipeCleanerFlower Studio Craft" class="h-12 w-auto object-contain rounded-lg">
                     </div>
                     <p class="text-xs text-gray-400 leading-relaxed">
                         Studio kreasi buket bunga kawat bulu premium yang awet selamanya. Menyempurnakan setiap kenangan manis wisuda dan hari spesialmu.
@@ -250,7 +302,7 @@
                         <li><a href="katalog.html" class="hover:text-primary transition">Katalog Buket</a></li>
                         <li><a href="tentang-kami.html" class="hover:text-primary transition">Tentang Kami</a></li>
                         <li><a href="artikel.html" class="hover:text-primary transition">Artikel & Tips</a></li>
-                        <li><a href="kritik-saran.html" class="hover:text-primary transition">Kritik & Saran</a></li>
+                        <li><a href="contact.html" class="hover:text-primary transition">Contact</a></li>
                         <li><a href="index.html#faq" class="hover:text-primary transition">FAQ & Bantuan</a></li>
                     </ul>
                 </div>
@@ -274,7 +326,7 @@
                         <strong class="text-white">Senin - Sabtu:</strong> 08.00 - 20.00 WIB
                     </p>
                     <p class="text-xs text-gray-400 mb-4">
-                        <strong class="text-white">Minggu / Tanggal Merah:</strong> Tetap menerima pesanan
+                        <strong class="text-white">Tanggal Merah:</strong> Tetap menerima pesanan
                     </p>
                     <span class="inline-flex items-center space-x-1.5 text-emerald-400 text-xs bg-emerald-950/40 border border-emerald-800/40 px-3 py-1.5 rounded-lg">
                         <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
@@ -294,11 +346,207 @@
 
     <script src="assets/js/cart.js"></script>
     <script>
-        lucide.createIcons();
         const mobileBtn = document.getElementById('mobile-menu-button');
         const mobileMenu = document.getElementById('mobile-menu');
         mobileBtn.addEventListener('click', () => {
             mobileMenu.classList.toggle('hidden');
+        });
+
+        const ARTICLES = {
+            perawatan: {
+                category: 'Tips Perawatan',
+                categoryClass: 'text-primary',
+                topic: 'Perawatan & Penyimpanan',
+                title: 'Cara Merawat Bunga Kawat Bulu agar Awet dan Bebas Debu',
+                body: `
+                    <p class="text-gray-600 text-base sm:text-lg leading-relaxed">
+                        Salah satu keunggulan utama bunga kawat bulu adalah daya tahannya yang tidak akan layu maupun membusuk seperti bunga potong segar. Meski demikian, permukaan serat chenille yang halus tetap dapat menangkap debu ruangan apabila dipajang dalam jangka waktu lama.
+                    </p>
+                    <p>
+                        Agar warna dan bentuk kelopak tetap cerah serta rapi seperti baru diterima, Anda cukup melakukan perawatan sederhana berikut secara berkala setiap dua hingga empat minggu sekali.
+                    </p>
+
+                    <h2 class="font-serif font-bold text-gray-900 text-xl pt-3">1. Bersihkan Debu dengan Kuas Lembut</h2>
+                    <p>
+                        Gunakan kuas makeup bersih yang berbulu halus, kuas lukis kering, atau kemoceng mikrofiber. Sapukan perlahan mengikuti arah serat kelopak bunga dari bagian tengah menuju tepi luar agar debu terangkat tanpa merusak struktur lilitan kawat.
+                    </p>
+
+                    <h2 class="font-serif font-bold text-gray-900 text-xl pt-3">2. Gunakan Hembusan Udara Sejuk</h2>
+                    <p>
+                        Untuk sela-sela kelopak mawar atau peony yang rapat dan sulit dijangkau kuas, Anda dapat memanfaatkan <em>hair dryer</em> dengan mode angin paling rendah dan suhu dingin atau sejuk. Jaga jarak sekitar 20–25 cm agar kertas pembungkus buket tidak bergeser atau terlipat.
+                    </p>
+
+                    <h2 class="font-serif font-bold text-gray-900 text-xl pt-3">3. Hindari Air dan Paparan Sinar Matahari Langsung</h2>
+                    <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                        <li>Jangan mencuci atau merendam bunga kawat bulu dengan air karena inti kawat di dalam serat berisiko berkarat dan lem perekat kelopak dapat melemah.</li>
+                        <li>Letakkan rangkaian di sudut ruangan yang kering dan tidak lembap.</li>
+                        <li>Hindari paparan sinar matahari langsung terus-menerus di balik kaca jendela agar rona warna pastel tetap lembut dan tidak memudar.</li>
+                    </ul>
+
+                    <h2 class="font-serif font-bold text-gray-900 text-xl pt-3">4. Rapikan Kembali Kelopak Setelah Pengiriman</h2>
+                    <p>
+                        Karena kerangka bunga terbuat dari kawat lentur, posisi kelopak maupun daun bisa dengan mudah dibentuk ulang dengan jari tangan. Jika ada kelopak yang sedikit tertekan selama perjalanan atau saat dipindahkan, tekuk lembut hingga mekar simetris kembali.
+                    </p>
+
+                    <div class="bg-rose-50/70 border border-rose-100 rounded-2xl p-5 mt-4">
+                        <h3 class="font-serif font-bold text-gray-900 text-base mb-1">Tip Tambahan untuk Bloom Box</h3>
+                        <p class="text-sm text-gray-600">
+                            Jika koleksi Anda berbentuk Box Bunga atau disertai mika pelindung bening, biarkan penutup terpasang saat tidak difoto agar debu tidak menempel langsung pada bunga.
+                        </p>
+                    </div>
+                `
+            },
+            wisuda: {
+                category: 'Momen Wisuda',
+                categoryClass: 'text-amber-600',
+                topic: 'Panduan Hadiah Kelulusan',
+                title: '5 Alasan Buket Kawat Bulu Jadi Hadiah Wisuda Paling Berkesan',
+                body: `
+                    <p class="text-gray-600 text-base sm:text-lg leading-relaxed">
+                        Hari sidang skripsi dan seremoni wisuda adalah pencapaian yang penuh cerita perjuangan. Memberikan buket bunga sudah menjadi tradisi untuk merayakan momen tersebut, dan kini buket bunga kawat bulu semakin digemari dibandingkan bunga segar biasa.
+                    </p>
+                    <p>
+                        Berikut lima alasan mengapa rangkaian bunga kawat bulu menjadi pilihan kado kelulusan yang hangat, praktis, sekaligus penuh makna.
+                    </p>
+
+                    <h2 class="font-serif font-bold text-gray-900 text-xl pt-3">1. Awet Disimpan Sebagai Kenang-Kenangan</h2>
+                    <p>
+                        Bunga segar umumnya mulai layu dalam dua hingga tiga hari setelah acara selesai. Sebaliknya, buket kawat bulu tetap mekar rapi bertahun-tahun sehingga wisudawan bisa menyimpannya di meja belajar, rak buku, atau kamar kos sebagai pengingat hari kelulusan.
+                    </p>
+
+                    <h2 class="font-serif font-bold text-gray-900 text-xl pt-3">2. Bebas Serbuk Sari dan Aman Bagi Alergi</h2>
+                    <p>
+                        Tidak semua orang nyaman berfoto lama sambil memegang bunga segar yang beraroma tajam atau memiliki serbuk sari. Bunga kawat bulu bebas serbuk sari, tidak berbau menyengat, dan tetap terasa lembut saat digenggam sepanjang sesi foto keluarga.
+                    </p>
+
+                    <h2 class="font-serif font-bold text-gray-900 text-xl pt-3">3. Warna Bisa Disesuaikan dengan Tema Almamater</h2>
+                    <p>
+                        Anda bebas memadukan warna bunga dan kertas pembungkus agar serasi dengan selempang gelar, toga, warna fakultas, ataupun warna kesukaan penerima. Fleksibilitas ini membuat hadiah terasa jauh lebih personal.
+                    </p>
+
+                    <h2 class="font-serif font-bold text-gray-900 text-xl pt-3">4. Ringan dan Tidak Mudah Rusak Saat Dibawa Pulang</h2>
+                    <p>
+                        Setelah acara wisuda, lulusan sering membawa banyak barang sekaligus—mulai dari map ijazah, kado lain, hingga perlengkapan foto. Buket kawat bulu berbobot ringan, tidak meneteskan air, dan tidak mudah patah ketika dibawa pulang dengan motor maupun mobil.
+                    </p>
+
+                    <h2 class="font-serif font-bold text-gray-900 text-xl pt-3">5. Tetap Indah Meski Dibeli Jauh-Jauh Hari</h2>
+                    <p>
+                        Untuk acara luar kota atau jadwal yang padat, buket bisa dipesan beberapa hari sebelum hari-H tanpa khawatir layu di perjalanan ekspedisi maupun saat disimpan sebelum waktu penyerahan hadiah.
+                    </p>
+                `
+            },
+            warna: {
+                category: 'Tren Desain',
+                categoryClass: 'text-emerald-600',
+                topic: 'Inspirasi Palet Warna',
+                title: 'Inspirasi Paduan Warna Buket Estetik ala Korean Florist',
+                body: `
+                    <p class="text-gray-600 text-base sm:text-lg leading-relaxed">
+                        Ciri khas rangkaian bunga bergaya toko bunga Korea modern terletak pada harmonisasi warna yang lembut, tata lipatan kertas pembungkus yang berdimensi, serta kesan natural yang tidak berlebihan. Pemilihan palet warna yang tepat akan membuat tekstur beludru kawat bulu tampak jauh lebih elegan.
+                    </p>
+                    <p>
+                        Anda dapat menjadikan beberapa kombinasi palet warna berikut sebagai referensi sebelum memesan buket atau box bunga sesuai karakter penerima.
+                    </p>
+
+                    <h2 class="font-serif font-bold text-gray-900 text-xl pt-3">1. Dusty Rose, Cream, dan Sage Green</h2>
+                    <p>
+                        Perpaduan klasik ini selalu menjadi favorit karena menghadirkan kesan hangat, romantis, dan menenangkan. Warna dusty rose pada kelopak mawar atau peony diseimbangkan dengan kelopak krem gading dan daun hijau sage yang lembut, lalu dibungkus kertas bernuansa krem hangat.
+                    </p>
+
+                    <h2 class="font-serif font-bold text-gray-900 text-xl pt-3">2. Lilac Pastel, Putih Tulang, dan Silver Grey</h2>
+                    <p>
+                        Cocok untuk hadiah ulang tahun sahabat maupun momen ucapan terima kasih. Ungu lilac memberi kesan manis dan anggun, sementara aksen putih tulang menjaga tampilan tetap ringan serta bersih dipandang.
+                    </p>
+
+                    <h2 class="font-serif font-bold text-gray-900 text-xl pt-3">3. Butter Yellow, Putih Daisy, dan Cokelat Kraft</h2>
+                    <p>
+                        Untuk momen wisuda atau penyemangat agar lekas pulih, kombinasi bunga matahari kuning cerah dan daisy putih memancarkan energi positif. Kertas pembungkus cokelat kraft atau goni menambah nuansa rustic yang hangat tanpa terkesan terlalu ramai.
+                    </p>
+
+                    <h2 class="font-serif font-bold text-gray-900 text-xl pt-3">4. Burgundy Red, Champagne, dan Hitam Matte</h2>
+                    <p>
+                        Jika ingin menampilkan kesan mewah dan dewasa untuk momen anniversary atau lamaran, padukan warna merah maroon beludru dengan pita satin sampanye serta lapisan pembungkus gelap atau kotak beludru senada.
+                    </p>
+
+                    <div class="bg-rose-50/70 border border-rose-100 rounded-2xl p-5 mt-4">
+                        <h3 class="font-serif font-bold text-gray-900 text-base mb-1">Aturan Praktis Memilih Palet Warna</h3>
+                        <p class="text-sm text-gray-600">
+                            Batasi dalam 1 warna utama, 1 warna penyeimbang netral (seperti putih, krem, atau cokelat susu), serta 1 warna aksen daun hijau agar buket terlihat rapi dan berkelas saat difoto.
+                        </p>
+                    </div>
+                `
+            }
+        };
+
+        const ARTICLE_ORDER = ['perawatan', 'wisuda', 'warna'];
+
+        function openArticle(id, pushHash = true) {
+            const art = ARTICLES[id];
+            if (!art) return;
+
+            document.getElementById('articles-header').classList.add('hidden');
+            document.getElementById('articles-list-section').classList.add('hidden');
+            document.getElementById('article-reader-section').classList.remove('hidden');
+
+            const catEl = document.getElementById('reader-category');
+            catEl.textContent = art.category;
+            catEl.className = `inline-block text-xs font-bold uppercase tracking-widest ${art.categoryClass}`;
+            document.getElementById('reader-topic').textContent = art.topic;
+            document.getElementById('reader-title').textContent = art.title;
+            document.getElementById('reader-body').innerHTML = art.body;
+
+            const relatedContainer = document.getElementById('reader-related');
+            relatedContainer.innerHTML = '';
+            ARTICLE_ORDER.filter(key => key !== id).forEach(key => {
+                const rel = ARTICLES[key];
+                const card = document.createElement('button');
+                card.type = 'button';
+                card.onclick = () => openArticle(key);
+                card.className = 'text-left bg-white rounded-2xl p-5 border border-rose-100 hover:border-primary/40 hover:shadow-md transition flex flex-col justify-between gap-3';
+                card.innerHTML = `
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider ${rel.categoryClass}">${rel.category}</span>
+                        <h3 class="font-serif font-bold text-gray-900 text-base mt-1 leading-snug">${rel.title}</h3>
+                    </div>
+                    <span class="text-xs text-primary font-semibold inline-flex items-center space-x-1">
+                        <span>Baca Artikel</span>
+                        <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                    </span>
+                `;
+                relatedContainer.appendChild(card);
+            });
+
+            if (pushHash) {
+                history.replaceState(null, '', `#${id}`);
+            }
+            lucide.createIcons();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function closeArticle(pushHash = true) {
+            document.getElementById('article-reader-section').classList.add('hidden');
+            document.getElementById('articles-header').classList.remove('hidden');
+            document.getElementById('articles-list-section').classList.remove('hidden');
+            if (pushHash && window.location.hash) {
+                history.replaceState(null, '', window.location.pathname);
+            }
+            lucide.createIcons();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function handleArticleHash() {
+            const hash = window.location.hash.replace('#', '');
+            if (ARTICLES[hash]) {
+                openArticle(hash, false);
+            } else {
+                closeArticle(false);
+            }
+        }
+
+        window.addEventListener('hashchange', handleArticleHash);
+        document.addEventListener('DOMContentLoaded', () => {
+            handleArticleHash();
+            lucide.createIcons();
         });
     </script>
 </body>

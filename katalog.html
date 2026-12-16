@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="assets/logo/favicon.png">
     <title>Katalog Buket Lengkap | PipeCleanerFlower Studio</title>
     <meta name="description" content="Katalog lengkap buket bunga kawat bulu (pipe cleaner) handmade. Pilihan Bloom Box, Buket Mawar, Tulip, Bunga Matahari, dan Custom Buket Wisuda.">
     
@@ -64,9 +65,7 @@
             <div class="flex justify-between items-center h-20">
                 <!-- Brand Logo -->
                 <a href="index.html" class="group flex items-center space-x-2">
-                    <div class="w-10 h-10 rounded-full bg-primary-light flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
-                        <i data-lucide="flower-2" class="w-6 h-6"></i>
-                    </div>
+                    <img src="assets/logo/logo-emblem.png" alt="Logo PipeCleanerFlower Studio" class="w-11 h-11 object-contain group-hover:scale-105 transition-transform">
                     <div>
                         <span class="text-2xl font-serif font-bold text-gray-900 tracking-tight block leading-none">
                             PipeCleanerFlower
@@ -83,7 +82,7 @@
                     <a href="katalog.html" class="text-primary font-semibold border-b-2 border-primary pb-1">Katalog Buket</a>
                     <a href="tentang-kami.html" class="hover:text-primary transition-colors">Tentang Kami</a>
                     <a href="artikel.html" class="hover:text-primary transition-colors">Artikel & Tips</a>
-                    <a href="kritik-saran.html" class="hover:text-primary transition-colors">Kritik & Saran</a>
+                    <a href="contact.html" class="hover:text-primary transition-colors">Contact</a>
                     <a href="index.html#faq" class="hover:text-primary transition-colors">FAQ</a>
                 </nav>
 
@@ -118,7 +117,7 @@
             <a href="katalog.html" class="block py-2 text-base font-semibold text-primary">Katalog Buket</a>
             <a href="tentang-kami.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Tentang Kami</a>
             <a href="artikel.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Artikel & Tips</a>
-            <a href="kritik-saran.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Kritik & Saran</a>
+            <a href="contact.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Contact</a>
             <a href="cart.html" class="block py-2 text-base font-medium text-gray-700 hover:text-primary">Keranjang Belanja</a>
         </div>
     </header>
@@ -138,7 +137,7 @@
                 <!-- Search & Filters Container -->
                 <div class="mt-8 max-w-2xl mx-auto flex items-center bg-white rounded-full p-2 border border-rose-200/80 shadow-sm focus-within:border-primary focus-within:ring-2 focus-within:ring-primary/20 transition">
                     <i data-lucide="search" class="w-5 h-5 text-gray-400 ml-3"></i>
-                    <input type="text" id="search-input" onkeyup="filterCatalog()" placeholder="Cari hand bouquet, bloom box, standing flower, bunga papan, wisuda..." 
+                    <input type="text" id="search-input" onkeyup="filterCatalog()" placeholder="Cari buket bunga, bloom box, bunga pertangkai, wisuda, anniversary..." 
                            class="w-full px-3 py-2 text-sm bg-transparent outline-none text-gray-700 placeholder-gray-400">
                     <button onclick="clearSearch()" class="text-gray-400 hover:text-gray-600 px-2 text-xs" title="Reset cari">
                         <i data-lucide="x" class="w-4 h-4"></i>
@@ -165,7 +164,7 @@
                             <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
                         </button>
                     </div>
-                    <div id="shape-cards-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
+                    <div id="shape-cards-grid" class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                         <!-- Rendered dynamically from SHAPES config -->
                     </div>
                 </div>
@@ -247,34 +246,13 @@
                             Semua Bentuk
                         </button>
                         <button onclick="setBentuk('buket', false)" data-filter-bentuk="buket" class="bentuk-pill px-3 py-1 rounded-full text-xs font-medium bg-surface text-gray-600 hover:bg-rose-50 border border-gray-200 transition">
-                            Hand Bouquet
+                            Buket Bunga
                         </button>
                         <button onclick="setBentuk('box', false)" data-filter-bentuk="box" class="bentuk-pill px-3 py-1 rounded-full text-xs font-medium bg-surface text-gray-600 hover:bg-rose-50 border border-gray-200 transition">
-                            Flower Box
-                        </button>
-                        <button onclick="setBentuk('pot', false)" data-filter-bentuk="pot" class="bentuk-pill px-3 py-1 rounded-full text-xs font-medium bg-surface text-gray-600 hover:bg-rose-50 border border-gray-200 transition">
-                            Table Bouquet
-                        </button>
-                        <button onclick="setBentuk('standing', false)" data-filter-bentuk="standing" class="bentuk-pill px-3 py-1 rounded-full text-xs font-medium bg-surface text-gray-600 hover:bg-rose-50 border border-gray-200 transition">
-                            Standing Flower
-                        </button>
-                        <button onclick="setBentuk('papan', false)" data-filter-bentuk="papan" class="bentuk-pill px-3 py-1 rounded-full text-xs font-medium bg-surface text-gray-600 hover:bg-rose-50 border border-gray-200 transition">
-                            Bunga Papan
-                        </button>
-                        <button onclick="setBentuk('paper-flower', false)" data-filter-bentuk="paper-flower" class="bentuk-pill px-3 py-1 rounded-full text-xs font-medium bg-surface text-gray-600 hover:bg-rose-50 border border-gray-200 transition">
-                            Paper Flower
-                        </button>
-                        <button onclick="setBentuk('money', false)" data-filter-bentuk="money" class="bentuk-pill px-3 py-1 rounded-full text-xs font-medium bg-surface text-gray-600 hover:bg-rose-50 border border-gray-200 transition">
-                            Buket Uang
-                        </button>
-                        <button onclick="setBentuk('balon', false)" data-filter-bentuk="balon" class="bentuk-pill px-3 py-1 rounded-full text-xs font-medium bg-surface text-gray-600 hover:bg-rose-50 border border-gray-200 transition">
-                            Buket Balon
-                        </button>
-                        <button onclick="setBentuk('hampers', false)" data-filter-bentuk="hampers" class="bentuk-pill px-3 py-1 rounded-full text-xs font-medium bg-surface text-gray-600 hover:bg-rose-50 border border-gray-200 transition">
-                            Parcel &amp; Hampers
+                            Box Bunga
                         </button>
                         <button onclick="setBentuk('pertangkai', false)" data-filter-bentuk="pertangkai" class="bentuk-pill px-3 py-1 rounded-full text-xs font-medium bg-surface text-gray-600 hover:bg-rose-50 border border-gray-200 transition">
-                            Pertangkai
+                            Bunga Pertangkai
                         </button>
                     </div>
                 </div>
@@ -286,7 +264,7 @@
                     <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
                          data-bentuk="box" data-momen="anniversary" data-name="bloom box special romance" data-price="75000">
                         <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                            <img src="assets/1a752ef5-a8cb-4b9f-aeed-f94067ab9743.jpg" 
+                            <img src="assets/Produk/Bloom Box Special Romance.jpeg" 
                                  alt="Bloom Box Special" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <span class="absolute top-3 left-3 bg-primary text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Bloom Box</span>
                             <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Anniversary</span>
@@ -302,7 +280,7 @@
                                     <span class="text-xs text-gray-400">Harga</span>
                                     <span class="text-xl font-bold text-primary">Rp 75.000</span>
                                 </div>
-                                <button onclick="addToCart({ id: 'p1', name: 'Bloom Box Special Romance', price: 'Rp 75.000', priceNum: 75000, image: 'assets/1a752ef5-a8cb-4b9f-aeed-f94067ab9743.jpg' })" 
+                                <button onclick="addToCart({ id: 'p1', name: 'Bloom Box Special Romance', price: 'Rp 75.000', priceNum: 75000, image: 'assets/Produk/Bloom Box Special Romance.jpeg' })" 
                                         class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
                                     <i data-lucide="shopping-cart" class="w-4 h-4"></i>
                                     <span>Tambah ke Keranjang</span>
@@ -315,7 +293,7 @@
                     <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
                          data-bentuk="buket" data-momen="ultah" data-name="buket mawar pink korean style" data-price="60000">
                         <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                            <img src="assets/637a1dbb-1f89-4529-a6a8-b2e76c0d143b.jpg" 
+                            <img src="assets/Produk/Buket Mawar Pink Korean.jpeg" 
                                  alt="Buket Mawar Pink" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <span class="absolute top-3 left-3 bg-rose-500 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Buket</span>
                             <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Ulang Tahun</span>
@@ -331,7 +309,7 @@
                                     <span class="text-xs text-gray-400">Harga</span>
                                     <span class="text-xl font-bold text-primary">Rp 60.000</span>
                                 </div>
-                                <button onclick="addToCart({ id: 'p2', name: 'Buket Mawar Pink Korean', price: 'Rp 60.000', priceNum: 60000, image: 'assets/637a1dbb-1f89-4529-a6a8-b2e76c0d143b.jpg' })" 
+                                <button onclick="addToCart({ id: 'p2', name: 'Buket Mawar Pink Korean', price: 'Rp 60.000', priceNum: 60000, image: 'assets/Produk/Buket Mawar Pink Korean.jpeg' })" 
                                         class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
                                     <i data-lucide="shopping-cart" class="w-4 h-4"></i>
                                     <span>Tambah ke Keranjang</span>
@@ -344,7 +322,7 @@
                     <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
                          data-bentuk="pertangkai" data-momen="anniversary" data-name="mawar merah velvet pertangkai" data-price="25000">
                         <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                            <img src="assets/p3-mawar-merah-pertangkai.jpg" 
+                            <img src="assets/Produk/Mawar Merah Velvet.jpeg" 
                                  alt="Mawar Merah Pertangkai" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <span class="absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Pertangkai</span>
                             <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Anniversary</span>
@@ -360,7 +338,7 @@
                                     <span class="text-xs text-gray-400">Harga</span>
                                     <span class="text-xl font-bold text-primary">Rp 25.000</span>
                                 </div>
-                                <button onclick="addToCart({ id: 'p3', name: 'Mawar Merah Velvet', price: 'Rp 25.000', priceNum: 25000, image: 'assets/p3-mawar-merah-pertangkai.jpg' })" 
+                                <button onclick="addToCart({ id: 'p3', name: 'Mawar Merah Velvet', price: 'Rp 25.000', priceNum: 25000, image: 'assets/Produk/Mawar Merah Velvet.jpeg' })" 
                                         class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
                                     <i data-lucide="shopping-cart" class="w-4 h-4"></i>
                                     <span>Tambah ke Keranjang</span>
@@ -369,40 +347,13 @@
                         </div>
                     </div>
 
-                    <!-- Produk 4: Buket Wisuda Teddy & Rose -->
-                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
-                         data-bentuk="buket" data-momen="wisuda" data-name="buket wisuda teddy rose kelulusan" data-price="85000">
-                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                            <img src="assets/p4-buket-wisuda-teddy.jpg" 
-                                 alt="Buket Wisuda Teddy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                            <span class="absolute top-3 left-3 bg-amber-500 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Buket</span>
-                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Wisuda</span>
-                        </div>
-                        <div class="p-6 flex-1 flex flex-col justify-between">
-                            <div>
-                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Graduation Edition</span>
-                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Buket Wisuda Teddy & Rose</h3>
-                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Kombinasi boneka wisuda bertoga dan rangkaian bunga kawat bulu warna kampus.</p>
-                            </div>
-                            <div class="mt-6 pt-4 border-t border-gray-100">
-                                <div class="flex items-baseline justify-between mb-3">
-                                    <span class="text-xs text-gray-400">Harga</span>
-                                    <span class="text-xl font-bold text-primary">Rp 85.000</span>
-                                </div>
-                                <button onclick="addToCart({ id: 'p4', name: 'Buket Wisuda Teddy & Rose', price: 'Rp 85.000', priceNum: 85000, image: 'assets/p4-buket-wisuda-teddy.jpg' })" 
-                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
-                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
-                                    <span>Tambah ke Keranjang</span>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
+                    <!-- Produk 4 dihapus (di luar 3 kategori bunga) -->
 
                     <!-- Produk 5: Buket Tulip Pastel Delight -->
                     <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
                          data-bentuk="buket" data-momen="ultah" data-name="buket tulip pastel delight" data-price="50000">
                         <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                            <img src="assets/22de7c94-b9e1-497b-8402-ff4abdeacca3.jpg" 
+                            <img src="assets/Produk/Buket Tulip Pastel Delight.jpeg" 
                                  alt="Buket Tulip Pastel" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <span class="absolute top-3 left-3 bg-rose-500 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Buket</span>
                             <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Ulang Tahun</span>
@@ -418,7 +369,7 @@
                                     <span class="text-xs text-gray-400">Harga</span>
                                     <span class="text-xl font-bold text-primary">Rp 50.000</span>
                                 </div>
-                                <button onclick="addToCart({ id: 'p5', name: 'Buket Tulip Pastel Delight', price: 'Rp 50.000', priceNum: 50000, image: 'assets/22de7c94-b9e1-497b-8402-ff4abdeacca3.jpg' })" 
+                                <button onclick="addToCart({ id: 'p5', name: 'Buket Tulip Pastel Delight', price: 'Rp 50.000', priceNum: 50000, image: 'assets/Produk/Buket Tulip Pastel Delight.jpeg' })" 
                                         class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
                                     <i data-lucide="shopping-cart" class="w-4 h-4"></i>
                                     <span>Tambah ke Keranjang</span>
@@ -431,7 +382,7 @@
                     <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
                          data-bentuk="box" data-momen="pernikahan" data-name="bloom box pure white wedding" data-price="95000">
                         <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                            <img src="assets/p6-bloom-box-white.jpg" 
+                            <img src="assets/Produk/Bloom Box Pure White.jpg" 
                                  alt="Bloom Box Wedding" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <span class="absolute top-3 left-3 bg-primary text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Bloom Box</span>
                             <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Pernikahan</span>
@@ -447,7 +398,7 @@
                                     <span class="text-xs text-gray-400">Harga</span>
                                     <span class="text-xl font-bold text-primary">Rp 95.000</span>
                                 </div>
-                                <button onclick="addToCart({ id: 'p6', name: 'Bloom Box Pure White', price: 'Rp 95.000', priceNum: 95000, image: 'assets/p6-bloom-box-white.jpg' })" 
+                                <button onclick="addToCart({ id: 'p6', name: 'Bloom Box Pure White', price: 'Rp 95.000', priceNum: 95000, image: 'assets/Produk/Bloom Box Pure White.jpg' })" 
                                         class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
                                     <i data-lucide="shopping-cart" class="w-4 h-4"></i>
                                     <span>Tambah ke Keranjang</span>
@@ -460,7 +411,7 @@
                     <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
                          data-bentuk="pertangkai" data-momen="wisuda" data-name="bunga matahari cerah pertangkai wisuda" data-price="28000">
                         <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                            <img src="assets/p7-matahari-pertangkai.jpg" 
+                            <img src="assets/Produk/Matahari Cerah Pertangkai.jpeg" 
                                  alt="Bunga Matahari Pertangkai" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <span class="absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Pertangkai</span>
                             <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Wisuda</span>
@@ -476,7 +427,7 @@
                                     <span class="text-xs text-gray-400">Harga</span>
                                     <span class="text-xl font-bold text-primary">Rp 28.000</span>
                                 </div>
-                                <button onclick="addToCart({ id: 'p7', name: 'Matahari Cerah Pertangkai', price: 'Rp 28.000', priceNum: 28000, image: 'assets/p7-matahari-pertangkai.jpg' })" 
+                                <button onclick="addToCart({ id: 'p7', name: 'Matahari Cerah Pertangkai', price: 'Rp 28.000', priceNum: 28000, image: 'assets/Produk/Matahari Cerah Pertangkai.jpeg' })" 
                                         class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
                                     <i data-lucide="shopping-cart" class="w-4 h-4"></i>
                                     <span>Tambah ke Keranjang</span>
@@ -489,7 +440,7 @@
                     <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
                          data-bentuk="buket" data-momen="wisuda" data-name="buket mawar mini sidang wisuda" data-price="40000">
                         <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                            <img src="assets/c4b9fddb-f9aa-4f32-a356-861a17d31be4.jpg" 
+                            <img src="assets/Produk/Buket Mawar Mini Sidang.jpeg" 
                                  alt="Buket Mawar Mini" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <span class="absolute top-3 left-3 bg-rose-500 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Buket</span>
                             <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Wisuda</span>
@@ -505,7 +456,7 @@
                                     <span class="text-xs text-gray-400">Harga</span>
                                     <span class="text-xl font-bold text-primary">Rp 40.000</span>
                                 </div>
-                                <button onclick="addToCart({ id: 'p8', name: 'Buket Mawar Mini Sidang', price: 'Rp 40.000', priceNum: 40000, image: 'assets/c4b9fddb-f9aa-4f32-a356-861a17d31be4.jpg' })" 
+                                <button onclick="addToCart({ id: 'p8', name: 'Buket Mawar Mini Sidang', price: 'Rp 40.000', priceNum: 40000, image: 'assets/Produk/Buket Mawar Mini Sidang.jpeg' })" 
                                         class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
                                     <i data-lucide="shopping-cart" class="w-4 h-4"></i>
                                     <span>Tambah ke Keranjang</span>
@@ -514,40 +465,13 @@
                         </div>
                     </div>
 
-                    <!-- Produk 9: Pot Keramik Bunga Daisy Mini -->
-                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
-                         data-bentuk="pot" data-momen="ultah" data-name="pot keramik bunga daisy mini meja" data-price="45000">
-                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                            <img src="assets/f7b4e055-3e2a-45f3-8299-c46a3c05bed1.jpg" 
-                                 alt="Pot Daisy Mini" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                            <span class="absolute top-3 left-3 bg-indigo-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Pot & Vas</span>
-                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Ulang Tahun</span>
-                        </div>
-                        <div class="p-6 flex-1 flex flex-col justify-between">
-                            <div>
-                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Home Decor Series</span>
-                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Pot Keramik Daisy Mini</h3>
-                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Rangkaian bunga daisy kawat bulu di pot mungil estetik, cocok untuk hiasan meja belajar/kerja.</p>
-                            </div>
-                            <div class="mt-6 pt-4 border-t border-gray-100">
-                                <div class="flex items-baseline justify-between mb-3">
-                                    <span class="text-xs text-gray-400">Harga</span>
-                                    <span class="text-xl font-bold text-primary">Rp 45.000</span>
-                                </div>
-                                <button onclick="addToCart({ id: 'p9', name: 'Pot Keramik Daisy Mini', price: 'Rp 45.000', priceNum: 45000, image: 'assets/f7b4e055-3e2a-45f3-8299-c46a3c05bed1.jpg' })" 
-                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
-                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
-                                    <span>Tambah ke Keranjang</span>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
+                    <!-- Produk 9 dihapus (di luar 3 kategori bunga) -->
 
                     <!-- Produk 10: Buket Pengantin Bridal Callalily & Rose -->
                     <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
                          data-bentuk="buket" data-momen="pernikahan" data-name="buket pengantin bridal callalily rose wedding" data-price="120000">
                         <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                            <img src="assets/p10-buket-pengantin-callalily.jpg" 
+                            <img src="assets/Produk/Buket Pengantin Callalily.jpeg" 
                                  alt="Buket Pengantin Bridal" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <span class="absolute top-3 left-3 bg-rose-500 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Buket</span>
                             <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Pernikahan</span>
@@ -563,7 +487,7 @@
                                     <span class="text-xs text-gray-400">Harga</span>
                                     <span class="text-xl font-bold text-primary">Rp 120.000</span>
                                 </div>
-                                <button onclick="addToCart({ id: 'p10', name: 'Buket Pengantin Callalily', price: 'Rp 120.000', priceNum: 120000, image: 'assets/p10-buket-pengantin-callalily.jpg' })" 
+                                <button onclick="addToCart({ id: 'p10', name: 'Buket Pengantin Callalily', price: 'Rp 120.000', priceNum: 120000, image: 'assets/Produk/Buket Pengantin Callalily.jpeg' })" 
                                         class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
                                     <i data-lucide="shopping-cart" class="w-4 h-4"></i>
                                     <span>Tambah ke Keranjang</span>
@@ -576,7 +500,7 @@
                     <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
                          data-bentuk="pertangkai" data-momen="anniversary" data-name="tulip belanda pastel pertangkai" data-price="22000">
                         <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                            <img src="assets/p11-tulip-pertangkai.jpg" 
+                            <img src="assets/Produk/Tulip Pastel Pertangkai.jpeg" 
                                  alt="Tulip Pertangkai" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <span class="absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Pertangkai</span>
                             <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Anniversary</span>
@@ -592,7 +516,7 @@
                                     <span class="text-xs text-gray-400">Harga</span>
                                     <span class="text-xl font-bold text-primary">Rp 22.000</span>
                                 </div>
-                                <button onclick="addToCart({ id: 'p11', name: 'Tulip Pastel Pertangkai', price: 'Rp 22.000', priceNum: 22000, image: 'assets/p11-tulip-pertangkai.jpg' })" 
+                                <button onclick="addToCart({ id: 'p11', name: 'Tulip Pastel Pertangkai', price: 'Rp 22.000', priceNum: 22000, image: 'assets/Produk/Tulip Pastel Pertangkai.jpeg' })" 
                                         class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
                                     <i data-lucide="shopping-cart" class="w-4 h-4"></i>
                                     <span>Tambah ke Keranjang</span>
@@ -605,7 +529,7 @@
                     <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
                          data-bentuk="box" data-momen="wisuda" data-name="bloom box matahari bunga liar wisuda" data-price="80000">
                         <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                            <img src="assets/p12-bloom-box-sunshine.jpg" 
+                            <img src="assets/Produk/Bloom Box Sunshine.jpeg" 
                                  alt="Bloom Box Matahari" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <span class="absolute top-3 left-3 bg-primary text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Bloom Box</span>
                             <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Wisuda</span>
@@ -621,7 +545,7 @@
                                     <span class="text-xs text-gray-400">Harga</span>
                                     <span class="text-xl font-bold text-primary">Rp 80.000</span>
                                 </div>
-                                <button onclick="addToCart({ id: 'p12', name: 'Bloom Box Sunshine', price: 'Rp 80.000', priceNum: 80000, image: 'assets/p12-bloom-box-sunshine.jpg' })" 
+                                <button onclick="addToCart({ id: 'p12', name: 'Bloom Box Sunshine', price: 'Rp 80.000', priceNum: 80000, image: 'assets/Produk/Bloom Box Sunshine.jpeg' })" 
                                         class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
                                     <i data-lucide="shopping-cart" class="w-4 h-4"></i>
                                     <span>Tambah ke Keranjang</span>
@@ -634,7 +558,7 @@
                     <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
                          data-bentuk="buket" data-momen="ultah" data-name="buket lilac lavender dream ultah" data-price="65000">
                         <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                            <img src="assets/0c80fb53-e257-446a-9cec-9f1c34338ea6.jpg" 
+                            <img src="assets/Produk/Buket Lilac Lavender.jpeg" 
                                  alt="Buket Lilac Lavender" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <span class="absolute top-3 left-3 bg-rose-500 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Buket</span>
                             <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Ulang Tahun</span>
@@ -650,7 +574,7 @@
                                     <span class="text-xs text-gray-400">Harga</span>
                                     <span class="text-xl font-bold text-primary">Rp 65.000</span>
                                 </div>
-                                <button onclick="addToCart({ id: 'p13', name: 'Buket Lilac Lavender', price: 'Rp 65.000', priceNum: 65000, image: 'assets/0c80fb53-e257-446a-9cec-9f1c34338ea6.jpg' })" 
+                                <button onclick="addToCart({ id: 'p13', name: 'Buket Lilac Lavender', price: 'Rp 65.000', priceNum: 65000, image: 'assets/Produk/Buket Lilac Lavender.jpeg' })" 
                                         class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
                                     <i data-lucide="shopping-cart" class="w-4 h-4"></i>
                                     <span>Tambah ke Keranjang</span>
@@ -659,40 +583,13 @@
                         </div>
                     </div>
 
-                    <!-- Produk 14: Vas Meja Bunga Hydrangea Pastel -->
-                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
-                         data-bentuk="pot" data-momen="anniversary" data-name="vas meja bunga hydrangea pastel anniversary" data-price="58000">
-                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                            <img src="assets/87dcc204-ac18-40ce-989f-c80d196a181b.jpg" 
-                                 alt="Vas Bunga Hydrangea" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                            <span class="absolute top-3 left-3 bg-indigo-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Pot & Vas</span>
-                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Anniversary</span>
-                        </div>
-                        <div class="p-6 flex-1 flex flex-col justify-between">
-                            <div>
-                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Vase Series • Rustic</span>
-                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Vas Bunga Hydrangea</h3>
-                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Kelopak hydrangea lebat dalam vas kaca mini dengan aksen tali rami estetik rustic.</p>
-                            </div>
-                            <div class="mt-6 pt-4 border-t border-gray-100">
-                                <div class="flex items-baseline justify-between mb-3">
-                                    <span class="text-xs text-gray-400">Harga</span>
-                                    <span class="text-xl font-bold text-primary">Rp 58.000</span>
-                                </div>
-                                <button onclick="addToCart({ id: 'p14', name: 'Vas Bunga Hydrangea', price: 'Rp 58.000', priceNum: 58000, image: 'assets/87dcc204-ac18-40ce-989f-c80d196a181b.jpg' })" 
-                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
-                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
-                                    <span>Tambah ke Keranjang</span>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
+                    <!-- Produk 14 dihapus (di luar 3 kategori bunga) -->
 
                     <!-- Produk 15: Bunga Peony Cantik Pertangkai -->
                     <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
                          data-bentuk="pertangkai" data-momen="pernikahan" data-name="bunga peony cantik pertangkai pernikahan" data-price="30000">
                         <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                            <img src="assets/6ac276f8-166c-45e2-a668-df5de2d09943.jpg" 
+                            <img src="assets/Produk/Peony Mekar Pertangkai.jpeg" 
                                  alt="Bunga Peony Pertangkai" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <span class="absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Pertangkai</span>
                             <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Pernikahan</span>
@@ -708,7 +605,7 @@
                                     <span class="text-xs text-gray-400">Harga</span>
                                     <span class="text-xl font-bold text-primary">Rp 30.000</span>
                                 </div>
-                                <button onclick="addToCart({ id: 'p15', name: 'Peony Mekar Pertangkai', price: 'Rp 30.000', priceNum: 30000, image: 'assets/6ac276f8-166c-45e2-a668-df5de2d09943.jpg' })" 
+                                <button onclick="addToCart({ id: 'p15', name: 'Peony Mekar Pertangkai', price: 'Rp 30.000', priceNum: 30000, image: 'assets/Produk/Peony Mekar Pertangkai.jpeg' })" 
                                         class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
                                     <i data-lucide="shopping-cart" class="w-4 h-4"></i>
                                     <span>Tambah ke Keranjang</span>
@@ -721,7 +618,7 @@
                     <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
                          data-bentuk="box" data-momen="anniversary" data-name="bloom box exclusive anniversary heart love" data-price="110000">
                         <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                            <img src="assets/1a752ef5-a8cb-4b9f-aeed-f94067ab9743.jpg" 
+                            <img src="assets/Produk/Bloom Box Heart Deluxe.jpg" 
                                  alt="Bloom Box Heart" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <span class="absolute top-3 left-3 bg-primary text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Bloom Box</span>
                             <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Anniversary</span>
@@ -737,7 +634,7 @@
                                     <span class="text-xs text-gray-400">Harga</span>
                                     <span class="text-xl font-bold text-primary">Rp 110.000</span>
                                 </div>
-                                <button onclick="addToCart({ id: 'p16', name: 'Bloom Box Heart Deluxe', price: 'Rp 110.000', priceNum: 110000, image: 'assets/1a752ef5-a8cb-4b9f-aeed-f94067ab9743.jpg' })" 
+                                <button onclick="addToCart({ id: 'p16', name: 'Bloom Box Heart Deluxe', price: 'Rp 110.000', priceNum: 110000, image: 'assets/Produk/Bloom Box Heart Deluxe.jpg' })" 
                                         class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
                                     <i data-lucide="shopping-cart" class="w-4 h-4"></i>
                                     <span>Tambah ke Keranjang</span>
@@ -750,7 +647,7 @@
                     <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
                          data-bentuk="buket" data-momen="wisuda" data-name="buket rustic sunflower cotton wisuda" data-price="70000">
                         <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                            <img src="assets/23657557-ff49-40fa-ab63-7d1ec7692c01.jpg" 
+                            <img src="assets/Produk/Buket Rustic Sunflower.jpeg" 
                                  alt="Buket Rustic Sunflower" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <span class="absolute top-3 left-3 bg-rose-500 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Buket</span>
                             <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Wisuda</span>
@@ -766,7 +663,7 @@
                                     <span class="text-xs text-gray-400">Harga</span>
                                     <span class="text-xl font-bold text-primary">Rp 70.000</span>
                                 </div>
-                                <button onclick="addToCart({ id: 'p17', name: 'Buket Rustic Sunflower', price: 'Rp 70.000', priceNum: 70000, image: 'assets/23657557-ff49-40fa-ab63-7d1ec7692c01.jpg' })" 
+                                <button onclick="addToCart({ id: 'p17', name: 'Buket Rustic Sunflower', price: 'Rp 70.000', priceNum: 70000, image: 'assets/Produk/Buket Rustic Sunflower.jpeg' })" 
                                         class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
                                     <i data-lucide="shopping-cart" class="w-4 h-4"></i>
                                     <span>Tambah ke Keranjang</span>
@@ -775,69 +672,13 @@
                         </div>
                     </div>
 
-                    <!-- Produk 18: Boutonniere Jas Pengantin Pria -->
-                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
-                         data-bentuk="pertangkai" data-momen="pernikahan" data-name="boutonniere corsage jas pengantin pria pernikahan" data-price="35000">
-                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                            <img src="assets/p18-boutonniere-jas.jpg" 
-                                 alt="Boutonniere Pengantin" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                            <span class="absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Pertangkai</span>
-                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Pernikahan</span>
-                        </div>
-                        <div class="p-6 flex-1 flex flex-col justify-between">
-                            <div>
-                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Groom Edition</span>
-                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Boutonniere Jas Pengantin</h3>
-                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Korsase saku jas pengantin pria berbahan kawat bulu premium dengan peniti kuat.</p>
-                            </div>
-                            <div class="mt-6 pt-4 border-t border-gray-100">
-                                <div class="flex items-baseline justify-between mb-3">
-                                    <span class="text-xs text-gray-400">Harga</span>
-                                    <span class="text-xl font-bold text-primary">Rp 35.000</span>
-                                </div>
-                                <button onclick="addToCart({ id: 'p18', name: 'Boutonniere Jas Pengantin', price: 'Rp 35.000', priceNum: 35000, image: 'assets/p18-boutonniere-jas.jpg' })" 
-                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
-                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
-                                    <span>Tambah ke Keranjang</span>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Produk 19: Pot Meja Kaktus & Succulent Chenille -->
-                    <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
-                         data-bentuk="pot" data-momen="ultah" data-name="pot meja kaktus succulent chenille ultah" data-price="42000">
-                        <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                            <img src="assets/p19-pot-kaktus.jpg" 
-                                 alt="Pot Kaktus Chenille" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                            <span class="absolute top-3 left-3 bg-indigo-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Pot & Vas</span>
-                            <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Ulang Tahun</span>
-                        </div>
-                        <div class="p-6 flex-1 flex flex-col justify-between">
-                            <div>
-                                <span class="text-[11px] text-gray-400 uppercase tracking-wider block">Succulent Series</span>
-                                <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">Pot Kaktus Chenille</h3>
-                                <p class="text-xs text-gray-500 mt-2 line-clamp-2">Kaktus kawat bulu mini yang menggemaskan dengan bunga merah kecil, tanpa perlu disiram.</p>
-                            </div>
-                            <div class="mt-6 pt-4 border-t border-gray-100">
-                                <div class="flex items-baseline justify-between mb-3">
-                                    <span class="text-xs text-gray-400">Harga</span>
-                                    <span class="text-xl font-bold text-primary">Rp 42.000</span>
-                                </div>
-                                <button onclick="addToCart({ id: 'p19', name: 'Pot Kaktus Chenille', price: 'Rp 42.000', priceNum: 42000, image: 'assets/p19-pot-kaktus.jpg' })" 
-                                        class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
-                                    <i data-lucide="shopping-cart" class="w-4 h-4"></i>
-                                    <span>Tambah ke Keranjang</span>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
+                    <!-- Produk 18 & 19 dihapus (di luar 3 kategori bunga) -->
 
                     <!-- Produk 20: Grand Royale Celebration Bloom Box -->
                     <div class="product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
                          data-bentuk="box" data-momen="anniversary" data-name="grand royale celebration bloom box anniversary" data-price="150000">
                         <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                            <img src="assets/54db0609-73a5-4c90-92e4-4183f2d37323.jpg" 
+                            <img src="assets/Produk/Grand Royale Bloom Box.jpeg" 
                                  alt="Grand Royale Bloom Box" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <span class="absolute top-3 left-3 bg-primary text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">Bloom Box</span>
                             <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">Anniversary</span>
@@ -853,7 +694,7 @@
                                     <span class="text-xs text-gray-400">Harga</span>
                                     <span class="text-xl font-bold text-primary">Rp 150.000</span>
                                 </div>
-                                <button onclick="addToCart({ id: 'p20', name: 'Grand Royale Bloom Box', price: 'Rp 150.000', priceNum: 150000, image: 'assets/54db0609-73a5-4c90-92e4-4183f2d37323.jpg' })" 
+                                <button onclick="addToCart({ id: 'p20', name: 'Grand Royale Bloom Box', price: 'Rp 150.000', priceNum: 150000, image: 'assets/Produk/Grand Royale Bloom Box.jpeg' })" 
                                         class="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
                                     <i data-lucide="shopping-cart" class="w-4 h-4"></i>
                                     <span>Tambah ke Keranjang</span>
@@ -883,7 +724,7 @@
                         <span>See More</span>
                         <i data-lucide="chevron-down" class="w-4 h-4"></i>
                     </button>
-                    <p id="showing-text" class="text-xs text-gray-400 mt-3">Menampilkan <span id="current-shown-count" class="font-semibold text-gray-600">6</span> dari <span id="total-matching-count" class="font-semibold text-gray-600">35</span> produk</p>
+                    <p id="showing-text" class="text-xs text-gray-400 mt-3">Menampilkan <span id="current-shown-count" class="font-semibold text-gray-600">6</span> dari <span id="total-matching-count" class="font-semibold text-gray-600">15</span> produk</p>
                 </div>
 
             </div>
@@ -897,11 +738,8 @@
                 
                 <!-- Col 1: Brand -->
                 <div class="space-y-4 md:col-span-1">
-                    <div class="flex items-center space-x-2">
-                        <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center text-primary">
-                            <i data-lucide="flower-2" class="w-5 h-5"></i>
-                        </div>
-                        <span class="text-xl font-serif font-bold text-white">PipeCleanerFlower</span>
+                    <div class="flex items-center space-x-3">
+                        <img src="assets/logo/logo-dark-lockup.png" alt="PipeCleanerFlower Studio Craft" class="h-12 w-auto object-contain rounded-lg">
                     </div>
                     <p class="text-xs text-gray-400 leading-relaxed">
                         Studio kreasi buket bunga kawat bulu premium yang awet selamanya. Menyempurnakan setiap kenangan manis wisuda dan hari spesialmu.
@@ -927,7 +765,7 @@
                         <li><a href="katalog.html" class="hover:text-primary transition">Katalog Buket</a></li>
                         <li><a href="tentang-kami.html" class="hover:text-primary transition">Tentang Kami</a></li>
                         <li><a href="artikel.html" class="hover:text-primary transition">Artikel & Tips</a></li>
-                        <li><a href="kritik-saran.html" class="hover:text-primary transition">Kritik & Saran</a></li>
+                        <li><a href="contact.html" class="hover:text-primary transition">Contact</a></li>
                         <li><a href="index.html#faq" class="hover:text-primary transition">FAQ & Bantuan</a></li>
                     </ul>
                 </div>
@@ -951,7 +789,7 @@
                         <strong class="text-white">Senin - Sabtu:</strong> 08.00 - 20.00 WIB
                     </p>
                     <p class="text-xs text-gray-400 mb-4">
-                        <strong class="text-white">Minggu / Tanggal Merah:</strong> Tetap menerima pesanan
+                        <strong class="text-white">Tanggal Merah:</strong> Tetap menerima pesanan
                     </p>
                     <span class="inline-flex items-center space-x-1.5 text-emerald-400 text-xs bg-emerald-950/40 border border-emerald-800/40 px-3 py-1.5 rounded-lg">
                         <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
@@ -979,21 +817,14 @@
             mobileMenu.classList.toggle('hidden');
         });
 
-        // Konfigurasi Bentuk Rangkaian (Terinspirasi Delovery /occasion & /bunga)
+        // Konfigurasi 3 Kategori Bentuk & Jenis Rangkaian Bunga
         const SHAPES = [
-            { id: 'buket', label: 'Hand Bouquet', desc: 'Buket tangan Korean style & bridal', icon: 'flower-2', badgeClass: 'bg-rose-500' },
-            { id: 'box', label: 'Flower Box', desc: 'Bloom box eksklusif bundar & akrilik', icon: 'gift', badgeClass: 'bg-primary' },
-            { id: 'pot', label: 'Table Bouquet', desc: 'Rangkaian bunga meja, pot & vas', icon: 'sprout', badgeClass: 'bg-indigo-600' },
-            { id: 'standing', label: 'Standing Flower', desc: 'Rangkaian berdiri dengan penyangga', icon: 'award', badgeClass: 'bg-amber-600' },
-            { id: 'papan', label: 'Bunga Papan', desc: 'Papan ucapan wedding, opening & duka', icon: 'layout-template', badgeClass: 'bg-teal-600' },
-            { id: 'paper-flower', label: 'Paper Flower', desc: 'Papan & frame bunga kertas kawat bulu', icon: 'layers', badgeClass: 'bg-fuchsia-600' },
-            { id: 'money', label: 'Buket Uang', desc: 'Money bouquet & bunga kawat bulu', icon: 'banknote', badgeClass: 'bg-emerald-600' },
-            { id: 'balon', label: 'Buket Balon', desc: 'Bunga kawat bulu di dalam balon PVC', icon: 'sparkles', badgeClass: 'bg-sky-600' },
-            { id: 'hampers', label: 'Parcel & Hampers', desc: 'Keranjang bunga & bingkisan kado', icon: 'shopping-bag', badgeClass: 'bg-orange-600' },
-            { id: 'pertangkai', label: 'Pertangkai', desc: 'Single stem elegan & korsase jas', icon: 'flower', badgeClass: 'bg-emerald-700' }
+            { id: 'buket', label: 'Buket Bunga', desc: 'Rangkaian hand bouquet bunga kawat bulu wrapping Korean style & bridal', icon: 'flower-2', badgeClass: 'bg-rose-500' },
+            { id: 'box', label: 'Box Bunga', desc: 'Flower box / bloom box eksklusif bundar, kayu & bentuk hati', icon: 'gift', badgeClass: 'bg-primary' },
+            { id: 'pertangkai', label: 'Bunga Pertangkai', desc: 'Single stem flower elegan berbalut pita satin manis', icon: 'flower', badgeClass: 'bg-emerald-700' }
         ];
 
-        // Konfigurasi 23 Kategori Occasion / Momen (Sesuai Delovery /occasion)
+        // Konfigurasi Kategori Occasion / Momen Spesial (Disesuaikan dengan 3 Kategori Bunga)
         const OCCASIONS = [
             { id: 'wisuda', label: 'Wisuda', emoji: '🎓', featured: true },
             { id: 'ultah', label: 'Ulang Tahun', emoji: '🎂', featured: true },
@@ -1006,257 +837,32 @@
             { id: 'pembukaan-toko', label: 'Pembukaan Toko', emoji: '🏪', featured: true },
             { id: 'terima-kasih', label: 'Terima Kasih', emoji: '🙏', featured: true },
             { id: 'cepat-sembuh', label: 'Cepat Sembuh', emoji: '💐', featured: true },
-            { id: 'permintaan-maaf', label: 'Permintaan Maaf', emoji: '🕊️', featured: false },
-            { id: 'kelahiran', label: 'Kelahiran', emoji: '👶', featured: true },
+            { id: 'permintaan-maaf', label: 'Permintaan Maaf', emoji: '🌸', featured: false },
             { id: 'duka-cita', label: 'Duka Cita', emoji: '🤍', featured: false },
             { id: 'hari-ibu', label: 'Hari Ibu', emoji: '👩', featured: false },
             { id: 'hari-ayah', label: 'Hari Ayah', emoji: '👨', featured: false },
             { id: 'natal', label: 'Natal', emoji: '🎄', featured: false },
-            { id: 'lebaran', label: 'Lebaran', emoji: '🌙', featured: false },
-            { id: 'imlek', label: 'Imlek', emoji: '🏮', featured: false },
-            { id: 'paskah', label: 'Paskah', emoji: '🐣', featured: false },
-            { id: 'galungan', label: 'Galungan', emoji: '🪔', featured: false },
-            { id: 'diwali', label: 'Diwali', emoji: '✨', featured: false },
-            { id: 'mid-autumn', label: 'Mid-Autumn Festival', emoji: '🌕', featured: false }
+            { id: 'lebaran', label: 'Lebaran', emoji: '🌙', featured: false }
         ];
 
-        // Perkaya tag momen pada 20 produk awal agar sinkron dengan seluruh kategori occasion
+        // Tag multi-occasion per ID produk yang tersisa
         const EXISTING_MOMENT_TAGS = {
             p1: 'anniversary romantis valentine',
             p2: 'ultah romantis hari-ibu valentine',
             p3: 'anniversary romantis valentine permintaan-maaf',
-            p4: 'wisuda ucapan-selamat',
-            p5: 'ultah hari-ibu terima-kasih paskah',
+            p5: 'ultah hari-ibu terima-kasih',
             p6: 'pernikahan lamaran duka-cita',
             p7: 'wisuda cepat-sembuh ucapan-selamat hari-ayah',
             p8: 'wisuda terima-kasih ucapan-selamat',
-            p9: 'ultah cepat-sembuh hari-ibu terima-kasih',
             p10: 'pernikahan lamaran',
-            p11: 'anniversary permintaan-maaf terima-kasih paskah',
+            p11: 'anniversary permintaan-maaf terima-kasih',
             p12: 'wisuda pembukaan-toko ucapan-selamat cepat-sembuh',
             p13: 'ultah hari-ibu permintaan-maaf',
-            p14: 'anniversary pembukaan-toko hari-ibu kelahiran',
             p15: 'pernikahan lamaran hari-ibu romantis',
             p16: 'anniversary romantis valentine lamaran',
             p17: 'wisuda hari-ayah cepat-sembuh ucapan-selamat',
-            p18: 'pernikahan lamaran hari-ayah',
-            p19: 'ultah hari-ayah pembukaan-toko terima-kasih',
-            p20: 'anniversary pernikahan natal imlek lebaran'
+            p20: 'anniversary pernikahan natal lebaran'
         };
-
-        // Produk tambahan untuk bentuk rangkaian baru dari Delovery
-        const NEW_PRODUCTS = [
-            {
-                id: 'p21',
-                bentuk: 'standing',
-                bentukLabel: 'Standing Flower',
-                badgeClass: 'bg-amber-600',
-                momen: 'pembukaan-toko ucapan-selamat pernikahan',
-                momenLabel: 'Pembukaan Toko',
-                series: 'Grand Standing Series',
-                name: 'Standing Flower Grand Opening',
-                desc: 'Rangkaian standing flower kawat bulu setinggi 120cm dengan tripod elegan & pita ucapan.',
-                price: 'Rp 250.000',
-                priceNum: 250000,
-                image: 'assets/standing-flower-opening.jpg'
-            },
-            {
-                id: 'p22',
-                bentuk: 'standing',
-                bentukLabel: 'Standing Flower',
-                badgeClass: 'bg-amber-600',
-                momen: 'duka-cita cepat-sembuh',
-                momenLabel: 'Duka Cita',
-                series: 'Sympathy Standing Series',
-                name: 'Standing Flower Simpati White',
-                desc: 'Rangkaian lily & mawar putih kawat bulu bernuansa tenang dan khidmat dengan tripod kayu.',
-                price: 'Rp 235.000',
-                priceNum: 235000,
-                image: 'assets/standing-flower-simpati.jpg'
-            },
-            {
-                id: 'p23',
-                bentuk: 'papan',
-                bentukLabel: 'Bunga Papan',
-                badgeClass: 'bg-teal-600',
-                momen: 'pernikahan ucapan-selamat lamaran',
-                momenLabel: 'Pernikahan',
-                series: 'Flower Board • Wedding',
-                name: 'Bunga Papan Mini Happy Wedding',
-                desc: 'Karangan bunga papan meja/easel berhiaskan mawar pastel kawat bulu dengan ucapan custom.',
-                price: 'Rp 185.000',
-                priceNum: 185000,
-                image: 'assets/bunga-papan-wedding.jpg'
-            },
-            {
-                id: 'p24',
-                bentuk: 'papan',
-                bentukLabel: 'Bunga Papan',
-                badgeClass: 'bg-teal-600',
-                momen: 'pembukaan-toko ucapan-selamat wisuda',
-                momenLabel: 'Ucapan Selamat',
-                series: 'Flower Board • Congrats',
-                name: 'Bunga Papan Mini Grand Opening',
-                desc: 'Papan ucapan selamat pembukaan usaha & kelulusan dengan ornamen bunga matahari ceria.',
-                price: 'Rp 175.000',
-                priceNum: 175000,
-                image: 'assets/bunga-papan-opening.jpg'
-            },
-            {
-                id: 'p25',
-                bentuk: 'papan',
-                bentukLabel: 'Bunga Papan',
-                badgeClass: 'bg-teal-600',
-                momen: 'duka-cita',
-                momenLabel: 'Duka Cita',
-                series: 'Flower Board • Condolence',
-                name: 'Bunga Papan Mini Berduka Cita',
-                desc: 'Papan bunga belasungkawa bernuansa putih & biru lembut yang rapi, awet, dan penuh hormat.',
-                price: 'Rp 175.000',
-                priceNum: 175000,
-                image: 'assets/bunga-papan-duka.jpg'
-            },
-            {
-                id: 'p26',
-                bentuk: 'paper-flower',
-                bentukLabel: 'Paper Flower',
-                badgeClass: 'bg-fuchsia-600',
-                momen: 'wisuda ucapan-selamat ultah terima-kasih',
-                momenLabel: 'Wisuda',
-                series: 'Paper Craft Board',
-                name: 'Paper Flower Board Graduation',
-                desc: 'Perpaduan bunga kertas art-paper berlapis & kawat bulu dalam frame pajangan estetik.',
-                price: 'Rp 145.000',
-                priceNum: 145000,
-                image: 'assets/paper-flower-grad.jpg'
-            },
-            {
-                id: 'p27',
-                bentuk: 'paper-flower',
-                bentukLabel: 'Paper Flower',
-                badgeClass: 'bg-fuchsia-600',
-                momen: 'lamaran pernikahan hari-ibu',
-                momenLabel: 'Lamaran',
-                series: 'Paper Craft Frame',
-                name: 'Paper Flower Frame Engagement',
-                desc: 'Dekorasi papan bunga kertas pastel & mawar chenille untuk momen lamaran maupun Hari Ibu.',
-                price: 'Rp 165.000',
-                priceNum: 165000,
-                image: 'assets/paper-flower-engage.jpg'
-            },
-            {
-                id: 'p28',
-                bentuk: 'money',
-                bentukLabel: 'Buket Uang',
-                badgeClass: 'bg-emerald-600',
-                momen: 'wisuda ultah anniversary lebaran imlek',
-                momenLabel: 'Ulang Tahun',
-                series: 'Money Gift Series',
-                name: 'Buket Uang & Mawar Kawat Bulu',
-                desc: 'Jasa rangkai money bouquet 10-20 lembar berpadu mawar kawat bulu (nominal request via WA).',
-                price: 'Rp 135.000',
-                priceNum: 135000,
-                image: 'assets/buket-uang-mawar.jpg'
-            },
-            {
-                id: 'p29',
-                bentuk: 'money',
-                bentukLabel: 'Buket Uang',
-                badgeClass: 'bg-emerald-600',
-                momen: 'imlek lebaran ultah ucapan-selamat',
-                momenLabel: 'Imlek & Lebaran',
-                series: 'Money Box • Festive',
-                name: 'Money Bloom Box Angpao & THR',
-                desc: 'Kotak bunga kawat bulu mewah dengan slot lipatan uang kejutan untuk THR, Imlek & ulang tahun.',
-                price: 'Rp 155.000',
-                priceNum: 155000,
-                image: 'assets/money-bloom-box.jpg'
-            },
-            {
-                id: 'p30',
-                bentuk: 'balon',
-                bentukLabel: 'Buket Balon',
-                badgeClass: 'bg-sky-600',
-                momen: 'ultah romantis valentine kelahiran',
-                momenLabel: 'Valentine',
-                series: 'PVC Balloon Bouquet',
-                name: 'Bloom Balon PVC Tulip & Rose',
-                desc: 'Buket tulip kawat bulu di dalam balon bening bertuliskan ucapan custom & pita satin.',
-                price: 'Rp 125.000',
-                priceNum: 125000,
-                image: 'assets/buket-balon-tulip.jpg'
-            },
-            {
-                id: 'p31',
-                bentuk: 'balon',
-                bentukLabel: 'Buket Balon',
-                badgeClass: 'bg-sky-600',
-                momen: 'cepat-sembuh permintaan-maaf hari-ayah',
-                momenLabel: 'Cepat Sembuh',
-                series: 'Cheer Balloon Series',
-                name: 'Balloon Bouquet Get Well Soon',
-                desc: 'Rangkaian daisy ceria dalam balon PVC transparan untuk menyemangati orang tersayang.',
-                price: 'Rp 115.000',
-                priceNum: 115000,
-                image: 'assets/buket-balon-daisy.jpg'
-            },
-            {
-                id: 'p32',
-                bentuk: 'hampers',
-                bentukLabel: 'Parcel & Hampers',
-                badgeClass: 'bg-orange-600',
-                momen: 'lebaran natal paskah hari-ibu terima-kasih',
-                momenLabel: 'Lebaran & Natal',
-                series: 'Festive Basket Hampers',
-                name: 'Hampers Keranjang Tulip Pastel',
-                desc: 'Keranjang anyam putih berisi rangkaian tulip kawat bulu, kartu ucapan & cookies premium.',
-                price: 'Rp 160.000',
-                priceNum: 160000,
-                image: 'assets/a8042b38-5fc9-4d40-b652-a74b251d29d1.jpg'
-            },
-            {
-                id: 'p33',
-                bentuk: 'hampers',
-                bentukLabel: 'Parcel & Hampers',
-                badgeClass: 'bg-orange-600',
-                momen: 'kelahiran ucapan-selamat',
-                momenLabel: 'Kelahiran',
-                series: 'Baby Born Hampers',
-                name: 'Hampers Baby Born Basket',
-                desc: 'Kado kelahiran bayi berisi bunga tulip lembut kawat bulu, boneka mini & kartu doa.',
-                price: 'Rp 140.000',
-                priceNum: 140000,
-                image: 'assets/a811b188-997a-4b97-be69-4741a4b2fca7.jpg'
-            },
-            {
-                id: 'p34',
-                bentuk: 'hampers',
-                bentukLabel: 'Parcel & Hampers',
-                badgeClass: 'bg-orange-600',
-                momen: 'hari-ibu hari-ayah cepat-sembuh galungan diwali mid-autumn',
-                momenLabel: 'Hari Ibu & Ayah',
-                series: 'Wellness Parcel Series',
-                name: 'Parcel Matahari & Festive Tea',
-                desc: 'Parcel kado sehat berisi buket matahari cerah, teh herbal artisan & madu murni.',
-                price: 'Rp 150.000',
-                priceNum: 150000,
-                image: 'assets/9ad71e21-5037-4f4d-9af8-3684b3034ceb.jpg'
-            },
-            {
-                id: 'p35',
-                bentuk: 'hampers',
-                bentukLabel: 'Parcel & Hampers',
-                badgeClass: 'bg-orange-600',
-                momen: 'imlek natal paskah galungan diwali mid-autumn',
-                momenLabel: 'Hari Raya',
-                series: 'Seasonal Festive Box',
-                name: 'Hampers Lentera & Bloom Festive',
-                desc: 'Paket hampers perayaan Imlek, Natal, Galungan, Diwali & Mid-Autumn dengan bunga abadi.',
-                price: 'Rp 165.000',
-                priceNum: 165000,
-                image: 'assets/dca58df6-525b-43e9-9654-c97e18455937.jpg'
-            }
-        ];
 
         // Filter state
         let currentBentuk = 'all';
@@ -1265,55 +871,15 @@
         let visibleLimit = 6;
         const BATCH_SIZE = 6;
 
-        function createProductCard(p) {
-            const card = document.createElement('div');
-            card.className = 'product-item bg-white rounded-3xl overflow-hidden border border-rose-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col';
-            card.setAttribute('data-bentuk', p.bentuk);
-            card.setAttribute('data-momen', p.momen);
-            card.setAttribute('data-name', `${p.name} ${p.bentukLabel} ${p.series} ${p.momen}`.toLowerCase());
-            card.setAttribute('data-price', String(p.priceNum));
-            card.innerHTML = `
-                <div class="relative aspect-square overflow-hidden bg-rose-50 group">
-                    <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    <span class="absolute top-3 left-3 ${p.badgeClass} text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">${p.bentukLabel}</span>
-                    <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white text-[10px] font-medium px-2.5 py-1 rounded-full">${p.momenLabel}</span>
-                </div>
-                <div class="p-6 flex-1 flex flex-col justify-between">
-                    <div>
-                        <span class="text-[11px] text-gray-400 uppercase tracking-wider block">${p.series}</span>
-                        <h3 class="font-serif font-bold text-gray-900 text-lg mt-1">${p.name}</h3>
-                        <p class="text-xs text-gray-500 mt-2 line-clamp-2">${p.desc}</p>
-                    </div>
-                    <div class="mt-6 pt-4 border-t border-gray-100">
-                        <div class="flex items-baseline justify-between mb-3">
-                            <span class="text-xs text-gray-400">Harga</span>
-                            <span class="text-xl font-bold text-primary">${p.price}</span>
-                        </div>
-                        <button class="add-new-cart-btn w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-semibold transition flex items-center justify-center space-x-1.5 shadow-sm shadow-primary/20 hover:shadow">
-                            <i data-lucide="shopping-cart" class="w-4 h-4"></i>
-                            <span>Tambah ke Keranjang</span>
-                        </button>
-                    </div>
-                </div>
-            `;
-            card.querySelector('.add-new-cart-btn').addEventListener('click', () => {
-                addToCart({ id: p.id, name: p.name, price: p.price, priceNum: p.priceNum, image: p.image });
-            });
-            return card;
-        }
-
         function hydrateProducts() {
             const grid = document.getElementById('catalog-grid');
-            // Enrich existing p1-p20 items with multi-occasion tags
-            grid.querySelectorAll('.product-item').forEach((item, idx) => {
-                const key = 'p' + (idx + 1);
-                if (EXISTING_MOMENT_TAGS[key]) {
+            grid.querySelectorAll('.product-item').forEach(item => {
+                const btn = item.querySelector('button[onclick*="addToCart"]');
+                const match = btn ? btn.getAttribute('onclick').match(/id:\s*'([^']+)'/) : null;
+                const key = match ? match[1] : null;
+                if (key && EXISTING_MOMENT_TAGS[key]) {
                     item.setAttribute('data-momen', EXISTING_MOMENT_TAGS[key]);
                 }
-            });
-            // Append p21-p35 items
-            NEW_PRODUCTS.forEach(p => {
-                grid.appendChild(createProductCard(p));
             });
         }
 
