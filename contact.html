@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="assets/logo/favicon.png">
-    <title>Contact | PipeCleanerFlower Studio</title>
-    <meta name="description" content="Hubungi PipeCleanerFlower Studio atau kirim kritik, saran, tanggal, serta lampiran foto langsung ke WhatsApp kami di 083821738777.">
+    <title>Contact &amp; Komplain | PipeCleanerFlower Studio</title>
+    <meta name="description" content="Hubungi PipeCleanerFlower Studio, pilih produk, centang keluhan atau saran, dan kirim langsung ke WhatsApp kami di 083821738777.">
     
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -147,7 +147,7 @@
                 </h1>
                 
                 <p class="text-gray-600 text-sm sm:text-base leading-relaxed font-light max-w-2xl mx-auto">
-                    Punya ide buket baru? Ada hal yang perlu kami perbaiki dari pelayanan, website, atau kemasan? Sampaikan masukanmu melalui formulir di bawah ini.
+                    Punya keluhan pesanan, pertanyaan custom buket, atau saran layanan? Pilih topik, tandai produk terkait, centang poin keluhan, dan kirim langsung ke WhatsApp admin kami.
                 </p>
             </div>
         </section>
@@ -155,145 +155,309 @@
         <!-- FORM & CONTACT SECTION -->
         <section class="py-16 bg-white">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
                     
                     <!-- Form Column (Left / Main) -->
-                    <div class="lg:col-span-7 bg-surface p-6 sm:p-10 rounded-3xl border border-rose-100 shadow-sm relative">
-                        <div class="flex items-center space-x-3 mb-6">
-                            <div class="w-12 h-12 rounded-2xl bg-primary text-white flex items-center justify-center shadow-md shadow-primary/20">
-                                <i data-lucide="edit-3" class="w-6 h-6"></i>
-                            </div>
+                    <div class="lg:col-span-8 bg-surface p-6 sm:p-8 rounded-3xl border border-rose-100 shadow-sm relative">
+                        <div class="flex flex-wrap items-start justify-between gap-4 pb-5 mb-6 border-b border-rose-100">
                             <div>
-                                <h2 class="text-xl sm:text-2xl font-serif font-bold text-gray-900">Formulir Contact &amp; Masukan</h2>
-                                <p class="text-xs text-gray-500">Isi data, tanggal, serta foto pendukung (jika ada), lalu klik kirim.</p>
+                                <h2 class="text-xl sm:text-2xl font-serif font-bold text-gray-900">Formulir Komplain &amp; Layanan Pelanggan</h2>
+                                <p class="text-xs text-gray-500 mt-1">Setiap laporan tercatat dengan kode tiket resmi &amp; langsung ditinjau tim studio kami.</p>
                             </div>
+                            <span class="inline-flex items-center px-3 py-1 rounded-lg bg-primary-light border border-rose-200 text-primary text-[11px] font-bold tracking-wider uppercase shrink-0">
+                                Garansi Respon 1×24 Jam
+                            </span>
                         </div>
 
-                        <form id="feedbackForm" onsubmit="handleFeedbackSubmit(event)" class="space-y-5">
+                        <form id="feedbackForm" onsubmit="handleFeedbackSubmit(event)" class="space-y-6">
                             
-                            <!-- Nama Pengirim -->
+                            <!-- Pilih Topik Layanan -->
                             <div>
-                                <label for="senderName" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
-                                    Nama Anda / Inisial <span class="text-primary">*</span>
+                                <label class="block text-xs font-bold text-gray-700 mb-2">
+                                    Pilih Topik Layanan
                                 </label>
-                                <input type="text" id="senderName" required placeholder="Contoh: Rina / Anonim"
-                                       class="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm bg-white focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition">
-                            </div>
-
-                            <!-- Nomor WhatsApp / Email (Opsional) -->
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                                <div>
-                                    <label for="senderContact" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
-                                        Nomor WhatsApp / Alamat Email <span class="text-gray-400 font-normal lowercase">(opsional)</span>
-                                    </label>
-                                    <input type="text" id="senderContact" placeholder="Contoh: 08123456789 atau nama@email.com"
-                                           class="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm bg-white focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition">
-                                </div>
-
-                                <!-- Tanggal -->
-                                <div>
-                                    <label for="feedbackDate" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
-                                        Tanggal Kejadian / Pemesanan <span class="text-primary">*</span>
-                                    </label>
-                                    <input type="date" id="feedbackDate" required
-                                           class="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm bg-white text-gray-700 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition">
-                                </div>
-                            </div>
-
-                            <!-- Kategori Masukan -->
-                            <div>
-                                <label for="feedbackCategory" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
-                                    Kategori Masukan <span class="text-primary">*</span>
-                                </label>
-                                <select id="feedbackCategory" required
-                                        class="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm bg-white text-gray-700 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition">
-                                    <option value="Saran Model / Desain Bunga Baru">💡 Saran Model / Desain Bunga Baru</option>
-                                    <option value="Kualitas Produk & Kerapian Buket">🌸 Kualitas Produk & Kerapian Buket</option>
-                                    <option value="Kemasan / Packing & Keamanan Kirim">📦 Kemasan Packing & Keamanan Pengiriman</option>
-                                    <option value="Pengalaman Menggunakan Website">🌐 Pengalaman Berbelanja di Website</option>
-                                    <option value="Pelayanan & Respon Admin">💬 Pelayanan & Kecepatan Respon Admin</option>
-                                    <option value="Apresiasi & Ucapan Terima Kasih">❤️ Apresiasi / Ucapan Terima Kasih</option>
-                                    <option value="Kritik Lainnya">📝 Kritik & Saran Lainnya</option>
-                                </select>
-                            </div>
-
-                            <!-- Mood / Kepuasan -->
-                            <div>
-                                <label class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-2">
-                                    Pengalaman / Kesan Anda
-                                </label>
-                                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                                    <label class="mood-pill cursor-pointer p-3 rounded-xl border border-gray-200 bg-white text-center hover:border-primary flex flex-col items-center space-y-1 transition text-xs font-medium text-gray-600 has-[:checked]:border-primary has-[:checked]:bg-primary-light has-[:checked]:text-primary">
-                                        <input type="radio" name="moodRating" value="😍 Sangat Puas" checked class="hidden">
-                                        <span class="text-xl">😍</span>
-                                        <span>Sangat Puas</span>
-                                    </label>
-                                    <label class="mood-pill cursor-pointer p-3 rounded-xl border border-gray-200 bg-white text-center hover:border-primary flex flex-col items-center space-y-1 transition text-xs font-medium text-gray-600 has-[:checked]:border-primary has-[:checked]:bg-primary-light has-[:checked]:text-primary">
-                                        <input type="radio" name="moodRating" value="😊 Puas" class="hidden">
-                                        <span class="text-xl">😊</span>
-                                        <span>Puas</span>
-                                    </label>
-                                    <label class="mood-pill cursor-pointer p-3 rounded-xl border border-gray-200 bg-white text-center hover:border-primary flex flex-col items-center space-y-1 transition text-xs font-medium text-gray-600 has-[:checked]:border-primary has-[:checked]:bg-primary-light has-[:checked]:text-primary">
-                                        <input type="radio" name="moodRating" value="😐 Perlu Peningkatan" class="hidden">
-                                        <span class="text-xl">😐</span>
-                                        <span>Perlu Peningkatan</span>
-                                    </label>
-                                    <label class="mood-pill cursor-pointer p-3 rounded-xl border border-gray-200 bg-white text-center hover:border-primary flex flex-col items-center space-y-1 transition text-xs font-medium text-gray-600 has-[:checked]:border-primary has-[:checked]:bg-primary-light has-[:checked]:text-primary">
-                                        <input type="radio" name="moodRating" value="💡 Punya Ide Unik" class="hidden">
-                                        <span class="text-xl">💡</span>
-                                        <span>Punya Ide</span>
-                                    </label>
-                                </div>
-                            </div>
-
-                            <!-- Pesan Contact / Kritik & Saran -->
-                            <div>
-                                <label for="feedbackMessage" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
-                                    Tuliskan Pesan, Kritik &amp; Saran Anda <span class="text-primary">*</span>
-                                </label>
-                                <textarea id="feedbackMessage" required rows="5"
-                                          placeholder="Tuliskan dengan bebas pesan, pertanyaan, kritik membangun, atau harapan untuk buket kami ke depan..."
-                                          class="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm bg-white focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition leading-relaxed"></textarea>
-                            </div>
-
-                            <!-- Upload Foto Pendukung / Referensi -->
-                            <div>
-                                <label class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
-                                    Upload Foto Bukti / Referensi Buket <span class="text-gray-400 font-normal lowercase">(opsional)</span>
-                                </label>
-                                <label for="feedbackPhoto" id="photoUploadZone"
-                                       class="flex flex-col items-center justify-center w-full px-4 py-5 border-2 border-dashed border-rose-200 rounded-2xl bg-white hover:border-primary hover:bg-rose-50/40 cursor-pointer transition text-center">
-                                    <i data-lucide="image-plus" class="w-7 h-7 text-primary mb-2"></i>
-                                    <span class="text-xs font-semibold text-gray-700">Klik untuk pilih foto dari perangkat (JPG, PNG, WebP)</span>
-                                    <span class="text-[11px] text-gray-400 mt-0.5">Pratinjau foto akan muncul langsung di bawah ini</span>
-                                    <input type="file" id="feedbackPhoto" accept="image/*" class="hidden" onchange="handlePhotoUpload(event)">
-                                </label>
-
-                                <!-- Preview Foto Terupload -->
-                                <div id="photoPreviewBox" class="hidden mt-3 p-3 rounded-2xl bg-white border border-rose-200 flex items-center justify-between gap-3">
-                                    <div class="flex items-center space-x-3 min-w-0">
-                                        <img id="photoPreviewImg" src="" alt="Preview Foto" class="w-14 h-14 rounded-xl object-cover border border-rose-100 shrink-0">
-                                        <div class="min-w-0">
-                                            <p id="photoFileName" class="text-xs font-semibold text-gray-800 truncate"></p>
-                                            <p id="photoFileMeta" class="text-[11px] text-gray-400"></p>
-                                            <p class="text-[10px] text-emerald-600 font-medium mt-0.5">Siap dilampirkan saat chat WhatsApp terbuka</p>
-                                        </div>
-                                    </div>
-                                    <button type="button" onclick="clearUploadedPhoto()" class="px-2.5 py-1.5 rounded-lg text-xs font-medium text-red-600 hover:bg-red-50 transition shrink-0">
-                                        Hapus
+                                <div class="grid grid-cols-2 sm:grid-cols-4 gap-1.5 p-1.5 rounded-2xl bg-rose-50/80 border border-rose-100">
+                                    <button type="button" onclick="setServiceTopic('Komplain Pesanan', this)" data-topic="Komplain Pesanan"
+                                            class="topic-tab py-2.5 px-3 rounded-xl text-xs font-semibold transition bg-white text-primary shadow-sm border border-rose-100">
+                                        Komplain Pesanan
+                                    </button>
+                                    <button type="button" onclick="setServiceTopic('Tanya Produk & Custom', this)" data-topic="Tanya Produk & Custom"
+                                            class="topic-tab py-2.5 px-3 rounded-xl text-xs font-medium text-gray-600 hover:text-gray-900 transition">
+                                        Tanya Produk
+                                    </button>
+                                    <button type="button" onclick="setServiceTopic('Saran Layanan', this)" data-topic="Saran Layanan"
+                                            class="topic-tab py-2.5 px-3 rounded-xl text-xs font-medium text-gray-600 hover:text-gray-900 transition">
+                                        Saran Layanan
+                                    </button>
+                                    <button type="button" onclick="setServiceTopic('Pesanan Acara / Bulk', this)" data-topic="Pesanan Acara / Bulk"
+                                            class="topic-tab py-2.5 px-3 rounded-xl text-xs font-medium text-gray-600 hover:text-gray-900 transition">
+                                        Pesanan Acara
                                     </button>
                                 </div>
                             </div>
 
+                            <!-- 1. Pilih Produk dengan Checkbox -->
+                            <div class="bg-white p-4 sm:p-5 rounded-2xl border border-rose-100 space-y-3.5">
+                                <div class="flex flex-wrap items-center justify-between gap-2">
+                                    <div class="flex items-center space-x-2">
+                                        <i data-lucide="package" class="w-4 h-4 text-primary"></i>
+                                        <span class="text-xs sm:text-sm font-bold text-gray-900">1. Klik Produk yang Ingin Dikomplain / Ditanyakan (Bisa Pilih Lebih dari Satu)</span>
+                                    </div>
+                                    <button type="button" id="clearProductsBtn" onclick="clearSelectedProducts()"
+                                            class="text-xs font-semibold text-primary hover:text-primary-dark transition">
+                                        Hapus Pilihan (<span id="selectedProductCountTop">0</span>)
+                                    </button>
+                                </div>
+
+                                <!-- Filter Kategori Produk -->
+                                <div class="flex flex-wrap gap-1.5" id="productCategoryTabs">
+                                    <button type="button" onclick="filterContactProducts('all', this)" class="prod-cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-gray-900 text-white transition">
+                                        Semua Produk
+                                    </button>
+                                    <button type="button" onclick="filterContactProducts('buket', this)" class="prod-cat-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-surface text-gray-600 border border-gray-200 hover:border-primary transition">
+                                        Buket Bunga
+                                    </button>
+                                    <button type="button" onclick="filterContactProducts('box', this)" class="prod-cat-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-surface text-gray-600 border border-gray-200 hover:border-primary transition">
+                                        Box Bunga
+                                    </button>
+                                    <button type="button" onclick="filterContactProducts('pertangkai', this)" class="prod-cat-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-surface text-gray-600 border border-gray-200 hover:border-primary transition">
+                                        Bunga Pertangkai
+                                    </button>
+                                </div>
+
+                                <!-- Daftar Produk Scrollable dengan Checkbox -->
+                                <div id="contactProductGrid" class="max-h-64 overflow-y-auto pr-1 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                    <!-- Diisi otomatis oleh JavaScript -->
+                                </div>
+
+                                <!-- Bar Produk Dipilih -->
+                                <div class="pt-2.5 border-t border-rose-50 flex flex-wrap items-center gap-2 text-xs">
+                                    <span class="font-semibold text-emerald-700 shrink-0">Produk dipilih (<span id="selectedProductCountBar">0</span>):</span>
+                                    <div id="selectedProductsTags" class="flex flex-wrap gap-1.5">
+                                        <span class="text-gray-400 italic">Belum ada produk dipilih (opsional)</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 2. Pilih Bagian Keluhan & Centang Masalah Spesifik -->
+                            <div class="space-y-3">
+                                <label class="block text-xs sm:text-sm font-bold text-gray-900">
+                                    2. Pilih Bagian Keluhan (Produk, Pelayanan &amp; Lainnya)
+                                </label>
+
+                                <!-- Tab Bagian Keluhan -->
+                                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                                    <button type="button" onclick="setComplaintSection('produk', this)" data-section="produk"
+                                            class="section-tab px-3 py-2 rounded-xl text-xs font-semibold border border-primary bg-primary-light text-primary transition">
+                                        Produk &amp; Bunga
+                                    </button>
+                                    <button type="button" onclick="setComplaintSection('kemasan', this)" data-section="kemasan"
+                                            class="section-tab px-3 py-2 rounded-xl text-xs font-medium border border-gray-200 bg-white text-gray-600 hover:border-primary transition">
+                                        Kemasan &amp; Kirim
+                                    </button>
+                                    <button type="button" onclick="setComplaintSection('admin', this)" data-section="admin"
+                                            class="section-tab px-3 py-2 rounded-xl text-xs font-medium border border-gray-200 bg-white text-gray-600 hover:border-primary transition">
+                                        Pelayanan Admin
+                                    </button>
+                                    <button type="button" onclick="setComplaintSection('website', this)" data-section="website"
+                                            class="section-tab px-3 py-2 rounded-xl text-xs font-medium border border-gray-200 bg-white text-gray-600 hover:border-primary transition">
+                                        Website &amp; Lainnya
+                                    </button>
+                                </div>
+
+                                <!-- Panel Centang Masalah Spesifik -->
+                                <div class="bg-white p-4 rounded-2xl border border-rose-100">
+                                    <!-- Panel 1: Produk & Bunga -->
+                                    <div id="panel-produk" class="complaint-panel space-y-3">
+                                        <p class="text-xs text-gray-600">
+                                            <strong class="text-primary-dark">Kualitas Produk &amp; Kawat Bulu:</strong> Kerapian lilitan kelopak, kombinasi warna bunga, dan kesesuaian pesanan.
+                                        </p>
+                                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                            <label class="flex items-start space-x-2.5 p-2.5 rounded-xl border border-gray-100 hover:border-rose-200 hover:bg-rose-50/40 cursor-pointer transition text-xs text-gray-700">
+                                                <input type="checkbox" name="complaintCheck" value="Kelopak atau tangkai bunga lepas/penyok" class="mt-0.5 w-4 h-4 rounded border-gray-300 text-primary accent-[#d9777f] shrink-0">
+                                                <span>Kelopak atau tangkai bunga lepas / penyok</span>
+                                            </label>
+                                            <label class="flex items-start space-x-2.5 p-2.5 rounded-xl border border-gray-100 hover:border-rose-200 hover:bg-rose-50/40 cursor-pointer transition text-xs text-gray-700">
+                                                <input type="checkbox" name="complaintCheck" value="Warna bunga atau wrapping tidak sesuai pesanan" class="mt-0.5 w-4 h-4 rounded border-gray-300 text-primary accent-[#d9777f] shrink-0">
+                                                <span>Warna bunga / kertas wrapping tidak sesuai pesanan</span>
+                                            </label>
+                                            <label class="flex items-start space-x-2.5 p-2.5 rounded-xl border border-gray-100 hover:border-rose-200 hover:bg-rose-50/40 cursor-pointer transition text-xs text-gray-700">
+                                                <input type="checkbox" name="complaintCheck" value="Jumlah tangkai atau ukuran buket kurang sesuai" class="mt-0.5 w-4 h-4 rounded border-gray-300 text-primary accent-[#d9777f] shrink-0">
+                                                <span>Jumlah tangkai / ukuran buket kurang sesuai</span>
+                                            </label>
+                                            <label class="flex items-start space-x-2.5 p-2.5 rounded-xl border border-gray-100 hover:border-rose-200 hover:bg-rose-50/40 cursor-pointer transition text-xs text-gray-700">
+                                                <input type="checkbox" name="complaintCheck" value="Kartu ucapan atau pita satin tertinggal/salah tulis" class="mt-0.5 w-4 h-4 rounded border-gray-300 text-primary accent-[#d9777f] shrink-0">
+                                                <span>Kartu ucapan / pita satin tertinggal atau salah tulis</span>
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <!-- Panel 2: Kemasan & Kirim -->
+                                    <div id="panel-kemasan" class="complaint-panel hidden space-y-3">
+                                        <p class="text-xs text-gray-600">
+                                            <strong class="text-primary-dark">Kemasan &amp; Pengiriman:</strong> Keamanan kardus pelindung, kerapian pita saat paket tiba, dan ketepatan waktu kirim.
+                                        </p>
+                                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                            <label class="flex items-start space-x-2.5 p-2.5 rounded-xl border border-gray-100 hover:border-rose-200 hover:bg-rose-50/40 cursor-pointer transition text-xs text-gray-700">
+                                                <input type="checkbox" name="complaintCheck" value="Kardus packing penyok atau rusak di perjalanan" class="mt-0.5 w-4 h-4 rounded border-gray-300 text-primary accent-[#d9777f] shrink-0">
+                                                <span>Kardus packing penyok atau rusak di perjalanan</span>
+                                            </label>
+                                            <label class="flex items-start space-x-2.5 p-2.5 rounded-xl border border-gray-100 hover:border-rose-200 hover:bg-rose-50/40 cursor-pointer transition text-xs text-gray-700">
+                                                <input type="checkbox" name="complaintCheck" value="Pita satin atau wrapping kertas kusut saat tiba" class="mt-0.5 w-4 h-4 rounded border-gray-300 text-primary accent-[#d9777f] shrink-0">
+                                                <span>Pita satin atau wrapping kertas kusut saat tiba</span>
+                                            </label>
+                                            <label class="flex items-start space-x-2.5 p-2.5 rounded-xl border border-gray-100 hover:border-rose-200 hover:bg-rose-50/40 cursor-pointer transition text-xs text-gray-700">
+                                                <input type="checkbox" name="complaintCheck" value="Pengiriman lebih lambat dari estimasi" class="mt-0.5 w-4 h-4 rounded border-gray-300 text-primary accent-[#d9777f] shrink-0">
+                                                <span>Pengiriman lebih lambat dari estimasi waktu</span>
+                                            </label>
+                                            <label class="flex items-start space-x-2.5 p-2.5 rounded-xl border border-gray-100 hover:border-rose-200 hover:bg-rose-50/40 cursor-pointer transition text-xs text-gray-700">
+                                                <input type="checkbox" name="complaintCheck" value="Paket tertukar atau alamat pengiriman tidak sesuai" class="mt-0.5 w-4 h-4 rounded border-gray-300 text-primary accent-[#d9777f] shrink-0">
+                                                <span>Paket tertukar atau detail alamat tidak sesuai</span>
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <!-- Panel 3: Pelayanan Admin -->
+                                    <div id="panel-admin" class="complaint-panel hidden space-y-3">
+                                        <p class="text-xs text-gray-600">
+                                            <strong class="text-primary-dark">Pelayanan Admin Studio:</strong> Kecepatan balas WhatsApp, keramahan komunikasi, dan ketelitian konfirmasi pesanan.
+                                        </p>
+                                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                            <label class="flex items-start space-x-2.5 p-2.5 rounded-xl border border-gray-100 hover:border-rose-200 hover:bg-rose-50/40 cursor-pointer transition text-xs text-gray-700">
+                                                <input type="checkbox" name="complaintCheck" value="Respon WhatsApp admin terlalu lama" class="mt-0.5 w-4 h-4 rounded border-gray-300 text-primary accent-[#d9777f] shrink-0">
+                                                <span>Respon chat WhatsApp admin terlalu lama</span>
+                                            </label>
+                                            <label class="flex items-start space-x-2.5 p-2.5 rounded-xl border border-gray-100 hover:border-rose-200 hover:bg-rose-50/40 cursor-pointer transition text-xs text-gray-700">
+                                                <input type="checkbox" name="complaintCheck" value="Admin kurang ramah atau penjelasan kurang jelas" class="mt-0.5 w-4 h-4 rounded border-gray-300 text-primary accent-[#d9777f] shrink-0">
+                                                <span>Admin kurang ramah atau penjelasan kurang jelas</span>
+                                            </label>
+                                            <label class="flex items-start space-x-2.5 p-2.5 rounded-xl border border-gray-100 hover:border-rose-200 hover:bg-rose-50/40 cursor-pointer transition text-xs text-gray-700">
+                                                <input type="checkbox" name="complaintCheck" value="Admin salah mencatat request custom warna/ucapan" class="mt-0.5 w-4 h-4 rounded border-gray-300 text-primary accent-[#d9777f] shrink-0">
+                                                <span>Salah mencatat request custom warna / ucapan</span>
+                                            </label>
+                                            <label class="flex items-start space-x-2.5 p-2.5 rounded-xl border border-gray-100 hover:border-rose-200 hover:bg-rose-50/40 cursor-pointer transition text-xs text-gray-700">
+                                                <input type="checkbox" name="complaintCheck" value="Kesalahan hitung total tagihan atau ongkos kirim" class="mt-0.5 w-4 h-4 rounded border-gray-300 text-primary accent-[#d9777f] shrink-0">
+                                                <span>Salah hitung total tagihan atau ongkos kirim</span>
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <!-- Panel 4: Website & Lainnya -->
+                                    <div id="panel-website" class="complaint-panel hidden space-y-3">
+                                        <p class="text-xs text-gray-600">
+                                            <strong class="text-primary-dark">Website &amp; Masukan Umum:</strong> Kemudahan akses katalog, keranjang belanja, serta usulan model bunga baru.
+                                        </p>
+                                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                            <label class="flex items-start space-x-2.5 p-2.5 rounded-xl border border-gray-100 hover:border-rose-200 hover:bg-rose-50/40 cursor-pointer transition text-xs text-gray-700">
+                                                <input type="checkbox" name="complaintCheck" value="Kendala saat memilih produk atau checkout keranjang" class="mt-0.5 w-4 h-4 rounded border-gray-300 text-primary accent-[#d9777f] shrink-0">
+                                                <span>Kendala saat memilih produk atau checkout keranjang</span>
+                                            </label>
+                                            <label class="flex items-start space-x-2.5 p-2.5 rounded-xl border border-gray-100 hover:border-rose-200 hover:bg-rose-50/40 cursor-pointer transition text-xs text-gray-700">
+                                                <input type="checkbox" name="complaintCheck" value="Informasi ukuran/detail buket perlu dilengkapi" class="mt-0.5 w-4 h-4 rounded border-gray-300 text-primary accent-[#d9777f] shrink-0">
+                                                <span>Informasi ukuran / detail buket perlu dilengkapi</span>
+                                            </label>
+                                            <label class="flex items-start space-x-2.5 p-2.5 rounded-xl border border-gray-100 hover:border-rose-200 hover:bg-rose-50/40 cursor-pointer transition text-xs text-gray-700">
+                                                <input type="checkbox" name="complaintCheck" value="Saran model bunga kawat bulu atau warna baru" class="mt-0.5 w-4 h-4 rounded border-gray-300 text-primary accent-[#d9777f] shrink-0">
+                                                <span>Saran model bunga kawat bulu / palet warna baru</span>
+                                            </label>
+                                            <label class="flex items-start space-x-2.5 p-2.5 rounded-xl border border-gray-100 hover:border-rose-200 hover:bg-rose-50/40 cursor-pointer transition text-xs text-gray-700">
+                                                <input type="checkbox" name="complaintCheck" value="Apresiasi atau saran umum lainnya" class="mt-0.5 w-4 h-4 rounded border-gray-300 text-primary accent-[#d9777f] shrink-0">
+                                                <span>Apresiasi / saran umum lainnya</span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 3. Solusi yang Diharapkan & Tanggal / No. Pesanan -->
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-bold text-gray-900 mb-2">
+                                        3. Solusi yang Diharapkan
+                                    </label>
+                                    <div class="space-y-2">
+                                        <label class="flex items-center space-x-2.5 px-3.5 py-2.5 rounded-xl border border-gray-200 bg-white hover:border-primary cursor-pointer transition text-xs font-medium text-gray-700 has-[:checked]:border-primary has-[:checked]:bg-primary-light has-[:checked]:text-primary-dark has-[:checked]:font-semibold">
+                                            <input type="radio" name="expectedSolution" value="Perbaikan / Ganti Produk Baru" checked class="w-3.5 h-3.5 accent-[#d9777f]">
+                                            <span>Perbaikan / Ganti Produk Baru</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2.5 px-3.5 py-2.5 rounded-xl border border-gray-200 bg-white hover:border-primary cursor-pointer transition text-xs font-medium text-gray-700 has-[:checked]:border-primary has-[:checked]:bg-primary-light has-[:checked]:text-primary-dark has-[:checked]:font-semibold">
+                                            <input type="radio" name="expectedSolution" value="Pengembalian Dana (Refund)" class="w-3.5 h-3.5 accent-[#d9777f]">
+                                            <span>Pengembalian Dana (Refund)</span>
+                                        </label>
+                                        <label class="flex items-center space-x-2.5 px-3.5 py-2.5 rounded-xl border border-gray-200 bg-white hover:border-primary cursor-pointer transition text-xs font-medium text-gray-700 has-[:checked]:border-primary has-[:checked]:bg-primary-light has-[:checked]:text-primary-dark has-[:checked]:font-semibold">
+                                            <input type="radio" name="expectedSolution" value="Evaluasi & Perbaikan Layanan" class="w-3.5 h-3.5 accent-[#d9777f]">
+                                            <span>Evaluasi &amp; Perbaikan Layanan</span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="space-y-3">
+                                    <div>
+                                        <label for="feedbackDate" class="block text-xs font-bold text-gray-900 mb-1.5">
+                                            Tanggal Kejadian / Pemesanan <span class="text-primary">*</span>
+                                        </label>
+                                        <input type="date" id="feedbackDate" required
+                                               class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-xs sm:text-sm bg-white text-gray-700 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition">
+                                    </div>
+                                    <div>
+                                        <label for="orderRef" class="block text-xs font-bold text-gray-900 mb-1.5">
+                                            No. Pesanan / Nama Penerima <span class="text-gray-400 font-normal">(opsional)</span>
+                                        </label>
+                                        <input type="text" id="orderRef" placeholder="Contoh: PCF-2612-018"
+                                               class="w-full px-3.5 py-2.5 rounded-xl border border-gray-200 text-xs sm:text-sm bg-white focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Identitas Pelanggan & Email / WhatsApp -->
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="senderName" class="block text-xs font-bold text-gray-700 mb-1.5">
+                                        Nama Lengkap / Inisial <span class="text-primary">*</span>
+                                    </label>
+                                    <input type="text" id="senderName" required placeholder="Contoh: Rina Kurniawati"
+                                           class="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm bg-white focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition">
+                                </div>
+                                <div>
+                                    <label for="senderContact" class="block text-xs font-bold text-gray-700 mb-1.5">
+                                        Alamat Email / Nomor WhatsApp <span class="text-primary">*</span>
+                                    </label>
+                                    <input type="text" id="senderContact" required placeholder="Contoh: rina@email.com / 08123456789"
+                                           class="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm bg-white focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition">
+                                </div>
+                            </div>
+
+                            <!-- Penilaian Pengalaman (Bintang 1-5) -->
+                            <div class="bg-white px-4 py-3 rounded-2xl border border-rose-100 flex flex-wrap items-center justify-between gap-3">
+                                <span class="text-xs font-bold text-gray-700">Penilaian Pengalaman (<span id="ratingValueText">5</span>/5)</span>
+                                <div class="flex items-center space-x-1.5" id="starRatingGroup">
+                                    <button type="button" onclick="setStarRating(1)" class="star-btn p-1 text-amber-400 hover:scale-110 transition" aria-label="1 bintang"><i data-lucide="star" class="w-5 h-5 fill-amber-400"></i></button>
+                                    <button type="button" onclick="setStarRating(2)" class="star-btn p-1 text-amber-400 hover:scale-110 transition" aria-label="2 bintang"><i data-lucide="star" class="w-5 h-5 fill-amber-400"></i></button>
+                                    <button type="button" onclick="setStarRating(3)" class="star-btn p-1 text-amber-400 hover:scale-110 transition" aria-label="3 bintang"><i data-lucide="star" class="w-5 h-5 fill-amber-400"></i></button>
+                                    <button type="button" onclick="setStarRating(4)" class="star-btn p-1 text-amber-400 hover:scale-110 transition" aria-label="4 bintang"><i data-lucide="star" class="w-5 h-5 fill-amber-400"></i></button>
+                                    <button type="button" onclick="setStarRating(5)" class="star-btn p-1 text-amber-400 hover:scale-110 transition" aria-label="5 bintang"><i data-lucide="star" class="w-5 h-5 fill-amber-400"></i></button>
+                                </div>
+                            </div>
+
+                            <!-- Detail Keluhan / Masukan -->
+                            <div>
+                                <label for="feedbackMessage" class="block text-xs font-bold text-gray-700 mb-1.5">
+                                    Ceritakan Detail Keluhan / Masukan Anda <span class="text-primary">*</span>
+                                </label>
+                                <textarea id="feedbackMessage" required rows="4"
+                                          placeholder="Tuliskan kronologi, kondisi buket/box yang diterima, atau saran perbaikan secara lengkap..."
+                                          class="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm bg-white focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition leading-relaxed"></textarea>
+                            </div>
+
                             <!-- Submit Button -->
-                            <div class="pt-2">
+                            <div class="pt-1">
                                 <button type="submit" 
                                         class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-4 px-6 rounded-2xl text-sm transition flex items-center justify-center space-x-2 shadow-lg shadow-emerald-600/25 hover:shadow-xl hover:-translate-y-0.5">
                                     <i data-lucide="send" class="w-5 h-5"></i>
-                                    <span>Send</span>
+                                    <span>Kirim Laporan ke WhatsApp Admin</span>
                                 </button>
                                 <p class="text-[11px] text-gray-400 text-center mt-2.5">
-                                    Format pesan akan tersusun otomatis dan langsung dialihkan ke chat WhatsApp admin studio.
+                                    Ringkasan produk dipilih, poin keluhan tercentang, dan solusi harapan tersusun otomatis ke chat WhatsApp admin.
                                 </p>
                             </div>
 
@@ -301,7 +465,7 @@
                     </div>
 
                     <!-- Right Column: Why Feedback Matters & Info -->
-                    <div class="lg:col-span-5 space-y-6">
+                    <div class="lg:col-span-4 space-y-6">
                         <!-- 3 Alasan Masukanmu Sangat Berharga -->
                         <div class="bg-surface p-7 rounded-3xl border border-rose-100 space-y-5">
                             <h3 class="font-serif font-bold text-gray-900 text-lg">Mengapa Suaramu Berarti?</h3>
@@ -384,10 +548,10 @@
                     <div class="bg-white p-5 rounded-2xl border border-rose-100 shadow-sm">
                         <h4 class="font-bold text-gray-900 text-sm mb-1.5 flex items-center">
                             <i data-lucide="help-circle" class="w-4 h-4 mr-2 text-primary"></i>
-                            Bolehkah saya mengirimkan ide atau referensi buket dari Pinterest?
+                            Apakah saya bisa memilih lebih dari satu produk &amp; keluhan?
                         </h4>
                         <p class="text-xs sm:text-sm text-gray-600 leading-relaxed pl-6">
-                            Sangat boleh! Setelah terhubung ke WhatsApp, Anda dapat langsung melampirkan foto atau tautan referensi bunga kawat bulu yang ingin Anda rekomendasikan ke studio kami.
+                            Bisa! Pada daftar produk di formulir Contact, Anda dapat menyaring kategori lalu mencentang lebih dari satu buket atau box, serta mencentang beberapa poin keluhan sekaligus sebelum dikirim ke WhatsApp admin.
                         </p>
                     </div>
 
@@ -485,7 +649,7 @@
     <!-- Shared Cart Script & Feedback Logic -->
     <script src="assets/js/cart.js"></script>
     <script>
-        lucide.createIcons();
+        if (window.lucide) lucide.createIcons();
 
         // Mobile drawer toggle
         const mobileBtn = document.getElementById('mobile-menu-button');
@@ -496,37 +660,165 @@
 
         // WhatsApp Phone Target
         const TARGET_WA_PHONE = "6283821738777";
-        let uploadedPhotoName = "";
 
-        // Set default tanggal ke hari ini
+        const CONTACT_PRODUCTS = [
+            { id: 'p1', name: 'Bloom Box Special Romance', category: 'box', price: 'Rp 75.000', image: 'assets/Produk/Bloom Box Special Romance.jpeg' },
+            { id: 'p2', name: 'Buket Mawar Pink Korean', category: 'buket', price: 'Rp 60.000', image: 'assets/Produk/Buket Mawar Pink Korean.jpeg' },
+            { id: 'p3', name: 'Mawar Merah Velvet', category: 'pertangkai', price: 'Rp 25.000', image: 'assets/Produk/Mawar Merah Velvet.jpeg' },
+            { id: 'p5', name: 'Buket Tulip Pastel Delight', category: 'buket', price: 'Rp 50.000', image: 'assets/Produk/Buket Tulip Pastel Delight.jpeg' },
+            { id: 'p6', name: 'Bloom Box Pure White', category: 'box', price: 'Rp 95.000', image: 'assets/Produk/Bloom Box Pure White.jpg' },
+            { id: 'p7', name: 'Matahari Cerah Pertangkai', category: 'pertangkai', price: 'Rp 28.000', image: 'assets/Produk/Matahari Cerah Pertangkai.jpeg' },
+            { id: 'p8', name: 'Buket Mawar Mini Sidang', category: 'buket', price: 'Rp 40.000', image: 'assets/Produk/Buket Mawar Mini Sidang.jpeg' },
+            { id: 'p10', name: 'Buket Pengantin Callalily', category: 'buket', price: 'Rp 120.000', image: 'assets/Produk/Buket Pengantin Callalily.jpeg' },
+            { id: 'p11', name: 'Tulip Pastel Pertangkai', category: 'pertangkai', price: 'Rp 22.000', image: 'assets/Produk/Tulip Pastel Pertangkai.jpeg' },
+            { id: 'p12', name: 'Bloom Box Sunshine', category: 'box', price: 'Rp 80.000', image: 'assets/Produk/Bloom Box Sunshine.jpeg' },
+            { id: 'p13', name: 'Buket Lilac Lavender', category: 'buket', price: 'Rp 65.000', image: 'assets/Produk/Buket Lilac Lavender.jpeg' },
+            { id: 'p15', name: 'Peony Mekar Pertangkai', category: 'pertangkai', price: 'Rp 30.000', image: 'assets/Produk/Peony Mekar Pertangkai.jpeg' },
+            { id: 'p16', name: 'Bloom Box Heart Deluxe', category: 'box', price: 'Rp 110.000', image: 'assets/Produk/Bloom Box Heart Deluxe.jpg' },
+            { id: 'p17', name: 'Buket Rustic Sunflower', category: 'buket', price: 'Rp 70.000', image: 'assets/Produk/Buket Rustic Sunflower.jpeg' },
+            { id: 'p20', name: 'Grand Royale Bloom Box', category: 'box', price: 'Rp 150.000', image: 'assets/Produk/Grand Royale Bloom Box.jpeg' }
+        ];
+
+        let selectedTopic = 'Komplain Pesanan';
+        let activeProductFilter = 'all';
+        let selectedProductIds = [];
+        let activeSectionLabel = 'Produk & Bunga';
+        let starRating = 5;
+
         document.addEventListener('DOMContentLoaded', () => {
             const dateInput = document.getElementById('feedbackDate');
             if (dateInput && !dateInput.value) {
                 dateInput.value = new Date().toISOString().split('T')[0];
             }
+            renderContactProducts();
+            updateSelectedProductsUI();
         });
 
-        function handlePhotoUpload(event) {
-            const file = event.target.files && event.target.files[0];
-            if (!file) return;
-            uploadedPhotoName = file.name;
-            const sizeKb = Math.max(1, Math.round(file.size / 1024));
-            const reader = new FileReader();
-            reader.onload = (e) => {
-                document.getElementById('photoPreviewImg').src = e.target.result;
-                document.getElementById('photoFileName').textContent = file.name;
-                document.getElementById('photoFileMeta').textContent = `${sizeKb} KB • ${file.type || 'Gambar'}`;
-                document.getElementById('photoPreviewBox').classList.remove('hidden');
-            };
-            reader.readAsDataURL(file);
+        function setServiceTopic(topic, btn) {
+            selectedTopic = topic;
+            document.querySelectorAll('.topic-tab').forEach(el => {
+                el.classList.remove('bg-white', 'text-primary', 'shadow-sm', 'border', 'border-rose-100', 'font-semibold');
+                el.classList.add('text-gray-600', 'font-medium');
+            });
+            btn.classList.add('bg-white', 'text-primary', 'shadow-sm', 'border', 'border-rose-100', 'font-semibold');
+            btn.classList.remove('text-gray-600', 'font-medium');
         }
 
-        function clearUploadedPhoto() {
-            uploadedPhotoName = "";
-            const input = document.getElementById('feedbackPhoto');
-            if (input) input.value = "";
-            document.getElementById('photoPreviewImg').src = "";
-            document.getElementById('photoPreviewBox').classList.add('hidden');
+        function filterContactProducts(category, btn) {
+            activeProductFilter = category;
+            document.querySelectorAll('.prod-cat-btn').forEach(el => {
+                el.classList.remove('bg-gray-900', 'text-white', 'font-semibold');
+                el.classList.add('bg-surface', 'text-gray-600', 'border', 'border-gray-200', 'font-medium');
+            });
+            btn.classList.add('bg-gray-900', 'text-white', 'font-semibold');
+            btn.classList.remove('bg-surface', 'text-gray-600', 'border', 'border-gray-200', 'font-medium');
+            renderContactProducts();
+        }
+
+        function renderContactProducts() {
+            const grid = document.getElementById('contactProductGrid');
+            if (!grid) return;
+
+            const filtered = activeProductFilter === 'all'
+                ? CONTACT_PRODUCTS
+                : CONTACT_PRODUCTS.filter(p => p.category === activeProductFilter);
+
+            grid.innerHTML = filtered.map(product => {
+                const isSelected = selectedProductIds.includes(product.id);
+                return `
+                    <label class="flex items-center justify-between gap-2.5 p-2.5 rounded-xl border cursor-pointer transition ${isSelected ? 'border-primary bg-primary-light/60' : 'border-gray-200 bg-white hover:border-rose-200 hover:bg-rose-50/30'}">
+                        <div class="flex items-center space-x-2.5 min-w-0">
+                            <img src="${product.image}" alt="${product.name}" class="w-11 h-11 rounded-lg object-cover border border-rose-100 shrink-0">
+                            <div class="min-w-0">
+                                <p class="text-xs font-semibold text-gray-800 truncate">${product.name}</p>
+                                <p class="text-[11px] text-primary font-medium">${product.price}</p>
+                            </div>
+                        </div>
+                        <input type="checkbox" ${isSelected ? 'checked' : ''} onchange="toggleProductSelection('${product.id}')"
+                               class="w-4 h-4 rounded border-gray-300 text-primary accent-[#d9777f] shrink-0 cursor-pointer">
+                    </label>
+                `;
+            }).join('');
+        }
+
+        function toggleProductSelection(productId) {
+            if (selectedProductIds.includes(productId)) {
+                selectedProductIds = selectedProductIds.filter(id => id !== productId);
+            } else {
+                selectedProductIds.push(productId);
+            }
+            renderContactProducts();
+            updateSelectedProductsUI();
+        }
+
+        function clearSelectedProducts() {
+            selectedProductIds = [];
+            renderContactProducts();
+            updateSelectedProductsUI();
+        }
+
+        function updateSelectedProductsUI() {
+            const countTop = document.getElementById('selectedProductCountTop');
+            const countBar = document.getElementById('selectedProductCountBar');
+            const tagsEl = document.getElementById('selectedProductsTags');
+
+            if (countTop) countTop.textContent = selectedProductIds.length;
+            if (countBar) countBar.textContent = selectedProductIds.length;
+            if (!tagsEl) return;
+
+            if (selectedProductIds.length === 0) {
+                tagsEl.innerHTML = '<span class="text-gray-400 italic">Belum ada produk dipilih (opsional)</span>';
+                return;
+            }
+
+            tagsEl.innerHTML = selectedProductIds.map(id => {
+                const p = CONTACT_PRODUCTS.find(item => item.id === id);
+                if (!p) return '';
+                return `
+                    <button type="button" onclick="toggleProductSelection('${p.id}')"
+                            class="inline-flex items-center space-x-1 px-2.5 py-1 rounded-lg bg-primary-light border border-rose-200 text-primary-dark text-[11px] font-semibold hover:bg-rose-100 transition">
+                        <span>${p.name}</span>
+                        <span class="text-primary font-bold ml-1">&times;</span>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function setComplaintSection(sectionKey, btn) {
+            const labels = {
+                produk: 'Produk & Bunga',
+                kemasan: 'Kemasan & Kirim',
+                admin: 'Pelayanan Admin',
+                website: 'Website & Lainnya'
+            };
+            activeSectionLabel = labels[sectionKey] || sectionKey;
+
+            document.querySelectorAll('.section-tab').forEach(el => {
+                el.classList.remove('border-primary', 'bg-primary-light', 'text-primary', 'font-semibold');
+                el.classList.add('border-gray-200', 'bg-white', 'text-gray-600', 'font-medium');
+            });
+            btn.classList.add('border-primary', 'bg-primary-light', 'text-primary', 'font-semibold');
+            btn.classList.remove('border-gray-200', 'bg-white', 'text-gray-600', 'font-medium');
+
+            document.querySelectorAll('.complaint-panel').forEach(panel => panel.classList.add('hidden'));
+            const activePanel = document.getElementById(`panel-${sectionKey}`);
+            if (activePanel) activePanel.classList.remove('hidden');
+        }
+
+        function setStarRating(rating) {
+            starRating = rating;
+            const ratingText = document.getElementById('ratingValueText');
+            if (ratingText) ratingText.textContent = rating;
+
+            document.querySelectorAll('#starRatingGroup .star-btn svg').forEach((svg, idx) => {
+                if (idx < rating) {
+                    svg.classList.add('fill-amber-400', 'text-amber-400');
+                    svg.classList.remove('text-gray-300');
+                } else {
+                    svg.classList.remove('fill-amber-400', 'text-amber-400');
+                    svg.classList.add('text-gray-300');
+                }
+            });
         }
 
         // Feedback / Contact Form Submission Handler
@@ -536,38 +828,53 @@
             const name = document.getElementById('senderName').value.trim();
             const contact = document.getElementById('senderContact').value.trim() || '-';
             const feedbackDate = document.getElementById('feedbackDate').value || '-';
-            const category = document.getElementById('feedbackCategory').value;
+            const orderRef = document.getElementById('orderRef').value.trim() || '-';
             const message = document.getElementById('feedbackMessage').value.trim();
-            
-            // Get selected mood radio
-            const selectedMoodEl = document.querySelector('input[name="moodRating"]:checked');
-            const mood = selectedMoodEl ? selectedMoodEl.value : 'Biasa';
-            const photoNote = uploadedPhotoName
-                ? `${uploadedPhotoName} (akan saya kirim langsung di chat WhatsApp)`
-                : 'Tidak ada';
 
-            // Construct formatted WhatsApp message
-            const waMessage = 
+            const selectedProductsText = selectedProductIds.length > 0
+                ? selectedProductIds.map(id => {
+                    const p = CONTACT_PRODUCTS.find(item => item.id === id);
+                    return p ? `• ${p.name} (${p.price})` : '';
+                }).filter(Boolean).join('\n')
+                : '• Tidak memilih produk tertentu';
+
+            const checkedIssues = Array.from(document.querySelectorAll('input[name="complaintCheck"]:checked'))
+                .map(cb => `☑ ${cb.value}`);
+            const issuesText = checkedIssues.length > 0
+                ? checkedIssues.join('\n')
+                : '• Tidak ada poin khusus yang dicentang';
+
+            const solutionEl = document.querySelector('input[name="expectedSolution"]:checked');
+            const expectedSolution = solutionEl ? solutionEl.value : '-';
+
+            const ticketCode = `PCF-CS-${feedbackDate.replace(/-/g, '').slice(2) || '26'}`;
+
+            const waMessage =
 `Halo PipeCleanerFlower Studio! 👋
 
-Saya menghubungi melalui halaman *Contact* studio:
+Saya mengirim laporan melalui halaman *Contact & Komplain* (${ticketCode}):
 ━━━━━━━━━━━━━━━━━━━
+🏷️ *Topik Layanan:* ${selectedTopic}
 👤 *Nama:* ${name}
-📧 *WhatsApp / Email:* ${contact}
-📅 *Tanggal:* ${feedbackDate}
-📋 *Kategori:* ${category}
-⭐ *Kesan/Mood:* ${mood}
-📷 *Lampiran Foto:* ${photoNote}
+📧 *Email / WhatsApp:* ${contact}
+📅 *Tanggal Kejadian:* ${feedbackDate}
+🧾 *No. Pesanan:* ${orderRef}
+⭐ *Penilaian:* ${starRating}/5 Bintang
 ━━━━━━━━━━━━━━━━━━━
-💬 *Isi Pesan / Masukan:*
+🌸 *Produk Terkait:*
+${selectedProductsText}
+
+📋 *Bagian & Poin Keluhan (${activeSectionLabel}):*
+${issuesText}
+
+🎯 *Solusi yang Diharapkan:* ${expectedSolution}
+━━━━━━━━━━━━━━━━━━━
+💬 *Detail Keluhan / Masukan:*
 "${message}"
 ━━━━━━━━━━━━━━━━━━━
-Terima kasih banyak atas perhatiannya! Semoga studio semakin sukses dan berkembang. 🙏🌸`;
+Mohon bantuannya untuk ditindaklanjuti ya kak. Terima kasih! 🙏🌸`;
 
-            // WhatsApp Direct URL
             const waUrl = `https://wa.me/${TARGET_WA_PHONE}?text=${encodeURIComponent(waMessage)}`;
-
-            // Open in new window/tab
             window.open(waUrl, '_blank');
         }
     </script>
